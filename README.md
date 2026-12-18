@@ -1,4 +1,4 @@
-# Pokémon Sunday 3.1.25
+# Pokémon Sunday 3.1.26
 
 A fan game built on Pokémon Essentials v21.1, with Elite Battle: DX and
 Following Pokémon EX. Kiraki is its own region: sixteen routes, eight gyms,
@@ -29,8 +29,13 @@ it is damaged. It is not. Open **System Settings → Privacy & Security**, scrol
 to the bottom and press **Open Anyway**. Also move the folder somewhere other
 than Downloads first — the app deliberately will not start from there.
 
-**Want quick updates:** clone it instead, and updates become a `git pull`
-that downloads only what changed rather than the whole game again.
+**Updating:** when a new version is out, the title menu offers **Update to**
+it. Choosing that closes the game, downloads only the files that changed and
+starts the game again (on Windows, Mac and Linux; on Android, download the new
+version here).
+
+**Or clone it:** updates then come through `git pull`, which the title menu's
+**Update** runs for you, or you can run it yourself.
 
 ```
 git clone --depth 1 https://github.com/soft-shade/Pokemon-Sunday.git
