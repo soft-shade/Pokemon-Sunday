@@ -3124,7 +3124,7 @@ b82fa38ac3467ce149069b28f0cd56989f99b6a8 8215 - Data/Map223.rxdata
 1da3e120aba5271dc2d6a800a35de88a1fdb1004 10496 - Data/MapInfos.rxdata
 fa3ac42be6bf492dfd308d552c40d6014263aecb 14239117 - Data/PkmnAnimations.rxdata
 082415f29ab9ef2e8f7d95d134866282d15bb3b5 1010089 - Data/PkmnAnimations.rxdata.v21stock.bak
-6bdf6677cca1d2c492cc3a570e801dc3f7fa2b95 856564 - Data/PluginScripts.rxdata
+9dfa7e43b693968d3cc15bf4f19db1e05c53e029 857509 - Data/PluginScripts.rxdata
 e7667b04cc37bb48702e31032ee0e4f2393cdbb0 1069426 - Data/Scripts.rxdata
 61cba7ea20a63c0e9690c50c61f05185b5871497 377 - Data/Skills.rxdata
 0f9b4ae5dca6dbd971f4126b18ef9e490255f2a1 431 - Data/States.rxdata
@@ -3144,25 +3144,25 @@ ce838d522a4f4f2af3fb0a0b185666c9d884b6c4 2871 - Data/map_connections.dat
 211711d8d28db314d50a916b657f2690564292f2 27439 - Data/map_metadata.dat
 0c472844c89b61176c1845ef562681d66a69bb6c 4533 - Data/maps.ebdx
 ba1ad4a2584331a4183dddfde8319c6e6f99eebf 224061 - Data/messages_chinese_core.dat
-def269726cb20c42bfd1abf2903b66e24475ad28 1460584 - Data/messages_chinese_game.dat
+2fe4ef2208967e88dbd8f3db415ac75c73521f56 1460258 - Data/messages_chinese_game.dat
 96f3169a81153d3afe7e7aebeb1fef6ca1c94922 963560 - Data/messages_core.dat
 34bf9261832d0a4b7efc03cefa178e6227ce5a1f 241191 - Data/messages_french_core.dat
-0d7291d73287c35a0bf1a084e0b5c434b64a6481 1560346 - Data/messages_french_game.dat
+a2ef1d1098bd34bcaa84aeae8da1725ce8033e2d 1560383 - Data/messages_french_game.dat
 068cfa004dcd00042a905f172c4600de49ab3232 994459 - Data/messages_game.dat
 c0ebc46a21e1d1769b74771b31ddb477dabefe4b 234868 - Data/messages_german_core.dat
-e6f4cc3c0841128011d5f7c955c5a820b1b427db 1549063 - Data/messages_german_game.dat
+4871e9b6741a776639472ee4ce50d31ccb802564 1548732 - Data/messages_german_game.dat
 7146454de2ed341c9cf71685364f352d75e299c5 236096 - Data/messages_italian_core.dat
-163190e007add3a4c4646abf1d6e8a28e7fa2415 1502420 - Data/messages_italian_game.dat
+bd064d56ad494074e4c7c9b25089ec9f25ff5830 1502408 - Data/messages_italian_game.dat
 684e759b7cdd718581ef83b47c96b588b4deb08d 262927 - Data/messages_japanese_core.dat
-fd2b2242dc9819822f694914509d95eeb8e63ae3 1759986 - Data/messages_japanese_game.dat
+c3c45773920de51279ab104a298ef3bbcfef0c13 1759984 - Data/messages_japanese_game.dat
 d82c6d5e1728fc0ca614332dc6a85c937cf149c1 254650 - Data/messages_korean_core.dat
-f4cc6a0c7cec36400c1aef2ca6c4c8e6eea740b0 1576510 - Data/messages_korean_game.dat
+c894eb7e8e12559c121e186edc42169b1576b015 1576500 - Data/messages_korean_game.dat
 fa79a6dbfba5f02e6a5e210c49165aa2d4f6706e 233247 - Data/messages_portuguese_core.dat
-fc16cceb9431fe6503c5aaf778b46d38743bd243 1506437 - Data/messages_portuguese_game.dat
+9e0faf0234b380d9822b4484ab7077effae935ee 1506093 - Data/messages_portuguese_game.dat
 599811310c9464f50e0e768bf87cf1007a0adf74 227095 - Data/messages_serbian_core.dat
-861853f3c6bec4810c4b0c65c9b435a9491cd927 1448930 - Data/messages_serbian_game.dat
+4c3c82fc3692533be43325ba30d08d27d2cb4efb 1448954 - Data/messages_serbian_game.dat
 5a9451b0e0f99965f8527634e314216b67be1fed 237562 - Data/messages_spanish_core.dat
-b758dd2fb6d04e43fb099a24ae4dcea27a73db9f 1499812 - Data/messages_spanish_game.dat
+15cb48ec32e73cb08aa2c6f01f9a8302a896c35e 1499487 - Data/messages_spanish_game.dat
 348b24987f72aec77dade86df0a153d4def87c82 402 - Data/metadata.dat
 81bad5f54c3ffc71ff2e274bc07e3d26b7d44d2e 653 - Data/metrics.ebdx
 101e1394df2d32f32bc86c7a76720c4c56727da9 15031 - Data/move2anim.dat
@@ -24286,7 +24286,7 @@ f8650b942f6c2c560dd8d0911fc92749a45be571 1875 - Pokemon Sunday (macOS).app/Conte
 316b58628dc5eab73e84b0b326aad99d1a8d3637 37487 - Pokemon Sunday (macOS).app/Contents/Resources/icon.icns
 e8d38294d96b403843cd80b0f063a9dfe3f3e6c6 53332 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-101300.nib
 7df312295378f2b1d5b79c926ad89c13c3338f59 53357 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-110000.nib
-41c5695b02e5a65aa2fdf68fbe66d32df7eb343e 2909 - README.md
+906deea090dd56bebf2306d6f7b8dad76c776c71 2909 - README.md
 f7a93d01ffdd225021c053e176216c09009d8935 758272 - RGSS104E.dll
 a9a37069ec10c91015a40c8bac89f52c6c9e98e8 5050 - credits.txt
 f09a21a1a743b13f017dae3ab4924090bb003cb9 2737 - install-linux-launcher.sh
@@ -24295,7 +24295,7 @@ bcf22dc6752390d88f7c05ed58d3081d49f86948 47672 - lib/libffi.so.8
 07fc39899888071657f9197fe4a9cc01c98e860d 352304 - lib/libgomp.so.1
 0cb6a603b20396467b11936ad90e03a59262221c 8782785 - lib/libruby.so.3.1
 a7b39d602d55bad27836a27eb0fa1bd4b3eff1d7 129016 - lib/libyaml-0.so.2
-a177925a086aa93696099e0f2c1006b5c1e84d16 709 - log
+33cdaf698813507a94030b865643b5128fc93591 71156 - log
 715034461981b01d8e830449a4d3fa3cb025989e 7583 - mkxp.json
 14f81ea360128d1d1c912d3703240da95017f2e5 46742 - pokecommunity_post_v3.txt
 5ebfefbbc4ae32c3d56fee3c374cbf97ac2e967f 4146440 - soundfont.sf2
