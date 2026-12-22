@@ -142,6 +142,12 @@ developer. Also shown in the in-game credits roll.
     Aveontrainer, starsparkless
         The sprites fersure4 built it on
 
+    bleutailfly (Stendhal)
+        Gold City's Christmas tree, CC BY-SA 3.0
+
+    b_o
+        The Pine Tree Tiles that tree is built on
+
 
 ======================================================================
 ENGINE

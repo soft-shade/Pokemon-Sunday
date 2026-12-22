@@ -3,9 +3,6 @@
 Saves/
 *.sav
 
-# Build bookkeeping for tools/build_player_release.py in the dev repo.
-.player-build.json
-
 # The in-game updater's scripts, log and downloads ("[007] Intro/[005]
 # Updates.rb" in the dev repo).
 update/

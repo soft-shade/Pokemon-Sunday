@@ -1,6 +1,6 @@
-8403f5d925e17321c82063da8a187c1776877f98 69 - .gitattributes
-ac321635b23045c59f973f1416ef68acb1694857 20223 - .github/workflows/macos-release.yml
-8a8fee3d6ac9042136b1661fd6ff0a184f2eea29 302 - .gitignore
+0a099fd45ec6488c381cc82accabf1bd6e47e5d6 67 - .gitattributes
+1a75a9614159faac651bcb25bfe792949cdf88c8 19838 - .github/workflows/macos-release.yml
+c63faa0c87a4a64a7158a2fe00e0b2153e93feb5 200 - .gitignore
 dd2a9ceb4c6ec431564cf8d7b4fea135a5463cce 22943 - Audio/BGM/002-Battle02.mid
 5173dfb11cad43a428b9d5efad2ac17f63e8bb98 22682 - Audio/BGM/002-Battle02x.mid
 4fe65a300658ec770aacee0dcd370df966708b33 3790639 - Audio/BGM/BW_e4_theme.ogg
@@ -2914,7 +2914,7 @@ adfebfa8384a1684a3a67adfece649d4b6b7aa25 11642 - Data/Map012.rxdata
 6d809df1e606da04262aa3a56edda2c0d4488bea 29359 - Data/Map013.rxdata
 21a53b4f0743b9f3a2454085ef21bece4b2f68bd 28933 - Data/Map014.rxdata
 dde2f6e4c0c8ef7842af98d012f8b0c7b2b4f3af 93418 - Data/Map015.rxdata
-6b3679928a0bb2adec1977335775193fb3ced7f0 96926 - Data/Map016.rxdata
+a3ddaadddb66845db66b427f0afb8b19809a924a 96477 - Data/Map016.rxdata
 dbfb0e3543d37135392bd624539f442605fe2994 86595 - Data/Map017.rxdata
 9e7dc45cac3401ef3d12ccfea3c7f7b568f6a2a9 8805 - Data/Map018.rxdata
 d38e4f2abd2f3452158811292dd398c3a762548b 15712 - Data/Map019.rxdata
@@ -2976,7 +2976,7 @@ d082c6d349073819a50bde5960429ac046d3707d 5531 - Data/Map069.rxdata
 757261da2c5ee7369e22417dac0c3ad1043f4e73 8505 - Data/Map075.rxdata
 4d66c7ec07a930e5099820784ad1d13e53ded4ad 10098 - Data/Map076.rxdata
 17444d5fed6e47a9b45d6ad44b3c05cc8e551027 62378 - Data/Map077.rxdata
-135eba1e6ed35ea20432a35a7f3fb4baecebfa2c 55558 - Data/Map078.rxdata
+33fff734184287ef3a7c23ef19dba5e6bab59390 55558 - Data/Map078.rxdata
 9df1ac8af7d928c9eef1350a2ec32bbf933d74d0 99577 - Data/Map079.rxdata
 c79c72623c2c2ed05203798ea5f1e088dce44c23 2045 - Data/Map080.rxdata
 5c681508d4940e8525425857f418ae73c7094544 6357 - Data/Map081.rxdata
@@ -3004,7 +3004,7 @@ befeea855cdba58d52d70810a3b24a351c86665e 4635 - Data/Map102.rxdata
 7ca996045879c3347136a00979edf17d7c810cca 3755 - Data/Map103.rxdata
 1c9bbeaeb953024b6f879805d479c01bc4df3394 9752 - Data/Map104.rxdata
 6116d0c52454b3f9e8013dc1d9840bf4079680c8 46920 - Data/Map105.rxdata
-210bc8090415cf6ac1fb2a85c3d9eba15edb2d39 46404 - Data/Map106.rxdata
+8e98132c350039ccbb0b915ce94dadf73d430ef3 47641 - Data/Map106.rxdata
 f8ce28820bd8a8e1b1b4591ff2443b6212a77d06 47621 - Data/Map107.rxdata
 35a64a4d54d2a43efd78c9d53a7d8f27d69b6c6e 30610 - Data/Map108.rxdata
 c1fcf292bc14229a83a1cb8bc5342fea57e65e32 9851 - Data/Map109.rxdata
@@ -3124,17 +3124,17 @@ b82fa38ac3467ce149069b28f0cd56989f99b6a8 8215 - Data/Map223.rxdata
 1da3e120aba5271dc2d6a800a35de88a1fdb1004 10496 - Data/MapInfos.rxdata
 fa3ac42be6bf492dfd308d552c40d6014263aecb 14239117 - Data/PkmnAnimations.rxdata
 082415f29ab9ef2e8f7d95d134866282d15bb3b5 1010089 - Data/PkmnAnimations.rxdata.v21stock.bak
-5c1c083cdeb21f660309fb7ae1801bb75cd620ce 840935 - Data/PluginScripts.rxdata
+5d8e61930e3fb95b260c26db39ebedf74f4159fe 851584 - Data/PluginScripts.rxdata
 e7667b04cc37bb48702e31032ee0e4f2393cdbb0 1069426 - Data/Scripts.rxdata
 61cba7ea20a63c0e9690c50c61f05185b5871497 377 - Data/Skills.rxdata
 0f9b4ae5dca6dbd971f4126b18ef9e490255f2a1 431 - Data/States.rxdata
-5ea0980a5cd1f906d18cca8b027534437a3e6ed8 10576 - Data/System.rxdata
-eccd32efef6267e80ccd3047dfeec22def8319a5 445772 - Data/Tilesets.rxdata
+c4e84aac5f2f8335d19b731602aeabeb9fa0afb4 10576 - Data/System.rxdata
+52ed730eafb4a96a6e1ca7c7d57eac41859e8d17 446732 - Data/Tilesets.rxdata
 94c39352b0edb225fa90de0ca64fe19c8a5fdae3 345 - Data/Troops.rxdata
 d9bd3526099d335d192e97c503f107f02c8aa2ea 245 - Data/Weapons.rxdata
-4a52869ceb4c386effcf7419968668b7f69d7114 33148 - Data/abilities.dat
+5aad8dc7dd514b47374d6722f05e00e7a8267ff4 33275 - Data/abilities.dat
 79f814a6019b5247c5392e8f5debce83c44428ab 1544 - Data/animationmap.ebdx
-594b735343b3f33d1a572626adb1186add5a5fea 85265 - Data/battle_tower_pools.dat
+d650ef1da70aaa5d104a35318a74ce873bee300b 85486 - Data/battle_tower_pools.dat
 45531a82424e6978bdd3b58b163a1dea8059e35d 2788 - Data/berry_plants.dat
 a8cda0b1579a879d3327d40fa0f8efc3e9ed97a3 706 - Data/dungeon_parameters.dat
 16e57a4f81d561a425c775015769c2198836ed8f 787 - Data/dungeon_tilesets.dat
@@ -3144,25 +3144,25 @@ ce838d522a4f4f2af3fb0a0b185666c9d884b6c4 2871 - Data/map_connections.dat
 211711d8d28db314d50a916b657f2690564292f2 27439 - Data/map_metadata.dat
 0c472844c89b61176c1845ef562681d66a69bb6c 4533 - Data/maps.ebdx
 ba1ad4a2584331a4183dddfde8319c6e6f99eebf 224061 - Data/messages_chinese_core.dat
-5198eaba8e8dbee44116555b70b1bb3545b4b8bf 1457815 - Data/messages_chinese_game.dat
+377902ed785e516a471cce3ab88af9b562de03af 1459917 - Data/messages_chinese_game.dat
 96f3169a81153d3afe7e7aebeb1fef6ca1c94922 963560 - Data/messages_core.dat
 34bf9261832d0a4b7efc03cefa178e6227ce5a1f 241191 - Data/messages_french_core.dat
-f395b5651c6f00f3de8041997a1f8c5fa501c52a 1557733 - Data/messages_french_game.dat
-85a5438aee1703e027349c872b2e85bf16e25a24 1010501 - Data/messages_game.dat
+de9d5188abc852ea013b923f50f1c3da3d50f053 1559901 - Data/messages_french_game.dat
+068cfa004dcd00042a905f172c4600de49ab3232 994459 - Data/messages_game.dat
 c0ebc46a21e1d1769b74771b31ddb477dabefe4b 234868 - Data/messages_german_core.dat
-17f0b9790ddbb63864996d2e6a86f121686fb914 1546153 - Data/messages_german_game.dat
+7c900fa7854a9ab75ef30851bad8bc02ab7e4690 1548625 - Data/messages_german_game.dat
 7146454de2ed341c9cf71685364f352d75e299c5 236096 - Data/messages_italian_core.dat
-731b762845e0efaf2adf60b8921945d68e9581e3 1499857 - Data/messages_italian_game.dat
+b61524419b9f9532f9063c88168260348359cddb 1501989 - Data/messages_italian_game.dat
 684e759b7cdd718581ef83b47c96b588b4deb08d 262927 - Data/messages_japanese_core.dat
-de027f63f6c7f1acb692099f6c14598651723012 1756486 - Data/messages_japanese_game.dat
+695cf3b6539c0e62c771e9b76139c9934bdfab8c 1759431 - Data/messages_japanese_game.dat
 d82c6d5e1728fc0ca614332dc6a85c937cf149c1 254650 - Data/messages_korean_core.dat
-513044074dc64e26d171922c8dda4df91c886603 1573719 - Data/messages_korean_game.dat
+b2e39c4e956f2411f23254764220a98b00f29fb5 1576014 - Data/messages_korean_game.dat
 fa79a6dbfba5f02e6a5e210c49165aa2d4f6706e 233247 - Data/messages_portuguese_core.dat
-f90547dba2021b6a38ce0ae4d574274de61d7af9 1503430 - Data/messages_portuguese_game.dat
+aca3937334cc67e71dd74c5726eac00f5740a391 1505951 - Data/messages_portuguese_game.dat
 599811310c9464f50e0e768bf87cf1007a0adf74 227095 - Data/messages_serbian_core.dat
-02713ac52a8c38b904c6cb3e4717f59b6faeb800 1446558 - Data/messages_serbian_game.dat
+327ee294783577b149144f7e7d572a4d9fd639db 1448431 - Data/messages_serbian_game.dat
 5a9451b0e0f99965f8527634e314216b67be1fed 237562 - Data/messages_spanish_core.dat
-664a95e47b636bdd2da165a69282a9bae47444e7 1496953 - Data/messages_spanish_game.dat
+e7e8b86a18b0592daac548f92f6637c3cf308751 1499367 - Data/messages_spanish_game.dat
 348b24987f72aec77dade86df0a153d4def87c82 402 - Data/metadata.dat
 81bad5f54c3ffc71ff2e274bc07e3d26b7d44d2e 653 - Data/metrics.ebdx
 101e1394df2d32f32bc86c7a76720c4c56727da9 15031 - Data/move2anim.dat
@@ -3173,12 +3173,12 @@ d98c0546faada52bd752f7bfa32b5b8a907ee720 95550 - Data/pokemon.ebdx
 2c961ff6c9f6cee828c7330f965eccd7219b5476 10523 - Data/regional_dexes.dat
 890ef9680f9bb059722977c87f3338dda20884ea 9434 - Data/ribbons.dat
 2678d1db4d99875786b2b63dae3c9946a556913a 231 - Data/rules.ebdx
-2140c8aeb06038b9daaaff6e05eadee633932a25 1263984 - Data/species.dat
+d2cbdca421c3429296053f26c7e868bd1a8fd383 1264908 - Data/species.dat
 0db026a717e16ce29861875f709ab5dd16dafe4f 69701 - Data/species_metrics.dat
 c7233cfc998679c899b3e8233885b8ea51161ee3 6422 - Data/town_map.dat
 8c2dfec31465a5dfccf861d815776105c14fae67 354108 - Data/trainer_lists.dat
 c059b9242c4002a37788b10c703a890d03115a0a 12385 - Data/trainer_types.dat
-98509ceb2c4f094763b77916d3ac904b813fb1c0 107202 - Data/trainers.dat
+deeb0f2d69098f2210bcb9f0b0d84068f5f0bc26 107467 - Data/trainers.dat
 07a5604a5ee0232bcd7eba01eba6b48c435f20ef 958 - Data/trainers.ebdx
 f9db8bef05a1a64457f92089bb7c8108ce23a028 1583 - Data/types.dat
 6cf2b0efbfbb1482d565b52becb51f10d3fa7f43 1012 - Data/ui.ebdx
@@ -5829,6 +5829,7 @@ ccbc06a1f9609b775c7cea7a954a127b374f52d8 2269 - Graphics/Characters/Followers sh
 b97bb85cfcd03e9ce7a7cde85ba9aa34603c917e 2944 - Graphics/Characters/Followers shiny/SNORLAX.png
 a9241db4b29afad8e3f1cf13ce491f186c624038 1994 - Graphics/Characters/Followers shiny/SNORUNT.png
 cbfeb74de8bf6c9fb618b838d97db9a9e455b842 2607 - Graphics/Characters/Followers shiny/SNOVER.png
+a95fbc4f0720fd7796b0f6d7f1ec064cd640034f 2772 - Graphics/Characters/Followers shiny/SNOVER_1.png
 f8822de0ea532a39061ec462d31c915ecb9ae2aa 2049 - Graphics/Characters/Followers shiny/SNOWYGAST.png
 78fec568ab39a54afd60df1fd0732b6b027a5d9a 2465 - Graphics/Characters/Followers shiny/SNUBBULL.png
 149ca80dc0dc1a6b60c9bc2f54d45d184ce21a7c 2377 - Graphics/Characters/Followers shiny/SOBBLE.png
@@ -7240,6 +7241,7 @@ bab108ef96202d1b023ae5b97d6ca27a6a4355d9 2055 - Graphics/Characters/Followers/SN
 1ef75d4e67abdd4413466ccce5155668e6e00fbd 2944 - Graphics/Characters/Followers/SNORLAX.png
 2c0b8df68aaa2ebdfbb34b6994533eeb51cb7de8 1994 - Graphics/Characters/Followers/SNORUNT.png
 00a7022d3eec0208a2ad37009c4cc27a63dc9e9e 2607 - Graphics/Characters/Followers/SNOVER.png
+43719d8a6f4edf88bb83b42b185ccd63c2453da3 2772 - Graphics/Characters/Followers/SNOVER_1.png
 31367ec4e916546e3ee224559406483d791a6459 2049 - Graphics/Characters/Followers/SNOWYGAST.png
 60a112b1c837d47879a2c4ad66a4ddc35712a005 2469 - Graphics/Characters/Followers/SNUBBULL.png
 5ffb1c6b0bd1612137ebb9a7b7e7d94f0c33af6c 2386 - Graphics/Characters/Followers/SOBBLE.png
@@ -8146,107 +8148,203 @@ d88ead9c6d25c292433d9f42d7d3193a81768629 2546 - Graphics/Characters/Pokemon 07.p
 12b960d11d8f878b30dddd70783e1d26f75f93ef 4839 - Graphics/Characters/Pokemon 25.png
 33ab0a297af0a314fbab364c5592828a0c6e47bf 1521 - Graphics/Characters/Silver gym ladder.png
 0d2a08ff6e681be319ea834905d8e03fc74eddb3 2350 - Graphics/Characters/Skin/0/boy_bike.png
+e11badffa88cd29a13a82d927bb86cf9a2d8dae2 2402 - Graphics/Characters/Skin/0/boy_bike_xmas.png
 b0919a87d19351c0cd87e08b5f17a23c10241b4d 2250 - Graphics/Characters/Skin/0/boy_dive_offset.png
+da188b0270bbec95f192803430f9c53570ebc534 2358 - Graphics/Characters/Skin/0/boy_dive_offset_xmas.png
 929e5fc9f5ecf83b8a69c79dcb7202c7a9bc2446 3320 - Graphics/Characters/Skin/0/boy_fish_offset.png
+d4f66d382d542eabd0bedd7dabfa07558ad38337 3501 - Graphics/Characters/Skin/0/boy_fish_offset_xmas.png
 6d15fe6b1856644a0c98c9b1ad22e7150707ae34 4157 - Graphics/Characters/Skin/0/boy_fishsurf_offset.png
+9c90d9b3b187332b847622f7f0a67ea33a584ac5 4223 - Graphics/Characters/Skin/0/boy_fishsurf_offset_xmas.png
 c8721be4983773b38671786f1730d85397e40c79 2240 - Graphics/Characters/Skin/0/boy_run.png
+c4f3d76bd7fa73efd0023be4a3eeeadab9b78efd 2269 - Graphics/Characters/Skin/0/boy_run_xmas.png
 96aca666d58899e0af3ff91409e376db0e624d00 1775 - Graphics/Characters/Skin/0/boy_surf.png
 19901bcb13d92d97b74ef9d4b489f232e5963bf5 2431 - Graphics/Characters/Skin/0/boy_surf_offset.png
+237b430efe4eec858b4997682582eb215e7e124f 2502 - Graphics/Characters/Skin/0/boy_surf_offset_xmas.png
+a16864a9e9e6df99ae2c06086a7b1d85f553a7f4 1845 - Graphics/Characters/Skin/0/boy_surf_xmas.png
 5895d7696693c76e3cee7a9af03f4288cc455331 1092 - Graphics/Characters/Skin/0/crumbled.png
 780cbc35bdbb9db9becf173893d1ec8af90252f1 2318 - Graphics/Characters/Skin/0/girl_bike.png
+e91a503d1f02d2d41c12bb2f7f86b7a341150e11 2382 - Graphics/Characters/Skin/0/girl_bike_xmas.png
 766d03321a52328b66fbd7007b0eb516e4c038c1 2210 - Graphics/Characters/Skin/0/girl_dive_offset.png
+431a3e84b09d74a417feec47ab296eb92b5a4c0c 2317 - Graphics/Characters/Skin/0/girl_dive_offset_xmas.png
 c6967920b782a6d670ce703964b9d163d9b9b96d 3424 - Graphics/Characters/Skin/0/girl_fish_offset.png
+440660acc311fa684ad65a738512aa3bb3b4adbc 3599 - Graphics/Characters/Skin/0/girl_fish_offset_xmas.png
 cd5fa1abe398419781af779852810ab306eb340b 3988 - Graphics/Characters/Skin/0/girl_fishsurf_offset.png
+c51cafa0a3712b6fa6acae6728469ffe688db57a 4157 - Graphics/Characters/Skin/0/girl_fishsurf_offset_xmas.png
 f5b6099b907fc9e986fcfd965da02383328da19d 2211 - Graphics/Characters/Skin/0/girl_run.png
+9af7e4f50760204a8c04220dba480cf36bb61700 2303 - Graphics/Characters/Skin/0/girl_run_xmas.png
 d45d6daf084f367515a4a06bd5955e4f748315d8 1772 - Graphics/Characters/Skin/0/girl_surf.png
 e488bf6a8ff9a4ed320bf00f139aeef3d0f195d0 2518 - Graphics/Characters/Skin/0/girl_surf_offset.png
+d9d0f6155bcd973b4b306ca7de29bbc9ae12c32c 2593 - Graphics/Characters/Skin/0/girl_surf_offset_xmas.png
+92a5c52366b5771e13c91cc1b07501550b1abc7a 1798 - Graphics/Characters/Skin/0/girl_surf_xmas.png
 cdebc5d9a77263abd1435c7cb45378be4afd2901 2098 - Graphics/Characters/Skin/0/trainer_POKEMONTRAINER_Leaf.png
+3d1b2c3070c0797b22284499595dcb2ac39cd5ae 2130 - Graphics/Characters/Skin/0/trainer_POKEMONTRAINER_Leaf_xmas.png
 20a531337dfde4485d531b3bc78c18e9ec58fb6a 2261 - Graphics/Characters/Skin/0/trainer_POKEMONTRAINER_Red.png
+ddbc1e6ffdabf662598a1e5fa68d35c48871aeb2 2301 - Graphics/Characters/Skin/0/trainer_POKEMONTRAINER_Red_xmas.png
 99ce948c55bea538b59d7510dafabc80a22f37b7 2350 - Graphics/Characters/Skin/1/boy_bike.png
+2b29608bb07fcb2d9786e78a96746c8f1eadb19f 2402 - Graphics/Characters/Skin/1/boy_bike_xmas.png
 a582df99c2469ccca87374488f0b90a3cb46dc62 2250 - Graphics/Characters/Skin/1/boy_dive_offset.png
+eb1a46cb55327933b76c12d1511f9b9bacce6619 2358 - Graphics/Characters/Skin/1/boy_dive_offset_xmas.png
 46ecd81cc97d3646b8ab24acd670ac1b4b5360ce 3320 - Graphics/Characters/Skin/1/boy_fish_offset.png
+7bf18d792a46a5c9ffd1329a9c56de03312a3419 3501 - Graphics/Characters/Skin/1/boy_fish_offset_xmas.png
 b9ff5f0a5dd5fd015b86c1947afa408ecc57beba 4157 - Graphics/Characters/Skin/1/boy_fishsurf_offset.png
+977422dd670fcc450f138d805ac4660aaedb8d73 4223 - Graphics/Characters/Skin/1/boy_fishsurf_offset_xmas.png
 2f9e5715582c2f0d478762598a59b62e9ab96547 2240 - Graphics/Characters/Skin/1/boy_run.png
+63696de8b5267fe491032c99604baeb44733fdff 2269 - Graphics/Characters/Skin/1/boy_run_xmas.png
 a7232c56e8de707bf82902368d713e607debd9e6 1775 - Graphics/Characters/Skin/1/boy_surf.png
 a644837f7ab1759b86f751d4b1402f9d028058c0 2430 - Graphics/Characters/Skin/1/boy_surf_offset.png
+54b6f2177bf44a8808c7b4a99d5d64301e17322a 2502 - Graphics/Characters/Skin/1/boy_surf_offset_xmas.png
+9bba76fa823be19919dc74470236317a16ef64d4 1845 - Graphics/Characters/Skin/1/boy_surf_xmas.png
 2f73f22a56158d44929a05dd73efcb76f1d4f558 1097 - Graphics/Characters/Skin/1/crumbled.png
 7f152a7b93c853c27fc6edecb6b0860c0ed032ec 2318 - Graphics/Characters/Skin/1/girl_bike.png
+21e6e08b9f5c662e7e446b8bbe8142bbe156d5ff 2383 - Graphics/Characters/Skin/1/girl_bike_xmas.png
 15c5190b3e8716523c32ac8b4afae5cb17d5935b 2210 - Graphics/Characters/Skin/1/girl_dive_offset.png
+6463971e8645423fe2bc527821133342c7520863 2317 - Graphics/Characters/Skin/1/girl_dive_offset_xmas.png
 034b86b41767139a0db85d6d5dd7502e6e4cf5b5 3424 - Graphics/Characters/Skin/1/girl_fish_offset.png
+ef616c4bb125de6940c17bd7274ab51efe354bb2 3599 - Graphics/Characters/Skin/1/girl_fish_offset_xmas.png
 8fa35f3e1d070a646839e8618bd51f9b7dff13af 3988 - Graphics/Characters/Skin/1/girl_fishsurf_offset.png
+61a9183ccd8421e6f28d831a4c91f3782fee7b8d 4157 - Graphics/Characters/Skin/1/girl_fishsurf_offset_xmas.png
 7884b3398315472a6b9a36bf233ba4a8973a0a67 2211 - Graphics/Characters/Skin/1/girl_run.png
+3df14e82389309f6b0a4d4c04532f3b57872af4e 2303 - Graphics/Characters/Skin/1/girl_run_xmas.png
 bf0359c4d52b2a92d126c3816aec0d4badeb268d 1772 - Graphics/Characters/Skin/1/girl_surf.png
 829aa66d0a31d861485bf46a476910d657e4dd64 2518 - Graphics/Characters/Skin/1/girl_surf_offset.png
+4fd841fa1e3741de5383541591c8568572922206 2594 - Graphics/Characters/Skin/1/girl_surf_offset_xmas.png
+39c7e7e1a48e27e218b042c30bfbbbb212dc5f88 1798 - Graphics/Characters/Skin/1/girl_surf_xmas.png
 765951140833a26234d1dbd0e2e457e4cbe56201 2098 - Graphics/Characters/Skin/1/trainer_POKEMONTRAINER_Leaf.png
+5d84d5d4c8cbfcc3b87905c54dfd5fb7e95c910d 2130 - Graphics/Characters/Skin/1/trainer_POKEMONTRAINER_Leaf_xmas.png
 5d123ba8ed64fc7a9cc4645894e8175b71dd0b3c 2261 - Graphics/Characters/Skin/1/trainer_POKEMONTRAINER_Red.png
+529ade54c9582dadcd28cebd5c4e2f0ea884b839 2301 - Graphics/Characters/Skin/1/trainer_POKEMONTRAINER_Red_xmas.png
 e131d16e29555ff47576890308ccc62f1c1d9113 2350 - Graphics/Characters/Skin/2/boy_bike.png
+986fc75f36ae4961bdad90e213c45b2c0a4493be 2402 - Graphics/Characters/Skin/2/boy_bike_xmas.png
 5f889f02bccae109af13023eadaf3568513657cd 2250 - Graphics/Characters/Skin/2/boy_dive_offset.png
+1d753be8b0d93b7a77ca8445c618b065e94a8f2a 2358 - Graphics/Characters/Skin/2/boy_dive_offset_xmas.png
 ebbec49207fa384bb13bacdbd1137a8a476565b2 3320 - Graphics/Characters/Skin/2/boy_fish_offset.png
+840dc4efcf7deaeec6d6bccc7579e1288afc4eed 3502 - Graphics/Characters/Skin/2/boy_fish_offset_xmas.png
 780d0000ac636454dda7ff5c9261a81cc62c0bf6 4157 - Graphics/Characters/Skin/2/boy_fishsurf_offset.png
+5a3df1633b865188ca5bbd3fe4a65d35b0b23aae 4224 - Graphics/Characters/Skin/2/boy_fishsurf_offset_xmas.png
 a031af70f4fbd36438b1a2430adcc724398332af 2240 - Graphics/Characters/Skin/2/boy_run.png
+2bfe1e40922dd46c0d8354a8d4ecafe1aa02af9e 2269 - Graphics/Characters/Skin/2/boy_run_xmas.png
 183dbfedd991b4a38b7cf4867508133d6bd57eb0 1775 - Graphics/Characters/Skin/2/boy_surf.png
 aab78a5fac3db6d9dc6e4c2e6314a2c27a6b86fc 2430 - Graphics/Characters/Skin/2/boy_surf_offset.png
+5d996a33b12a419dde34791e5cf0c7a4f7930372 2502 - Graphics/Characters/Skin/2/boy_surf_offset_xmas.png
+e7f0a3ecd2a660fe8c578f0c64b0575b562d6b55 1845 - Graphics/Characters/Skin/2/boy_surf_xmas.png
 6bf54b7759a3ed89f75a4c81cbcfb6bd1d61f72d 1089 - Graphics/Characters/Skin/2/crumbled.png
 a6854b24a2a3bb8d2eac1ef0bf133f013627538e 2318 - Graphics/Characters/Skin/2/girl_bike.png
+6a362d0ecfbf79c4acd2b7d1605b0ebbb1339736 2382 - Graphics/Characters/Skin/2/girl_bike_xmas.png
 6c1e1df54201196210d32219115925065332bb38 2210 - Graphics/Characters/Skin/2/girl_dive_offset.png
+82023c3f11182581c6a135b747c55be6f95d208d 2317 - Graphics/Characters/Skin/2/girl_dive_offset_xmas.png
 e3072db73965aacea0e58a1a148deaf67b202885 3425 - Graphics/Characters/Skin/2/girl_fish_offset.png
+691c7fb738a1de0be0f085dda2db414117a608d8 3599 - Graphics/Characters/Skin/2/girl_fish_offset_xmas.png
 254cb8719547bda6fc8e19a91c6dd35b23c87db7 3988 - Graphics/Characters/Skin/2/girl_fishsurf_offset.png
+34b97a60bd0984e61a5dc9dd620699ce42c6eabe 4158 - Graphics/Characters/Skin/2/girl_fishsurf_offset_xmas.png
 b49299a62b090744370ef69910f9881041c785db 2211 - Graphics/Characters/Skin/2/girl_run.png
+50335132e3e66860c41f8f86ff48a3861b490b6d 2303 - Graphics/Characters/Skin/2/girl_run_xmas.png
 116eaa59518defd87e50085425c4f35ca8068db3 1772 - Graphics/Characters/Skin/2/girl_surf.png
 075e4eec2e52ed0ab9b5ca0c83650eb29fc7dbf5 2518 - Graphics/Characters/Skin/2/girl_surf_offset.png
+a852a7c1fd0d55585816932aa7e09f2ba7010ec4 2593 - Graphics/Characters/Skin/2/girl_surf_offset_xmas.png
+cf0da350c22d99a692c595a1f80414be24605d92 1798 - Graphics/Characters/Skin/2/girl_surf_xmas.png
 8e8505ca4dfa1ea579b6eca6b5b8e5bd9ed0b2a2 2098 - Graphics/Characters/Skin/2/trainer_POKEMONTRAINER_Leaf.png
+37734b340033894bf64ede3acc61769160be6f5a 2130 - Graphics/Characters/Skin/2/trainer_POKEMONTRAINER_Leaf_xmas.png
 e953da1b2f5a54c9fd320f87b03e389639754bfc 2261 - Graphics/Characters/Skin/2/trainer_POKEMONTRAINER_Red.png
+04d0c571cabc0d1e2a03513ed1ae9268137306f2 2301 - Graphics/Characters/Skin/2/trainer_POKEMONTRAINER_Red_xmas.png
 102c7b9737001e9514cb05e6a1edd2fdcf8f35c3 2350 - Graphics/Characters/Skin/3/boy_bike.png
+de9c449318ce8067387a460fd3ffc0fe39bf4dd6 2402 - Graphics/Characters/Skin/3/boy_bike_xmas.png
 a84df5cba63f80f0cd919459ba80f663c570515a 2250 - Graphics/Characters/Skin/3/boy_dive_offset.png
+08cd9771627be6557b6df8c00604fd5c52edd1b9 2358 - Graphics/Characters/Skin/3/boy_dive_offset_xmas.png
 9a29718c380d364ac29c1c706a5eeb755658cc9b 3320 - Graphics/Characters/Skin/3/boy_fish_offset.png
+5ad2f03477d3b646df0e55a43c5bf72bd2c43450 3502 - Graphics/Characters/Skin/3/boy_fish_offset_xmas.png
 afc5ffe8fc1e519801a4d4708a4cec36a960aee7 4157 - Graphics/Characters/Skin/3/boy_fishsurf_offset.png
+e24f57cecbb2f594d91ff33efc5b7feb35cd051f 4224 - Graphics/Characters/Skin/3/boy_fishsurf_offset_xmas.png
 23c244317cee46cefe65ed405f6bbe81d330bb05 2240 - Graphics/Characters/Skin/3/boy_run.png
+9c9dd0eca22536a66ffd87377d03b636afc1bf6a 2269 - Graphics/Characters/Skin/3/boy_run_xmas.png
 665c250f06a2a968dd7913ae31009e6e813a8d65 1775 - Graphics/Characters/Skin/3/boy_surf.png
 cd68ed6a7b575e14166a48a4fd20fbb8b568550c 2430 - Graphics/Characters/Skin/3/boy_surf_offset.png
+5860f57ab34e7f2f2551859fa4b685d93b44ff1c 2502 - Graphics/Characters/Skin/3/boy_surf_offset_xmas.png
+246cff4fefe5686415aa58dccc65d82314ed1518 1845 - Graphics/Characters/Skin/3/boy_surf_xmas.png
 31fe356be403c27a7ee46b7ec1c2b5f580ba19ce 1087 - Graphics/Characters/Skin/3/crumbled.png
 dde412cb44ab90c39a7fd26f9e8339d15da5afef 2318 - Graphics/Characters/Skin/3/girl_bike.png
+9daad9d0169a3ebeb25f231aab7af7749e615d8f 2382 - Graphics/Characters/Skin/3/girl_bike_xmas.png
 ec9cee67e2d058c5fb8bea169b928127ed4339e0 2210 - Graphics/Characters/Skin/3/girl_dive_offset.png
+437bc11e553b552ea8730913120bb37f0d01458c 2317 - Graphics/Characters/Skin/3/girl_dive_offset_xmas.png
 22d9f2a9a5bcc087781bcdf4ba7795920d49681c 3425 - Graphics/Characters/Skin/3/girl_fish_offset.png
+9cca4b19f1e57f029dffa1a63360b576a2946ebb 3599 - Graphics/Characters/Skin/3/girl_fish_offset_xmas.png
 206434bebfd61d8787c84e408fcf45309325dbb0 3988 - Graphics/Characters/Skin/3/girl_fishsurf_offset.png
+77f858101f0a22a355e592f1a9456a79923c42b6 4158 - Graphics/Characters/Skin/3/girl_fishsurf_offset_xmas.png
 6242d2f66a5e02874c644be2a3df78fefd7a3fdd 2211 - Graphics/Characters/Skin/3/girl_run.png
+c253c29e1b3f073da0269efb5de543e51ad068a2 2303 - Graphics/Characters/Skin/3/girl_run_xmas.png
 26a5b174e4fae8ca24858ecf5f73ab0d09865393 1772 - Graphics/Characters/Skin/3/girl_surf.png
 0c478521ac46b0237f4debc0b76767594a79443a 2518 - Graphics/Characters/Skin/3/girl_surf_offset.png
+b86e45332a7cf939f33cc941f0877a80e346e425 2593 - Graphics/Characters/Skin/3/girl_surf_offset_xmas.png
+49067816d0e808e5bf10710e94784f12c20c988c 1798 - Graphics/Characters/Skin/3/girl_surf_xmas.png
 8e3bcb1aaec2f28a27e786f0f33be32a66614734 2098 - Graphics/Characters/Skin/3/trainer_POKEMONTRAINER_Leaf.png
+c625df2b7304547ff8db749490739b1ae9815d65 2130 - Graphics/Characters/Skin/3/trainer_POKEMONTRAINER_Leaf_xmas.png
 ef8c1e17d3cfa3b12c9780f9a6141f03dcf6a1a5 2261 - Graphics/Characters/Skin/3/trainer_POKEMONTRAINER_Red.png
+0ea529925bb0103f65f726deaf2050ba162fa2c5 2301 - Graphics/Characters/Skin/3/trainer_POKEMONTRAINER_Red_xmas.png
 990ce06796d44bf8e632c74ce072c98b5fd659d6 2349 - Graphics/Characters/Skin/4/boy_bike.png
+82fabea56e2e182ecf42370195617e6142b908bd 2402 - Graphics/Characters/Skin/4/boy_bike_xmas.png
 6d204a421827e8ec7ddb6d27739d0c4091a3f9fd 2250 - Graphics/Characters/Skin/4/boy_dive_offset.png
+61a3c7d48d99be52d03d0ac8365884293ad33ba9 2358 - Graphics/Characters/Skin/4/boy_dive_offset_xmas.png
 d888a64656d6ef8290ae32ee785bb5c8e91f70b5 3320 - Graphics/Characters/Skin/4/boy_fish_offset.png
+c43bc4d44cf2f1521cf930d44e86db219612028e 3501 - Graphics/Characters/Skin/4/boy_fish_offset_xmas.png
 6e4052f26dcac4093b0d318f64d92e75be4dc8c3 4157 - Graphics/Characters/Skin/4/boy_fishsurf_offset.png
+3d592b06e166c4f5fea14c2fc39c2b9483a7a496 4223 - Graphics/Characters/Skin/4/boy_fishsurf_offset_xmas.png
 95fae12a166a25f8b244d1059f3331b966bf7ce7 2239 - Graphics/Characters/Skin/4/boy_run.png
+24f2133005e9ad7913128e5348291ac94cf94717 2269 - Graphics/Characters/Skin/4/boy_run_xmas.png
 f7c81bac9202fbdc2f7a9170c9ffbb4fb083694f 1775 - Graphics/Characters/Skin/4/boy_surf.png
 501cb88634c67a1478181fbf128b35d6ae0a370e 2431 - Graphics/Characters/Skin/4/boy_surf_offset.png
+087d68429c3b60b786ac2c7456a612b83a21806b 2502 - Graphics/Characters/Skin/4/boy_surf_offset_xmas.png
+1943b9e09f7407acc4c8951c5ac15568db2820ae 1845 - Graphics/Characters/Skin/4/boy_surf_xmas.png
 8717c460a7c95b6d645c0acfdb9395bd7051ce77 1114 - Graphics/Characters/Skin/4/crumbled.png
 9860c8c5a9330363ce38e0e66f72163a1593a8b8 2318 - Graphics/Characters/Skin/4/girl_bike.png
+7b747e7e75bffdb320291fcbfbdb607f7512456f 2382 - Graphics/Characters/Skin/4/girl_bike_xmas.png
 86fff9e6fe408b64b72c4a324891334dbefc9e4d 2210 - Graphics/Characters/Skin/4/girl_dive_offset.png
+b3237e3be962131c497d6bfee8ca59504b68f7c9 2317 - Graphics/Characters/Skin/4/girl_dive_offset_xmas.png
 77da12917384d7c6ec97f1faecd5423bfb019ee1 3424 - Graphics/Characters/Skin/4/girl_fish_offset.png
+2f8b21b7e885a4a2e240edda3f3612a31b63cce5 3599 - Graphics/Characters/Skin/4/girl_fish_offset_xmas.png
 0a815805720a37c620ea23eceebc8edafced60dc 3988 - Graphics/Characters/Skin/4/girl_fishsurf_offset.png
+be4ee216320ab2139435e7b8a9155c6c03ab9718 4157 - Graphics/Characters/Skin/4/girl_fishsurf_offset_xmas.png
 781533a5186deb19f5ddba4447359a7eb8c13f35 2211 - Graphics/Characters/Skin/4/girl_run.png
+658fb0f72710768d47816797233e0551b4dae297 2302 - Graphics/Characters/Skin/4/girl_run_xmas.png
 8ebce87201cb671d03cdc5d6cf2c7f7ba391d66a 1772 - Graphics/Characters/Skin/4/girl_surf.png
 ae881077e1cadeb90be161e792e13726a094e257 2518 - Graphics/Characters/Skin/4/girl_surf_offset.png
+6ad098c547e1098083d821d4ade1347b76cb33c9 2593 - Graphics/Characters/Skin/4/girl_surf_offset_xmas.png
+bbcd64f5f3fbee85d5a49191c5f8b049d54bd52e 1798 - Graphics/Characters/Skin/4/girl_surf_xmas.png
 d214e387f0cde2cfecfd26ae885f2027966d60de 2098 - Graphics/Characters/Skin/4/trainer_POKEMONTRAINER_Leaf.png
+d5e81eb84df43b72beac9b52561c803cc19d1a8b 2130 - Graphics/Characters/Skin/4/trainer_POKEMONTRAINER_Leaf_xmas.png
 7096bd5822aa1a073881c3eb4f5db9cf321c7164 2261 - Graphics/Characters/Skin/4/trainer_POKEMONTRAINER_Red.png
+e708296a12f99d78acda515c0b571efe235d9d8d 2301 - Graphics/Characters/Skin/4/trainer_POKEMONTRAINER_Red_xmas.png
 fc44fad90d9dc45817c8af0249bbe2b8688dd313 2349 - Graphics/Characters/Skin/5/boy_bike.png
+025c35fd265b76d0e427b13cde2bbd3f738c4be8 2402 - Graphics/Characters/Skin/5/boy_bike_xmas.png
 dd236e9fc5822588c3d9f598298a7a275bf9a1ea 2250 - Graphics/Characters/Skin/5/boy_dive_offset.png
+6fae488a5b5794e5f6d2fca7490a8978282b76ab 2358 - Graphics/Characters/Skin/5/boy_dive_offset_xmas.png
 cdde799a042ac5189f9e6c1e92d2b9fd214a2ed1 3320 - Graphics/Characters/Skin/5/boy_fish_offset.png
+0051ed2c2bfa456ad59f541808a0399ed053fb9d 3502 - Graphics/Characters/Skin/5/boy_fish_offset_xmas.png
 2b12339f38f983c6adb036793f8181a98a326530 4157 - Graphics/Characters/Skin/5/boy_fishsurf_offset.png
+9586451d8622a5057e8a527827b268fea914f65e 4223 - Graphics/Characters/Skin/5/boy_fishsurf_offset_xmas.png
 8261af895ea29b7aedb5b0ef35abc84ddadf7e6c 2240 - Graphics/Characters/Skin/5/boy_run.png
+17145c0ccbb76e724ed0d76eeb10d46ee244d1c9 2269 - Graphics/Characters/Skin/5/boy_run_xmas.png
 ed8b7f5c69ca5d3faa0f9578bfeb0d993032e052 1775 - Graphics/Characters/Skin/5/boy_surf.png
 f2a9a0cdf0512f28fb737f2b5dec66b5dfeeb255 2431 - Graphics/Characters/Skin/5/boy_surf_offset.png
+4894779d81775c21c91e1cce09d850ce290d263a 2502 - Graphics/Characters/Skin/5/boy_surf_offset_xmas.png
+6ed39b2281f311b13f9b7ef124442cb571d5474a 1845 - Graphics/Characters/Skin/5/boy_surf_xmas.png
 c5cf01865474055e153d27fc7efdbf33553d6513 1092 - Graphics/Characters/Skin/5/crumbled.png
 3827498c125eeba25837d4e7699b6c929f202edc 2318 - Graphics/Characters/Skin/5/girl_bike.png
+d71112b0ffe776139946c65fc303ed5d952fd17d 2382 - Graphics/Characters/Skin/5/girl_bike_xmas.png
 641b5199470286d32e530fb594b6f1f29c037b9f 2210 - Graphics/Characters/Skin/5/girl_dive_offset.png
+931628c7c980e2040880d9d01958aa3caa011197 2317 - Graphics/Characters/Skin/5/girl_dive_offset_xmas.png
 7ecfdf544a651862a5c4eac19e5f632df4ea47fe 3424 - Graphics/Characters/Skin/5/girl_fish_offset.png
+3c9aa3beaecfb11a67d18041eee4002ba73d7797 3599 - Graphics/Characters/Skin/5/girl_fish_offset_xmas.png
 b8cf09865fb97f12612639e48a87be157ea42c01 3988 - Graphics/Characters/Skin/5/girl_fishsurf_offset.png
+f4178196f4e4339859ce216750a13b57b3cc6e4c 4157 - Graphics/Characters/Skin/5/girl_fishsurf_offset_xmas.png
 4dd3bf3ac3a8d1e31e31084bce25143dd80cc8ae 2211 - Graphics/Characters/Skin/5/girl_run.png
+f87c47bca240a99df182c9f098a9663035f7b881 2303 - Graphics/Characters/Skin/5/girl_run_xmas.png
 70cfe3adacad9d68319794ee25edc66d46dc2c10 1773 - Graphics/Characters/Skin/5/girl_surf.png
 5274cd41353e492303ce2cb5931f279b5d5cc3d9 2518 - Graphics/Characters/Skin/5/girl_surf_offset.png
+b2c200fb678b34cd61d0bbeb59b009ce0c96315f 2594 - Graphics/Characters/Skin/5/girl_surf_offset_xmas.png
+0937a2b18a6119db2689fd325b79898912262b01 1798 - Graphics/Characters/Skin/5/girl_surf_xmas.png
 76862367c8e4e0d93e0364588159e390d0597d3a 2098 - Graphics/Characters/Skin/5/trainer_POKEMONTRAINER_Leaf.png
+986c13fc7498b8bafe8ecc6b2cea3b4e276cfa27 2130 - Graphics/Characters/Skin/5/trainer_POKEMONTRAINER_Leaf_xmas.png
 22808fb68648bc8e7c1cd0b8961eb94ac00fbf0c 2261 - Graphics/Characters/Skin/5/trainer_POKEMONTRAINER_Red.png
+44d5024faaa5e0b67fe57e4fd0ba3620a4d48b60 2301 - Graphics/Characters/Skin/5/trainer_POKEMONTRAINER_Red_xmas.png
 4f0309f546f9200c14b491ac16f2cd2e821bb1f0 2749 - Graphics/Characters/Swimming Shiny/ABOMASNOW.png
 38c293e620107564066b8de63aae0c117f84a761 2520 - Graphics/Characters/Swimming Shiny/ABSOL.png
 4bd2736f353460964f1a6178bbfad1954ac741cb 2462 - Graphics/Characters/Swimming Shiny/ACCELGOR.png
@@ -9174,6 +9272,7 @@ e8119eaee2d46647a32cc9c7615658d2879e64b8 2239 - Graphics/Characters/Swimming Shi
 5d17a8c01a9f5ff15230e13829f052658f9052c8 2622 - Graphics/Characters/Swimming Shiny/SNORLAX.png
 fdb132028547e471ccce8578b2c7e63188f3aaa0 1960 - Graphics/Characters/Swimming Shiny/SNORUNT.png
 f7b70c2c9ccf692c0a81c3bf474ebb5516dd5dae 2245 - Graphics/Characters/Swimming Shiny/SNOVER.png
+0d66392ac42f40275165bddae0f937785cf099f4 2699 - Graphics/Characters/Swimming Shiny/SNOVER_1.png
 815df702863aac41ea19bdf0ec9462976dd86eba 1960 - Graphics/Characters/Swimming Shiny/SNOWYGAST.png
 cf47c60e5a30846ff364dab8502cc3f6544525e4 2142 - Graphics/Characters/Swimming Shiny/SNUBBULL.png
 350516392b6edde0da40045089f3c3a4616643b3 2139 - Graphics/Characters/Swimming Shiny/SOBBLE.png
@@ -10231,6 +10330,7 @@ cd96ab6c7c7b72b7566c87ff281bace54a105bdd 2127 - Graphics/Characters/Swimming/SMO
 a88e1315ded5e5e90da6c2cb77c82324ed7ae17b 2622 - Graphics/Characters/Swimming/SNORLAX.png
 175b0122b6328b3b74dced4e8c01a453e69dd9cc 1958 - Graphics/Characters/Swimming/SNORUNT.png
 7425d80fce673d9a1df9ff58bf32f18cd16b7142 2245 - Graphics/Characters/Swimming/SNOVER.png
+3bbcb37d70019520547ad30573d68c8d7e5fdd86 2700 - Graphics/Characters/Swimming/SNOVER_1.png
 2777f1741ca5f1f73a656a29d4cfa3411e6c16da 1960 - Graphics/Characters/Swimming/SNOWYGAST.png
 5554c9b6851f10f70a96e1f4c0257673837ee37f 2145 - Graphics/Characters/Swimming/SNUBBULL.png
 eb3400dce6400e7f025c347784a10eb2fcb0f8b3 2017 - Graphics/Characters/Swimming/SOBBLE.png
@@ -10554,12 +10654,19 @@ f4a225dc051098d1aa3c68c927c47eefc7d083c9 402 - Graphics/Characters/berrytreeplan
 6ec030f77b41ec6168660e0a963b236802c1e45d 173 - Graphics/Characters/berrytreewet.png
 0803249c3f5d9105455a43454469318d6a6798a8 890 - Graphics/Characters/bike.png
 1693148788c305bfb4580367e8b64bb00b41f9c2 2344 - Graphics/Characters/boy_bike.png
+e75323072f76b2105b39e9d8527f60e0449b1de1 2391 - Graphics/Characters/boy_bike_xmas.png
 6b16495328dfb101bb31ae4b3bbcb2b18c713034 2243 - Graphics/Characters/boy_dive_offset.png
+2c16d22514edea7368eaf1030ee9447fb1937f0e 2350 - Graphics/Characters/boy_dive_offset_xmas.png
 9183d57773259d5bd8722aad3484d4caef0815a3 3308 - Graphics/Characters/boy_fish_offset.png
+473a4751fabbba26dcc859d7b797c8e2be7a93c5 3487 - Graphics/Characters/boy_fish_offset_xmas.png
 d2ae59d68e861473ecd1d74e2cafda97438c40de 4145 - Graphics/Characters/boy_fishsurf_offset.png
+6e59db0444cd0fb1c15f228b5e9c0d657b8f422c 4214 - Graphics/Characters/boy_fishsurf_offset_xmas.png
 2c42048a1d128871f3776371fb9439f46083fb73 2232 - Graphics/Characters/boy_run.png
+c54e2b8423dae0e5cf98358a7ba927e4901c2bda 2259 - Graphics/Characters/boy_run_xmas.png
 875671e5228c721a1a512be209af3361b6800c9a 1768 - Graphics/Characters/boy_surf.png
 db03a714cf6cff9c9913e59b242c1b4f67aa6f30 2424 - Graphics/Characters/boy_surf_offset.png
+76f71de98b2e38c13386b67d51e487a633152d10 2495 - Graphics/Characters/boy_surf_offset_xmas.png
+37b997085511e2efaaa65ba67019e0f7d05de8bc 1837 - Graphics/Characters/boy_surf_xmas.png
 6c55fe3cd3e8f41d3f9247988d37d5fdd814b425 1118 - Graphics/Characters/crumbled.png
 c389c6409713b980b7fcc68aa7d42c317079480b 865 - Graphics/Characters/doors1.png
 6b1b8a828c3b29a696ad7a9d8030bb66343949ad 5843 - Graphics/Characters/doors10.png
@@ -10574,12 +10681,19 @@ e52a96e58559318c7ef8f891bf01eb09b02f0293 758 - Graphics/Characters/doors7.png
 24187cd4b4419910ad4830ea893bd055a3784425 1026 - Graphics/Characters/e4wall.png
 ec8bdbd9bb8a087a4c5c64bdcef4f0d24aff668d 949 - Graphics/Characters/elevatorwall.png
 5f2fe83f815ed701e3efeb6a76d4e6c54ce0daad 2318 - Graphics/Characters/girl_bike.png
+5070363fe3ad61f944afbb98f761fd4ae161361c 2382 - Graphics/Characters/girl_bike_xmas.png
 e8379dc90cdaa7850eeae81b7d01788517159ce5 2206 - Graphics/Characters/girl_dive_offset.png
+39f53fea0896538bb133a01809b4dedb92de3ac3 2314 - Graphics/Characters/girl_dive_offset_xmas.png
 f9f96a71dd2390658b74c3d0ebeab2b78f28e48f 3419 - Graphics/Characters/girl_fish_offset.png
+6e8d732222515dd66681d5815a68b294d3a9f710 3595 - Graphics/Characters/girl_fish_offset_xmas.png
 c55868662f55fe11e66f6b750edc3375df2ee7aa 3982 - Graphics/Characters/girl_fishsurf_offset.png
+bef96cbcaabd763c0e4fc484de126c172a22dfea 4153 - Graphics/Characters/girl_fishsurf_offset_xmas.png
 9b99a605a2c97d007859bb09c9cbf2ea40e9755e 2211 - Graphics/Characters/girl_run.png
+725f5e18da135bd5f194fc99fedbbf74111743fb 2304 - Graphics/Characters/girl_run_xmas.png
 c25af8d99cd2c723aec36a3896dc7082555d51ba 1769 - Graphics/Characters/girl_surf.png
 453f4e8d2e9317d282b957392251009aaa14aea5 2515 - Graphics/Characters/girl_surf_offset.png
+d8062d240d797110921535c92a1cbcd632619332 2591 - Graphics/Characters/girl_surf_offset_xmas.png
+e09f0bbc15adcf878cfa0a037313db0de79381b0 1796 - Graphics/Characters/girl_surf_xmas.png
 a0ce8cad8d312dcd132095fa6685d3df59aec5b1 2297 - Graphics/Characters/phone001.png
 ce307a1b590324c179a9898138ebd5e537de325f 2075 - Graphics/Characters/trainer_AROMALADY.png
 26b210fbeed9d58c11f280c208ff9d71211ef05a 2163 - Graphics/Characters/trainer_BEAUTY.png
@@ -10590,7 +10704,9 @@ bcb8dd0a1c6a8218d25f404df8f30da7a72586af 2146 - Graphics/Characters/trainer_BIRD
 930edf8b4ccd510e44287f37cde4e3ae19091a42 2143 - Graphics/Characters/trainer_BURGLAR.png
 a876513df3cfb126b78b31d63ba9e94b11108444 2061 - Graphics/Characters/trainer_MUSICIAN.png
 09955a391a13afa5ec24cd1d56f738a259653290 2098 - Graphics/Characters/trainer_POKEMONTRAINER_Leaf.png
+1bff8871c0027727b6cd9c372c596f968dd43cac 2131 - Graphics/Characters/trainer_POKEMONTRAINER_Leaf_xmas.png
 36b2a81c0abee9cc8ac8da0cb050ea487627d9ad 2243 - Graphics/Characters/trainer_POKEMONTRAINER_Red.png
+68f51acb670cb3c3477ca35e8df0c1bd4fb94d7e 2288 - Graphics/Characters/trainer_POKEMONTRAINER_Red_xmas.png
 36b2a81c0abee9cc8ac8da0cb050ea487627d9ad 2243 - Graphics/Characters/trchar000.png
 543dcc1529fefeb0f427ea86c8a4ffdb0ed096e6 2098 - Graphics/Characters/trchar001.png
 7b0237ef4a79b82127b9f758e5fdde6d757ad5e1 2077 - Graphics/Characters/trchar001b.png
@@ -10716,6 +10832,10 @@ df9c6284202014654704f8e00afb8ca08c0067cf 2279 - Graphics/Characters/trchar139.pn
 64aab882e8a6f77481d637baae6706338ed90442 2233 - Graphics/Characters/trchar901.png
 f95b441f2ec7889075b081a6ff6dd62562b9332b 2155 - Graphics/Characters/trchar904.png
 f95b441f2ec7889075b081a6ff6dd62562b9332b 2155 - Graphics/Characters/trchar905.png
+68f51acb670cb3c3477ca35e8df0c1bd4fb94d7e 2288 - Graphics/Characters/xmas_santa_boy.png
+1bff8871c0027727b6cd9c372c596f968dd43cac 2131 - Graphics/Characters/xmas_santa_girl.png
+a41f43d4b3bac5c66719dc16317a243a4d3463d5 1815 - Graphics/Characters/xmas_skater_boy.png
+6f1cc5422829d1839b48dfe0b8be7423293928f4 1838 - Graphics/Characters/xmas_skater_girl.png
 9562060f06062380ac99f08c0600ffdd6abd3124 195 - Graphics/EBDX/Animations/Ballburst/BEASTBALL_eff.png
 cb591356b70f9cd609951cdf16bd40bcf2fd8813 1025 - Graphics/EBDX/Animations/Ballburst/BEASTBALL_particle.png
 a96c6ac4fcef90817e7aabf9e58d7db694954c56 1301 - Graphics/EBDX/Animations/Ballburst/BEASTBALL_ray.png
@@ -13869,6 +13989,8 @@ a3a3a5d3d25521eb9ce42ed4587dec773ade01f6 1087 - Graphics/Pokemon/Back shiny/SNIV
 13ff3c1b246d05d9ba10284440e423cd4f1a9622 2169 - Graphics/Pokemon/Back shiny/SNORLAX_1.png
 e0995e093e27f9616f496d53183268831ab3e2ae 926 - Graphics/Pokemon/Back shiny/SNORUNT.png
 655ced107beaf279e1f1d2e90bfcd26d8575a856 1801 - Graphics/Pokemon/Back shiny/SNOVER.png
+544131d88ebbc44676327354b08be52bd70683fd 1938 - Graphics/Pokemon/Back shiny/SNOVER_1.png
+d413018fd533a5f2dde0213c0c4c19bc0d9f00cf 1940 - Graphics/Pokemon/Back shiny/SNOVER_1_female.png
 e3b953dc3658dced64ab89d46eaf5a15175e1adf 1798 - Graphics/Pokemon/Back shiny/SNOVER_female.png
 3f100381ee80437e9a2edb3deff46a88c5f4162d 1338 - Graphics/Pokemon/Back shiny/SNOWYGAST.png
 1b865ccc800db64bf4bd4922dd2178d8e4fe0d7f 1146 - Graphics/Pokemon/Back shiny/SNUBBULL.png
@@ -15493,6 +15615,8 @@ e302f39a0858370a0b36a9eb63b2a40a8e398929 1632 - Graphics/Pokemon/Back/SNORLAX.pn
 cf0f62bec0faa889c46a15c8273fd69d1eccf15d 2169 - Graphics/Pokemon/Back/SNORLAX_1.png
 4eb245cfda962415d32e116d58dbe3a581e64474 900 - Graphics/Pokemon/Back/SNORUNT.png
 f61e67274930e3eb290a26397f6c4b4863c97f2c 1801 - Graphics/Pokemon/Back/SNOVER.png
+05cf320e4d4958ceca92682d62dbb41d60de6264 1938 - Graphics/Pokemon/Back/SNOVER_1.png
+d1589ed4667012d910bfd3a0b541e2737a07c7d2 1940 - Graphics/Pokemon/Back/SNOVER_1_female.png
 0dddfe02a6021453eeebbb5b254234ffb4550f41 1799 - Graphics/Pokemon/Back/SNOVER_female.png
 8c48d33ed31d59827ef6a3bf3bbbd65d022c659e 1338 - Graphics/Pokemon/Back/SNOWYGAST.png
 9efaa5b0cf291092bfc10efcd9e84600db56522c 1142 - Graphics/Pokemon/Back/SNUBBULL.png
@@ -17130,6 +17254,8 @@ da5326abc3c465ec4d60cf5f8f273bc612681d65 2091 - Graphics/Pokemon/Front shiny/SNE
 6950dc1f4a51245d5b889201e8c65b41f69b21bb 2510 - Graphics/Pokemon/Front shiny/SNORLAX_1.png
 4241d46b3639e2522f9bba8401c6cc1c9882e629 1394 - Graphics/Pokemon/Front shiny/SNORUNT.png
 f035a76f59d774e19b3611bef3985362a7243716 1753 - Graphics/Pokemon/Front shiny/SNOVER.png
+90a8471124efaa564dafe49b028d219dca13f855 1964 - Graphics/Pokemon/Front shiny/SNOVER_1.png
+c0a4c98e59711d1f6852d93326f3045585421476 2019 - Graphics/Pokemon/Front shiny/SNOVER_1_female.png
 5e0b81fed950a79858e3d3b4f426e79d79f8e80e 1820 - Graphics/Pokemon/Front shiny/SNOVER_female.png
 fc6901b4fd4d26a04ceb468783fa990a7b1dd5c0 1430 - Graphics/Pokemon/Front shiny/SNOWYGAST.png
 d9ec83950149210474d36f63cebfe27d14b7573c 1526 - Graphics/Pokemon/Front shiny/SNUBBULL.png
@@ -18767,6 +18893,8 @@ f0fac93b3ec640d873f5ebb2c900068bb5b2e6cb 1005 - Graphics/Pokemon/Front/SNOM.png
 55422d859191d59f2ae0eab227e410652902e9af 2510 - Graphics/Pokemon/Front/SNORLAX_1.png
 34b79d113eddb654936565c8b1f3fa00f4872de5 1352 - Graphics/Pokemon/Front/SNORUNT.png
 a809d94256ca676e84a2c24a6c162e7af812f084 1753 - Graphics/Pokemon/Front/SNOVER.png
+c92cfad2efad7a0c6031a90ea0a0240cb6a35140 1964 - Graphics/Pokemon/Front/SNOVER_1.png
+c01c8b1a8f3389e55d7d1548f6c45832d9215f83 2019 - Graphics/Pokemon/Front/SNOVER_1_female.png
 242fad7d0d87f579f3b6b4af8af42dd46362ef88 1820 - Graphics/Pokemon/Front/SNOVER_female.png
 43e56a9498048d2dfe1f4442709cc30cfcee39db 1430 - Graphics/Pokemon/Front/SNOWYGAST.png
 3a8fc4883d953d573b9a9929185285068e4d7e9c 1527 - Graphics/Pokemon/Front/SNUBBULL.png
@@ -20325,6 +20453,7 @@ d9bd11da23abe07a5b48af3bf5714d4548067194 985 - Graphics/Pokemon/Icons shiny/SNEA
 b12a1e1a1643a741edab0799dfb59a54b7b89a77 1188 - Graphics/Pokemon/Icons shiny/SNORLAX_1.png
 246e107be77d13432caf9730a573748e90cd02d4 735 - Graphics/Pokemon/Icons shiny/SNORUNT.png
 edfe094c524c664bf614e1e6603c967c00a74187 1220 - Graphics/Pokemon/Icons shiny/SNOVER.png
+277b0090e21878ac051a9ed413ae7cb875370134 1261 - Graphics/Pokemon/Icons shiny/SNOVER_1.png
 0519256b8918e775ac62cc7e17711c49869f3ef3 482 - Graphics/Pokemon/Icons shiny/SNOWYGAST.png
 cd2b61ff9467a5a522eba19106a4febd8f04c778 1276 - Graphics/Pokemon/Icons shiny/SNUBBULL.png
 4a58a8c928243c0088dc6342b7d1493f224268f9 967 - Graphics/Pokemon/Icons shiny/SOBBLE.png
@@ -21867,6 +21996,7 @@ eb59211ee5914a90b5a9bfe8c9c5e087f7a03fdd 838 - Graphics/Pokemon/Icons/SNIVY.png
 c4c05c9f0ada0d94e6ff80c39ae4de4ef6cf6b3e 1164 - Graphics/Pokemon/Icons/SNORLAX_1.png
 f1c502c46fbff0617467e6e03e4804e1ad986a1d 690 - Graphics/Pokemon/Icons/SNORUNT.png
 d063089a8998d88a86b55bcaddb4f435cd292257 818 - Graphics/Pokemon/Icons/SNOVER.png
+7cd718b97ad88a27c3f2f2105dfe490588e6ff84 1060 - Graphics/Pokemon/Icons/SNOVER_1.png
 683aed781ac8792109f4e9620b67c0db5d52504a 466 - Graphics/Pokemon/Icons/SNOWYGAST.png
 c3dfdfca40221ba7386217367d227e6ce0db78fe 841 - Graphics/Pokemon/Icons/SNUBBULL.png
 14238b0a1160a51a654e9746987afb41d1700dbc 926 - Graphics/Pokemon/Icons/SOBBLE.png
@@ -22219,7 +22349,7 @@ ac63c4d6cfb5e40a745f67764f1b44a5e61ae41f 8813 - Graphics/Tilesets/Mansion interi
 3611cd081df0336b7a24ecf0b6858bdc9e1e9770 7209 - Graphics/Tilesets/Mart interior.png
 d57fc3b7cc08be7a0b098dacffa4844e7674dd5a 13795 - Graphics/Tilesets/Multiplayer rooms.png
 10da5ad3950124f9bd61bb9ca2a6f5fb2985687d 8169 - Graphics/Tilesets/Museum interior.png
-d2e5fe61b194ceebbba425b254e258e14e216bee 768393 - Graphics/Tilesets/Outside.png
+ea96f3ae95a59dc8033492ae160bd8a67bf71bc3 776495 - Graphics/Tilesets/Outside.png
 1230fcf928a7bb368a039bf1093e2e4a1c2ad3b6 532079 - Graphics/Tilesets/Outside3.png
 a2d5cc5ffda861cbc4db0bf40f8078edca406431 394617 - Graphics/Tilesets/PinkTree.png
 e3e39dcd78de8edb840f664cc7dc9e79d33f5049 13116 - Graphics/Tilesets/Poke Centre interior.png
@@ -24155,16 +24285,16 @@ f8650b942f6c2c560dd8d0911fc92749a45be571 1875 - Pokemon Sunday (macOS).app/Conte
 316b58628dc5eab73e84b0b326aad99d1a8d3637 37487 - Pokemon Sunday (macOS).app/Contents/Resources/icon.icns
 e8d38294d96b403843cd80b0f063a9dfe3f3e6c6 53332 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-101300.nib
 7df312295378f2b1d5b79c926ad89c13c3338f59 53357 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-110000.nib
-120c7551d0dc51af76bad4d6c3399ecff8c30af3 2987 - README.md
+4e339daec912a1e63fe8ca470e4658b6e040c209 2909 - README.md
 f7a93d01ffdd225021c053e176216c09009d8935 758272 - RGSS104E.dll
-c38086956b759aa232a6550e8bcd851c226ed602 4914 - credits.txt
+a9a37069ec10c91015a40c8bac89f52c6c9e98e8 5050 - credits.txt
 f09a21a1a743b13f017dae3ab4924090bb003cb9 2737 - install-linux-launcher.sh
 83a393030a50ab4ebe5410f7a9db2b2668bbf62a 198664 - lib/libcrypt.so.1
 bcf22dc6752390d88f7c05ed58d3081d49f86948 47672 - lib/libffi.so.8
 07fc39899888071657f9197fe4a9cc01c98e860d 352304 - lib/libgomp.so.1
 0cb6a603b20396467b11936ad90e03a59262221c 8782785 - lib/libruby.so.3.1
 a7b39d602d55bad27836a27eb0fa1bd4b3eff1d7 129016 - lib/libyaml-0.so.2
-cf1753933aae7a635740f314e8fc18766d12ddce 65206 - log
+4f146d07fe0d6a780bd462c604f96c5922b48cd1 73976 - log
 715034461981b01d8e830449a4d3fa3cb025989e 7583 - mkxp.json
 14f81ea360128d1d1c912d3703240da95017f2e5 46742 - pokecommunity_post_v3.txt
 5ebfefbbc4ae32c3d56fee3c374cbf97ac2e967f 4146440 - soundfont.sf2

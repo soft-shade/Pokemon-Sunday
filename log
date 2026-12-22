@@ -11,7 +11,19 @@ fluidsynth: error: function fluid_stat is a stub, always returning -1
 fluidsynth: error: function fluid_file_test is a stub, always returning true
 fluidsynth: error: function fluid_file_test is a stub, always returning true
 fluidsynth: error: function fluid_stat is a stub, always returning -1
-RGSS thread ack'd request after 20 ms 
+*** BUG ***
+In pixman_region_union_rect: Invalid rectangle passed
+Set a breakpoint on '_pixman_log_error' to debug
+
+*** BUG ***
+In pixman_region_union_rect: Invalid rectangle passed
+Set a breakpoint on '_pixman_log_error' to debug
+
+*** BUG ***
+In pixman_region_union_rect: Invalid rectangle passed
+Set a breakpoint on '_pixman_log_error' to debug
+
+RGSS thread ack'd request after 10 ms 
 GPU Cache Max: 16384
 -------------------------------------------------------------------------------
 Pokemon Sunday 3.0 Output Window
@@ -71,652 +83,743 @@ Running data from cache...
 Successfully loaded all Elite Battle: DX data.
 
 [Sunday] font in use: "Power Green"
-[BUG] Segmentation fault at 0x000079bca2c641e0
+[Tower Records] upload victory_normal 111600: HTTP 403 { "error": { "code": 403, "message": "Missing or insufficient permissions.", "status": "PERMISSION_DENIED" } } 
+[Player Stats] updated: HTTP 403 { "error": { "code": 403, "message": "Missing or insufficient permissions.", "status": "PERMISSION_DENIED" } } 
+[Tower Records] upload champion_types 1: HTTP 403 { "error": { "code": 403, "message": "Missing or insufficient permissions.", "status": "PERMISSION_DENIED" } } 
+[BUG] Segmentation fault at 0x00007e45eac90d70
 ruby 3.1.3p185 (2022-11-24 revision 4d85560cf6) [x86_64-linux]
 
 -- Machine register context ------------------------------------------------
- RIP: 0x00005a66f63a555b RBP: 0x00000000068d3b3c RSP: 0x000079bc86ffc890
- RAX: 0x000079bc6e5c6800 RBX: 0x000079bca2c641e0 RCX: 0x00000000068d3b3c
- RDX: 0x00000000068d3b3c RDI: 0x000079bc86ffc910 RSI: 0x000079bc86ffc915
+ RIP: 0x00006512ddce455b RBP: 0x00000000068d3b3c RSP: 0x00007e45d15ae890
+ RAX: 0x00007e45b65f3390 RBX: 0x00007e45eac90d70 RCX: 0x00000000068d3b3c
+ RDX: 0x00000000068d3b3c RDI: 0x00007e45d15ae910 RSI: 0x00007e45d15ae915
   R8: 0x0000000000000000  R9: 0x000000000000002e R10: 0x0000000000000000
- R11: 0x650b5b49168a2fb1 R12: 0x000079bc86ffc910 R13: 0x000079bc6d354b90
- R14: 0x000079bc86ffc8d0 R15: 0x00007ffc98bcaa30 EFL: 0x0000000000210202
+ R11: 0x2d94d8995a8de30a R12: 0x00007e45d15ae910 R13: 0x00007e45b5354ae0
+ R14: 0x00007e45d15ae8d0 R15: 0x00007ffddb033f60 EFL: 0x0000000000210202
 
 -- C level backtrace information -------------------------------------------
-/home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1(0x79bc9d0e0c79) [0x79bc9d0e0c79]
-/home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1(0x79bc9d0e6439) [0x79bc9d0e6439]
-/home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1(0x79bc9cee60d4) [0x79bc9cee60d4]
-/home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1(0x79bc9d03a83f) [0x79bc9d03a83f]
-/lib/x86_64-linux-gnu/libc.so.6(__restore_rt+0x0) [0x79bc9ca45330]
-./Pokemon Sunday (Linux)(0xaea55b) [0x5a66f63a555b]
-./Pokemon Sunday (Linux)(0xab1ce4) [0x5a66f636cce4]
-./Pokemon Sunday (Linux)(0xab23e0) [0x5a66f636d3e0]
-./Pokemon Sunday (Linux)(0xab4f1b) [0x5a66f636ff1b]
-./Pokemon Sunday (Linux)(0x142959) [0x5a66f59fd959]
-./Pokemon Sunday (Linux)(0x1436e8) [0x5a66f59fe6e8]
-./Pokemon Sunday (Linux)(0x114d5c) [0x5a66f59cfd5c]
-./Pokemon Sunday (Linux)(0x61c90a) [0x5a66f5ed790a]
-./Pokemon Sunday (Linux)(0x663a2d) [0x5a66f5f1ea2d]
-/lib/x86_64-linux-gnu/libc.so.6(0x9c874) [0x79bc9ca9c874]
-/lib/x86_64-linux-gnu/libc.so.6(0x129b0c) [0x79bc9cb29b0c]
+/home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1(0x7e45e34e0c79) [0x7e45e34e0c79]
+/home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1(0x7e45e34e6439) [0x7e45e34e6439]
+/home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1(0x7e45e32e60d4) [0x7e45e32e60d4]
+/home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1(0x7e45e343a83f) [0x7e45e343a83f]
+/lib/x86_64-linux-gnu/libc.so.6(__restore_rt+0x0) [0x7e45e2e45330]
+./Pokemon Sunday (Linux)(0xaea55b) [0x6512ddce455b]
+./Pokemon Sunday (Linux)(0xab1ce4) [0x6512ddcabce4]
+./Pokemon Sunday (Linux)(0xab23e0) [0x6512ddcac3e0]
+./Pokemon Sunday (Linux)(0xab4f1b) [0x6512ddcaef1b]
+./Pokemon Sunday (Linux)(0x142959) [0x6512dd33c959]
+./Pokemon Sunday (Linux)(0x1436e8) [0x6512dd33d6e8]
+./Pokemon Sunday (Linux)(0x114d5c) [0x6512dd30ed5c]
+./Pokemon Sunday (Linux)(0x61c90a) [0x6512dd81690a]
+./Pokemon Sunday (Linux)(0x663a2d) [0x6512dd85da2d]
+/lib/x86_64-linux-gnu/libc.so.6(0x9c874) [0x7e45e2e9c874]
+/lib/x86_64-linux-gnu/libc.so.6(0x129b0c) [0x7e45e2f29b0c]
 
 -- Other runtime information -----------------------------------------------
 
 * Process memory map:
 
-5a66f58bb000-5a66f598a000 r--p 00000000 103:02 19835201                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/Pokemon Sunday (Linux)
-5a66f598a000-5a66f63cd000 r-xp 000cf000 103:02 19835201                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/Pokemon Sunday (Linux)
-5a66f63cd000-5a66f6792000 r--p 00b12000 103:02 19835201                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/Pokemon Sunday (Linux)
-5a66f6792000-5a66f6818000 r--p 00ed6000 103:02 19835201                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/Pokemon Sunday (Linux)
-5a66f6818000-5a66f68f4000 rw-p 00f5c000 103:02 19835201                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/Pokemon Sunday (Linux)
-5a66f68f4000-5a66f6a4b000 rw-p 00000000 00:00 0 
-5a672a8ba000-5a672ad06000 rw-p 00000000 00:00 0                          [heap]
-79bc1c000000-79bc1c09a000 rw-p 00000000 00:00 0 
-79bc1c09a000-79bc20000000 ---p 00000000 00:00 0 
-79bc20000000-79bc20021000 rw-p 00000000 00:00 0 
-79bc20021000-79bc24000000 ---p 00000000 00:00 0 
-79bc24000000-79bc27ff3000 rw-p 00000000 00:00 0 
-79bc27ff3000-79bc28000000 ---p 00000000 00:00 0 
-79bc28000000-79bc2bfeb000 rw-p 00000000 00:00 0 
-79bc2bfeb000-79bc2c000000 ---p 00000000 00:00 0 
-79bc2c000000-79bc2c021000 rw-p 00000000 00:00 0 
-79bc2c021000-79bc30000000 ---p 00000000 00:00 0 
-79bc30000000-79bc33ffa000 rw-p 00000000 00:00 0 
-79bc33ffa000-79bc34000000 ---p 00000000 00:00 0 
-79bc34000000-79bc34021000 rw-p 00000000 00:00 0 
-79bc34021000-79bc38000000 ---p 00000000 00:00 0 
-79bc3c000000-79bc3c021000 rw-p 00000000 00:00 0 
-79bc3c021000-79bc40000000 ---p 00000000 00:00 0 
-79bc44000000-79bc44021000 rw-p 00000000 00:00 0 
-79bc44021000-79bc48000000 ---p 00000000 00:00 0 
-79bc4c000000-79bc4c021000 rw-p 00000000 00:00 0 
-79bc4c021000-79bc50000000 ---p 00000000 00:00 0 
-79bc50400000-79bc5169c000 r--s 00000000 103:02 19835201                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/Pokemon Sunday (Linux)
-79bc516af000-79bc5172f000 rw-s 100817000 00:0f 69                        anon_inode:i915.gem
-79bc5172f000-79bc5173f000 rw-s 10501d000 00:0f 69                        anon_inode:i915.gem
-79bc5173f000-79bc5175f000 rw-s 1007f7000 00:0f 69                        anon_inode:i915.gem
-79bc517a0000-79bc517b0000 rw-s 101627000 00:0f 69                        anon_inode:i915.gem
-79bc517c8000-79bc517d8000 rw-s 10962b000 00:0f 69                        anon_inode:i915.gem
-79bc51858000-79bc5185c000 rw-s 1082f7000 00:0f 69                        anon_inode:i915.gem
-79bc5185c000-79bc51860000 rw-s 1082f3000 00:0f 69                        anon_inode:i915.gem
-79bc51866000-79bc51868000 rw-s 1082eb000 00:0f 69                        anon_inode:i915.gem
-79bc51872000-79bc51874000 rw-s 1082df000 00:0f 69                        anon_inode:i915.gem
-79bc51874000-79bc51876000 rw-s 1082dd000 00:0f 69                        anon_inode:i915.gem
-79bc51876000-79bc51878000 rw-s 1049ba000 00:0f 69                        anon_inode:i915.gem
-79bc51878000-79bc5187c000 rw-s 1082d9000 00:0f 69                        anon_inode:i915.gem
-79bc5187c000-79bc51880000 rw-s 1082d5000 00:0f 69                        anon_inode:i915.gem
-79bc518c0000-79bc518c8000 rw-s 10497d000 00:0f 69                        anon_inode:i915.gem
-79bc518d8000-79bc518da000 rw-s 100647000 00:0f 69                        anon_inode:i915.gem
-79bc518da000-79bc518dc000 rw-s 104073000 00:0f 69                        anon_inode:i915.gem
-79bc518dc000-79bc518de000 rw-s 104071000 00:0f 69                        anon_inode:i915.gem
-79bc518de000-79bc518e0000 rw-s 10406f000 00:0f 69                        anon_inode:i915.gem
-79bc518ea000-79bc518fa000 rw-s 10960b000 00:0f 69                        anon_inode:i915.gem
-79bc518fa000-79bc5190a000 rw-s 104c6d000 00:0f 69                        anon_inode:i915.gem
-79bc5190e000-79bc51b0e000 rw-s 1093fb000 00:0f 69                        anon_inode:i915.gem
-79bc51b0e000-79bc51b0f000 ---p 00000000 00:00 0 
-79bc51b0f000-79bc5230f000 rw-p 00000000 00:00 0 
-79bc5230f000-79bc5231f000 rw-s 104efd000 00:0f 69                        anon_inode:i915.gem
-79bc5231f000-79bc52320000 ---p 00000000 00:00 0 
-79bc52320000-79bc52b20000 rw-p 00000000 00:00 0 
-79bc52b20000-79bc52d20000 rw-s 107ffd000 00:0f 69                        anon_inode:i915.gem
-79bc53200000-79bc53407000 r--s 00000000 103:02 18619036                  /usr/lib/x86_64-linux-gnu/libc.so.6
-79bc53600000-79bc53e61000 r--s 00000000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
-79bc54000000-79bc54021000 rw-p 00000000 00:00 0 
-79bc54021000-79bc58000000 ---p 00000000 00:00 0 
-79bc58164000-79bc58558000 rw-p 00000000 00:00 0 
-79bc5855c000-79bc58bc0000 rw-p 00000000 00:00 0 
-79bc58bc0000-79bc58bc1000 ---p 00000000 00:00 0 
-79bc58bc1000-79bc58c62000 rw-p 00000000 00:00 0 
-79bc58c62000-79bc58c63000 ---p 00000000 00:00 0 
-79bc58c63000-79bc58d04000 rw-p 00000000 00:00 0 
-79bc58d04000-79bc58d05000 ---p 00000000 00:00 0 
-79bc58d05000-79bc58da6000 rw-p 00000000 00:00 0 
-79bc58da6000-79bc58da7000 ---p 00000000 00:00 0 
-79bc58da7000-79bc58e48000 rw-p 00000000 00:00 0 
-79bc58e48000-79bc58e49000 ---p 00000000 00:00 0 
-79bc58e49000-79bc58eea000 rw-p 00000000 00:00 0 
-79bc58eea000-79bc58eeb000 ---p 00000000 00:00 0 
-79bc58eeb000-79bc58f8c000 rw-p 00000000 00:00 0 
-79bc58f8c000-79bc58f8d000 ---p 00000000 00:00 0 
-79bc58f8d000-79bc5902e000 rw-p 00000000 00:00 0 
-79bc5902e000-79bc5902f000 ---p 00000000 00:00 0 
-79bc5902f000-79bc590d0000 rw-p 00000000 00:00 0 
-79bc590d0000-79bc590d1000 ---p 00000000 00:00 0 
-79bc590d1000-79bc59172000 rw-p 00000000 00:00 0 
-79bc59172000-79bc59173000 ---p 00000000 00:00 0 
-79bc59173000-79bc59214000 rw-p 00000000 00:00 0 
-79bc59214000-79bc59215000 ---p 00000000 00:00 0 
-79bc59215000-79bc592b6000 rw-p 00000000 00:00 0 
-79bc592b6000-79bc592b7000 ---p 00000000 00:00 0 
-79bc592b7000-79bc59358000 rw-p 00000000 00:00 0 
-79bc59358000-79bc59359000 ---p 00000000 00:00 0 
-79bc59359000-79bc593fa000 rw-p 00000000 00:00 0 
-79bc593fa000-79bc593fb000 ---p 00000000 00:00 0 
-79bc593fb000-79bc5949c000 rw-p 00000000 00:00 0 
-79bc5949c000-79bc5949d000 ---p 00000000 00:00 0 
-79bc5949d000-79bc5953e000 rw-p 00000000 00:00 0 
-79bc5953e000-79bc5953f000 ---p 00000000 00:00 0 
-79bc5953f000-79bc595e0000 rw-p 00000000 00:00 0 
-79bc595e0000-79bc595e1000 ---p 00000000 00:00 0 
-79bc595e1000-79bc59682000 rw-p 00000000 00:00 0 
-79bc59682000-79bc59683000 ---p 00000000 00:00 0 
-79bc59683000-79bc59724000 rw-p 00000000 00:00 0 
-79bc59724000-79bc59725000 ---p 00000000 00:00 0 
-79bc59725000-79bc597c6000 rw-p 00000000 00:00 0 
-79bc597c6000-79bc597c7000 ---p 00000000 00:00 0 
-79bc597c7000-79bc59868000 rw-p 00000000 00:00 0 
-79bc59868000-79bc59869000 ---p 00000000 00:00 0 
-79bc59869000-79bc5990a000 rw-p 00000000 00:00 0 
-79bc5990a000-79bc5990b000 ---p 00000000 00:00 0 
-79bc5990b000-79bc599ac000 rw-p 00000000 00:00 0 
-79bc599ac000-79bc599ad000 ---p 00000000 00:00 0 
-79bc599ad000-79bc59a4e000 rw-p 00000000 00:00 0 
-79bc59a4e000-79bc59a4f000 ---p 00000000 00:00 0 
-79bc59a4f000-79bc59af0000 rw-p 00000000 00:00 0 
-79bc59af0000-79bc59af1000 ---p 00000000 00:00 0 
-79bc59af1000-79bc59b92000 rw-p 00000000 00:00 0 
-79bc59b92000-79bc59b93000 ---p 00000000 00:00 0 
-79bc59b93000-79bc59c34000 rw-p 00000000 00:00 0 
-79bc59c34000-79bc59c35000 ---p 00000000 00:00 0 
-79bc59c35000-79bc59cd6000 rw-p 00000000 00:00 0 
-79bc59cd6000-79bc59cd7000 ---p 00000000 00:00 0 
-79bc59cd7000-79bc59d78000 rw-p 00000000 00:00 0 
-79bc59d78000-79bc59d79000 ---p 00000000 00:00 0 
-79bc59d79000-79bc59e1a000 rw-p 00000000 00:00 0 
-79bc59e1a000-79bc59e1b000 ---p 00000000 00:00 0 
-79bc59e1b000-79bc59ebc000 rw-p 00000000 00:00 0 
-79bc59ebc000-79bc59ebd000 ---p 00000000 00:00 0 
-79bc59ebd000-79bc59f5e000 rw-p 00000000 00:00 0 
-79bc59f5e000-79bc59f5f000 ---p 00000000 00:00 0 
-79bc59f5f000-79bc5a000000 rw-p 00000000 00:00 0 
-79bc5a000000-79bc5c021000 rw-p 00000000 00:00 0 
-79bc5c021000-79bc60000000 ---p 00000000 00:00 0 
-79bc60004000-79bc604e0000 rw-p 00000000 00:00 0 
-79bc60664000-79bc607f8000 rw-p 00000000 00:00 0 
-79bc607f9000-79bc607fa000 ---p 00000000 00:00 0 
-79bc607fa000-79bc60ffa000 rw-p 00000000 00:00 0 
-79bc60ffa000-79bc60ffb000 ---p 00000000 00:00 0 
-79bc60ffb000-79bc617fb000 rw-p 00000000 00:00 0 
-79bc617fb000-79bc617fc000 ---p 00000000 00:00 0 
-79bc617fc000-79bc61ffc000 rw-p 00000000 00:00 0 
-79bc61ffc000-79bc61ffd000 ---p 00000000 00:00 0 
-79bc61ffd000-79bc627fd000 rw-p 00000000 00:00 0 
-79bc627fd000-79bc627fe000 ---p 00000000 00:00 0 
-79bc627fe000-79bc62ffe000 rw-p 00000000 00:00 0 
-79bc62ffe000-79bc62fff000 ---p 00000000 00:00 0 
-79bc62fff000-79bc637ff000 rw-p 00000000 00:00 0 
-79bc637ff000-79bc63800000 ---p 00000000 00:00 0 
-79bc63800000-79bc64000000 rw-p 00000000 00:00 0 
-79bc64000000-79bc64021000 rw-p 00000000 00:00 0 
-79bc64021000-79bc68000000 ---p 00000000 00:00 0 
-79bc68000000-79bc68021000 rw-p 00000000 00:00 0 
-79bc68021000-79bc6c000000 ---p 00000000 00:00 0 
-79bc6c000000-79bc6fff8000 rw-p 00000000 00:00 0 
-79bc6fff8000-79bc70000000 ---p 00000000 00:00 0 
-79bc70000000-79bc74000000 rw-s 00000000 00:01 20685                      /memfd:pulseaudio (deleted)
-79bc74000000-79bc74021000 rw-p 00000000 00:00 0 
-79bc74021000-79bc78000000 ---p 00000000 00:00 0 
-79bc78000000-79bc7c000000 rw-s 00000000 00:01 20684                      /memfd:pulseaudio (deleted)
-79bc7c000000-79bc7c021000 rw-p 00000000 00:00 0 
-79bc7c021000-79bc80000000 ---p 00000000 00:00 0 
-79bc80000000-79bc80021000 rw-p 00000000 00:00 0 
-79bc80021000-79bc84000000 ---p 00000000 00:00 0 
-79bc84004000-79bc84228000 rw-p 00000000 00:00 0 
-79bc84228000-79bc845f9000 rw-p 00000000 00:00 0 
-79bc845f9000-79bc845fa000 ---p 00000000 00:00 0 
-79bc845fa000-79bc84dfa000 rw-p 00000000 00:00 0 
-79bc84dfa000-79bc84dfb000 ---p 00000000 00:00 0 
-79bc84dfb000-79bc855fb000 rw-p 00000000 00:00 0 
-79bc855fb000-79bc857fb000 rw-s 1099fb000 00:0f 69                        anon_inode:i915.gem
-79bc857fb000-79bc857fc000 ---p 00000000 00:00 0 
-79bc857fc000-79bc85ffc000 rw-p 00000000 00:00 0 
-79bc85ffc000-79bc85ffd000 ---p 00000000 00:00 0 
-79bc85ffd000-79bc867fd000 rw-p 00000000 00:00 0 
-79bc867fd000-79bc867fe000 ---p 00000000 00:00 0 
-79bc867fe000-79bc86ffe000 rw-p 00000000 00:00 0 
-79bc86ffe000-79bc86fff000 ---p 00000000 00:00 0 
-79bc86fff000-79bc877ff000 rw-p 00000000 00:00 0 
-79bc877ff000-79bc87800000 ---p 00000000 00:00 0 
-79bc87800000-79bc88000000 rw-p 00000000 00:00 0 
-79bc88000000-79bc88021000 rw-p 00000000 00:00 0 
-79bc88021000-79bc8c000000 ---p 00000000 00:00 0 
-79bc8c004000-79bc8c0b0000 rw-p 00000000 00:00 0 
-79bc8c0b1000-79bc8c1d2000 rw-p 00000000 00:00 0 
-79bc8c1d2000-79bc8c1f2000 rw-s 10212f000 00:0f 69                        anon_inode:i915.gem
-79bc8c1f8000-79bc8c29c000 rw-p 00000000 00:00 0 
-79bc8c29d000-79bc8c2ad000 rw-s 10823d000 00:0f 69                        anon_inode:i915.gem
-79bc8c2ad000-79bc8c2bd000 rw-s 10822d000 00:0f 69                        anon_inode:i915.gem
-79bc8c2bd000-79bc8c2be000 ---p 00000000 00:00 0 
-79bc8c2be000-79bc8cabe000 rw-p 00000000 00:00 0 
-79bc8cabe000-79bc8cabf000 ---p 00000000 00:00 0 
-79bc8cabf000-79bc8d2bf000 rw-p 00000000 00:00 0 
-79bc8d2bf000-79bc8d400000 rw-s 00000000 103:02 17695250                  /home/ryan.underwood/.cache/mesa_shader_cache/index
-79bc8d400000-79bc8d600000 rw-s 10881d000 00:0f 69                        anon_inode:i915.gem
-79bc8d600000-79bc8d601000 r--p 00000000 103:02 18618646                  /usr/lib/x86_64-linux-gnu/libicudata.so.74.2
-79bc8d601000-79bc8d602000 r-xp 00001000 103:02 18618646                  /usr/lib/x86_64-linux-gnu/libicudata.so.74.2
-79bc8d602000-79bc8f35e000 r--p 00002000 103:02 18618646                  /usr/lib/x86_64-linux-gnu/libicudata.so.74.2
-79bc8f35e000-79bc8f35f000 r--p 01d5d000 103:02 18618646                  /usr/lib/x86_64-linux-gnu/libicudata.so.74.2
-79bc8f35f000-79bc8f360000 rw-p 01d5e000 103:02 18618646                  /usr/lib/x86_64-linux-gnu/libicudata.so.74.2
-79bc8f360000-79bc8f380000 rw-s 10210f000 00:0f 69                        anon_inode:i915.gem
-79bc8f380000-79bc8f400000 rw-s 100777000 00:0f 69                        anon_inode:i915.gem
-79bc8f400000-79bc8f468000 r--p 00000000 103:02 18623201                  /usr/lib/x86_64-linux-gnu/libicuuc.so.74.2
-79bc8f468000-79bc8f56d000 r-xp 00068000 103:02 18623201                  /usr/lib/x86_64-linux-gnu/libicuuc.so.74.2
-79bc8f56d000-79bc8f5f7000 r--p 0016d000 103:02 18623201                  /usr/lib/x86_64-linux-gnu/libicuuc.so.74.2
-79bc8f5f7000-79bc8f60a000 r--p 001f7000 103:02 18623201                  /usr/lib/x86_64-linux-gnu/libicuuc.so.74.2
-79bc8f60a000-79bc8f60b000 rw-p 0020a000 103:02 18623201                  /usr/lib/x86_64-linux-gnu/libicuuc.so.74.2
-79bc8f60b000-79bc8f60d000 rw-p 00000000 00:00 0 
-79bc8f60e000-79bc8f61e000 rw-s 10821d000 00:0f 69                        anon_inode:i915.gem
-79bc8f61e000-79bc8f64d000 r--p 00000000 103:02 18623509                  /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.14
-79bc8f64d000-79bc8f7b3000 r-xp 0002f000 103:02 18623509                  /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.14
-79bc8f7b3000-79bc8f7f5000 r--p 00195000 103:02 18623509                  /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.14
-79bc8f7f5000-79bc8f7fe000 r--p 001d6000 103:02 18623509                  /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.14
-79bc8f7fe000-79bc8f7ff000 rw-p 001df000 103:02 18623509                  /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.14
-79bc8f7ff000-79bc8f800000 rw-p 00000000 00:00 0 
-79bc8f800000-79bc8f89d000 r--p 00000000 103:02 18623550                  /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
-79bc8f89d000-79bc8f9e5000 r-xp 0009d000 103:02 18623550                  /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
-79bc8f9e5000-79bc8fa6c000 r--p 001e5000 103:02 18623550                  /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
-79bc8fa6c000-79bc8fa77000 r--p 0026b000 103:02 18623550                  /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
-79bc8fa77000-79bc8fa7a000 rw-p 00276000 103:02 18623550                  /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
-79bc8fa7a000-79bc8fa7e000 rw-p 00000000 00:00 0 
-79bc8fa81000-79bc8faa1000 rw-s 104ffd000 00:0f 69                        anon_inode:i915.gem
-79bc8faa1000-79bc8fab1000 rw-s 10403d000 00:0f 69                        anon_inode:i915.gem
-79bc8fab1000-79bc8fac1000 rw-s 100767000 00:0f 69                        anon_inode:i915.gem
-79bc8fac1000-79bc8fae1000 rw-s 10488d000 00:0f 69                        anon_inode:i915.gem
-79bc8fae1000-79bc8fb21000 rw-s 105bfd000 00:0f 69                        anon_inode:i915.gem
-79bc8fb21000-79bc8fb2f000 r--p 00000000 103:02 18613215                  /usr/lib/x86_64-linux-gnu/libtinfo.so.6.4
-79bc8fb2f000-79bc8fb42000 r-xp 0000e000 103:02 18613215                  /usr/lib/x86_64-linux-gnu/libtinfo.so.6.4
-79bc8fb42000-79bc8fb50000 r--p 00021000 103:02 18613215                  /usr/lib/x86_64-linux-gnu/libtinfo.so.6.4
-79bc8fb50000-79bc8fb54000 r--p 0002e000 103:02 18613215                  /usr/lib/x86_64-linux-gnu/libtinfo.so.6.4
-79bc8fb54000-79bc8fb55000 rw-p 00032000 103:02 18613215                  /usr/lib/x86_64-linux-gnu/libtinfo.so.6.4
-79bc8fb55000-79bc8fb5d000 r--p 00000000 103:02 18612315                  /usr/lib/x86_64-linux-gnu/libedit.so.2.0.72
-79bc8fb5d000-79bc8fb7c000 r-xp 00008000 103:02 18612315                  /usr/lib/x86_64-linux-gnu/libedit.so.2.0.72
-79bc8fb7c000-79bc8fb88000 r--p 00027000 103:02 18612315                  /usr/lib/x86_64-linux-gnu/libedit.so.2.0.72
-79bc8fb88000-79bc8fb8a000 r--p 00033000 103:02 18612315                  /usr/lib/x86_64-linux-gnu/libedit.so.2.0.72
-79bc8fb8a000-79bc8fb8b000 rw-p 00035000 103:02 18612315                  /usr/lib/x86_64-linux-gnu/libedit.so.2.0.72
-79bc8fb8b000-79bc8fb8f000 rw-p 00000000 00:00 0 
-79bc8fb8f000-79bc8fb93000 r--p 00000000 103:02 18613605                  /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
-79bc8fb93000-79bc8fbb7000 r-xp 00004000 103:02 18613605                  /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
-79bc8fbb7000-79bc8fbbb000 r--p 00028000 103:02 18613605                  /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
-79bc8fbbb000-79bc8fbbc000 r--p 0002b000 103:02 18613605                  /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
-79bc8fbbc000-79bc8fbbd000 rw-p 0002c000 103:02 18613605                  /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
-79bc8fbbd000-79bc8fbc0000 r--p 00000000 103:02 18613610                  /usr/lib/x86_64-linux-gnu/libdrm_intel.so.1.125.0
-79bc8fbc0000-79bc8fbd6000 r-xp 00003000 103:02 18613610                  /usr/lib/x86_64-linux-gnu/libdrm_intel.so.1.125.0
-79bc8fbd6000-79bc8fbdf000 r--p 00019000 103:02 18613610                  /usr/lib/x86_64-linux-gnu/libdrm_intel.so.1.125.0
-79bc8fbdf000-79bc8fbe0000 r--p 00021000 103:02 18613610                  /usr/lib/x86_64-linux-gnu/libdrm_intel.so.1.125.0
-79bc8fbe0000-79bc8fbe1000 rw-p 00022000 103:02 18613610                  /usr/lib/x86_64-linux-gnu/libdrm_intel.so.1.125.0
-79bc8fbe1000-79bc8fbe4000 r--p 00000000 103:02 18614354                  /usr/lib/x86_64-linux-gnu/libelf-0.190.so
-79bc8fbe4000-79bc8fbfa000 r-xp 00003000 103:02 18614354                  /usr/lib/x86_64-linux-gnu/libelf-0.190.so
-79bc8fbfa000-79bc8fbfe000 r--p 00019000 103:02 18614354                  /usr/lib/x86_64-linux-gnu/libelf-0.190.so
-79bc8fbfe000-79bc8fbff000 r--p 0001c000 103:02 18614354                  /usr/lib/x86_64-linux-gnu/libelf-0.190.so
-79bc8fbff000-79bc8fc00000 rw-p 0001d000 103:02 18614354                  /usr/lib/x86_64-linux-gnu/libelf-0.190.so
-79bc8fc00000-79bc97e08000 r-xp 00000000 103:02 18626137                  /usr/lib/x86_64-linux-gnu/libLLVM.so.20.1
-79bc97e08000-79bc97e09000 ---p 08208000 103:02 18626137                  /usr/lib/x86_64-linux-gnu/libLLVM.so.20.1
-79bc97e09000-79bc9849e000 r--p 08208000 103:02 18626137                  /usr/lib/x86_64-linux-gnu/libLLVM.so.20.1
-79bc9849e000-79bc984e6000 rw-p 0889d000 103:02 18626137                  /usr/lib/x86_64-linux-gnu/libLLVM.so.20.1
-79bc984e6000-79bc9858e000 rw-p 00000000 00:00 0 
-79bc98590000-79bc98592000 r--p 00000000 103:02 18622779                  /usr/lib/x86_64-linux-gnu/libpciaccess.so.0.11.1
-79bc98592000-79bc98597000 r-xp 00002000 103:02 18622779                  /usr/lib/x86_64-linux-gnu/libpciaccess.so.0.11.1
-79bc98597000-79bc98599000 r--p 00007000 103:02 18622779                  /usr/lib/x86_64-linux-gnu/libpciaccess.so.0.11.1
-79bc98599000-79bc9859a000 r--p 00008000 103:02 18622779                  /usr/lib/x86_64-linux-gnu/libpciaccess.so.0.11.1
-79bc9859a000-79bc9859b000 rw-p 00009000 103:02 18622779                  /usr/lib/x86_64-linux-gnu/libpciaccess.so.0.11.1
-79bc9859b000-79bc9859e000 r--p 00000000 103:02 18613587                  /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.125.0
-79bc9859e000-79bc985a4000 r-xp 00003000 103:02 18613587                  /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.125.0
-79bc985a4000-79bc985a6000 r--p 00009000 103:02 18613587                  /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.125.0
-79bc985a6000-79bc985a7000 r--p 0000a000 103:02 18613587                  /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.125.0
-79bc985a7000-79bc985a8000 rw-p 0000b000 103:02 18613587                  /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.125.0
-79bc985a8000-79bc985ab000 r--p 00000000 103:02 18625801                  /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
-79bc985ab000-79bc985ae000 r-xp 00003000 103:02 18625801                  /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
-79bc985ae000-79bc985af000 r--p 00006000 103:02 18625801                  /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
-79bc985af000-79bc985b0000 r--p 00007000 103:02 18625801                  /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
-79bc985b0000-79bc985b1000 rw-p 00008000 103:02 18625801                  /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
-79bc985b1000-79bc985b8000 r--p 00000000 103:02 18625797                  /usr/lib/x86_64-linux-gnu/libxcb-randr.so.0.1.0
-79bc985b8000-79bc985bd000 r-xp 00007000 103:02 18625797                  /usr/lib/x86_64-linux-gnu/libxcb-randr.so.0.1.0
-79bc985bd000-79bc985c0000 r--p 0000c000 103:02 18625797                  /usr/lib/x86_64-linux-gnu/libxcb-randr.so.0.1.0
-79bc985c0000-79bc985c1000 r--p 0000f000 103:02 18625797                  /usr/lib/x86_64-linux-gnu/libxcb-randr.so.0.1.0
-79bc985c1000-79bc985c2000 rw-p 00010000 103:02 18625797                  /usr/lib/x86_64-linux-gnu/libxcb-randr.so.0.1.0
-79bc985c2000-79bc985c4000 r--p 00000000 103:02 18615383                  /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
-79bc985c4000-79bc985cb000 r-xp 00002000 103:02 18615383                  /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
-79bc985cb000-79bc985cf000 r--p 00009000 103:02 18615383                  /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
-79bc985cf000-79bc985d0000 r--p 0000d000 103:02 18615383                  /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
-79bc985d0000-79bc985d1000 rw-p 0000e000 103:02 18615383                  /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
-79bc985d1000-79bc985d5000 r--p 00000000 103:02 18616861                  /usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1
-79bc985d5000-79bc985f5000 r-xp 00004000 103:02 18616861                  /usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1
-79bc985f5000-79bc985fd000 r--p 00024000 103:02 18616861                  /usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1
-79bc985fd000-79bc985ff000 r--p 0002c000 103:02 18616861                  /usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1
-79bc985ff000-79bc98600000 rw-p 0002e000 103:02 18616861                  /usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1
-79bc98600000-79bc986cf000 r--p 00000000 103:02 18622789                  /usr/lib/x86_64-linux-gnu/libgallium-25.2.8-0ubuntu0.24.04.5.so
-79bc986cf000-79bc99f02000 r-xp 000cf000 103:02 18622789                  /usr/lib/x86_64-linux-gnu/libgallium-25.2.8-0ubuntu0.24.04.5.so
-79bc99f02000-79bc9ae42000 r--p 01902000 103:02 18622789                  /usr/lib/x86_64-linux-gnu/libgallium-25.2.8-0ubuntu0.24.04.5.so
-79bc9ae42000-79bc9af68000 r--p 02841000 103:02 18622789                  /usr/lib/x86_64-linux-gnu/libgallium-25.2.8-0ubuntu0.24.04.5.so
-79bc9af68000-79bc9af8a000 rw-p 02967000 103:02 18622789                  /usr/lib/x86_64-linux-gnu/libgallium-25.2.8-0ubuntu0.24.04.5.so
-79bc9af8a000-79bc9b155000 rw-p 00000000 00:00 0 
-79bc9b155000-79bc9b156000 r--p 00000000 103:02 18626130                  /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
-79bc9b156000-79bc9b157000 r-xp 00001000 103:02 18626130                  /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
-79bc9b157000-79bc9b158000 r--p 00002000 103:02 18626130                  /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
-79bc9b158000-79bc9b159000 r--p 00002000 103:02 18626130                  /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
-79bc9b159000-79bc9b15a000 rw-p 00003000 103:02 18626130                  /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
-79bc9b15a000-79bc9b15d000 r--p 00000000 103:02 18626031                  /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
-79bc9b15d000-79bc9b160000 r-xp 00003000 103:02 18626031                  /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
-79bc9b160000-79bc9b162000 r--p 00006000 103:02 18626031                  /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
-79bc9b162000-79bc9b163000 r--p 00007000 103:02 18626031                  /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
-79bc9b163000-79bc9b164000 rw-p 00008000 103:02 18626031                  /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
-79bc9b164000-79bc9b16f000 r--p 00000000 103:02 18626186                  /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
-79bc9b16f000-79bc9b178000 r-xp 0000b000 103:02 18626186                  /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
-79bc9b178000-79bc9b17d000 r--p 00014000 103:02 18626186                  /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
-79bc9b17d000-79bc9b17f000 r--p 00019000 103:02 18626186                  /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
-79bc9b17f000-79bc9b180000 rw-p 0001b000 103:02 18626186                  /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
-79bc9b180000-79bc9b18b000 r--p 00000000 103:02 18619764                  /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
-79bc9b18b000-79bc9b1b8000 r-xp 0000b000 103:02 18619764                  /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
-79bc9b1b8000-79bc9b1c7000 r--p 00038000 103:02 18619764                  /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
-79bc9b1c7000-79bc9b1ca000 r--p 00047000 103:02 18619764                  /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
-79bc9b1ca000-79bc9b1cb000 rw-p 0004a000 103:02 18619764                  /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
-79bc9b1cb000-79bc9b1cc000 rw-p 00000000 00:00 0 
-79bc9b1cc000-79bc9b1cf000 r--p 00000000 103:02 18617170                  /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
-79bc9b1cf000-79bc9b1ea000 r-xp 00003000 103:02 18617170                  /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
-79bc9b1ea000-79bc9b1ed000 r--p 0001e000 103:02 18617170                  /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
-79bc9b1ed000-79bc9b1ee000 r--p 00020000 103:02 18617170                  /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
-79bc9b1ee000-79bc9b1ef000 rw-p 00021000 103:02 18617170                  /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
-79bc9b1ef000-79bc9b1ff000 rw-p 00000000 00:00 0 
-79bc9b1ff000-79bc9b200000 ---p 00000000 00:00 0 
-79bc9b200000-79bc9ba00000 rw-p 00000000 00:00 0 
-79bc9ba00000-79bc9bf75000 r--p 00000000 103:02 18614861                  /usr/lib/locale/locale-archive
-79bc9bf76000-79bc9bf78000 rw-s 106d2a000 00:0f 69                        anon_inode:i915.gem
-79bc9bf78000-79bc9bf79000 r--p 00000000 103:02 18621503                  /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
-79bc9bf79000-79bc9bf7a000 r-xp 00001000 103:02 18621503                  /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
-79bc9bf7a000-79bc9bf7b000 r--p 00002000 103:02 18621503                  /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
-79bc9bf7b000-79bc9bf7c000 r--p 00002000 103:02 18621503                  /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
-79bc9bf7c000-79bc9bf7d000 rw-p 00003000 103:02 18621503                  /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
-79bc9bf7d000-79bc9bf7f000 r--p 00000000 103:02 18617209                  /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.1.0
-79bc9bf7f000-79bc9bf81000 r-xp 00002000 103:02 18617209                  /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.1.0
-79bc9bf81000-79bc9bf82000 r--p 00004000 103:02 18617209                  /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.1.0
-79bc9bf82000-79bc9bf83000 r--p 00004000 103:02 18617209                  /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.1.0
-79bc9bf83000-79bc9bf84000 rw-p 00005000 103:02 18617209                  /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.1.0
-79bc9bf84000-79bc9bf85000 r--p 00000000 103:02 18613700                  /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
-79bc9bf85000-79bc9bf86000 r-xp 00001000 103:02 18613700                  /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
-79bc9bf86000-79bc9bf87000 r--p 00002000 103:02 18613700                  /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
-79bc9bf87000-79bc9bf88000 r--p 00002000 103:02 18613700                  /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
-79bc9bf88000-79bc9bf89000 rw-p 00003000 103:02 18613700                  /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
-79bc9bf89000-79bc9bf8a000 r--p 00000000 103:02 18625325                  /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
-79bc9bf8a000-79bc9bf8d000 r-xp 00001000 103:02 18625325                  /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
-79bc9bf8d000-79bc9bf8e000 r--p 00004000 103:02 18625325                  /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
-79bc9bf8e000-79bc9bf8f000 r--p 00004000 103:02 18625325                  /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
-79bc9bf8f000-79bc9bf90000 rw-p 00005000 103:02 18625325                  /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
-79bc9bf90000-79bc9bf95000 r--p 00000000 103:02 18616349                  /usr/lib/x86_64-linux-gnu/libdrm.so.2.125.0
-79bc9bf95000-79bc9bfa1000 r-xp 00005000 103:02 18616349                  /usr/lib/x86_64-linux-gnu/libdrm.so.2.125.0
-79bc9bfa1000-79bc9bfa5000 r--p 00011000 103:02 18616349                  /usr/lib/x86_64-linux-gnu/libdrm.so.2.125.0
-79bc9bfa5000-79bc9bfa6000 r--p 00015000 103:02 18616349                  /usr/lib/x86_64-linux-gnu/libdrm.so.2.125.0
-79bc9bfa6000-79bc9bfa7000 rw-p 00016000 103:02 18616349                  /usr/lib/x86_64-linux-gnu/libdrm.so.2.125.0
-79bc9bfa7000-79bc9bfe8000 r--p 00000000 103:02 18617177                  /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
-79bc9bfe8000-79bc9c027000 r-xp 00041000 103:02 18617177                  /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
-79bc9c027000-79bc9c03a000 r--p 00080000 103:02 18617177                  /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
-79bc9c03a000-79bc9c056000 r--p 00093000 103:02 18617177                  /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
-79bc9c056000-79bc9c057000 rw-p 000af000 103:02 18617177                  /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
-79bc9c057000-79bc9c05f000 rw-p 00000000 00:00 0 
-79bc9c05f000-79bc9c0a2000 r--p 00000000 103:02 18613561                  /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
-79bc9c0a2000-79bc9c0c2000 r-xp 00043000 103:02 18613561                  /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
-79bc9c0c2000-79bc9c0d6000 r--p 00063000 103:02 18613561                  /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
-79bc9c0d6000-79bc9c0e4000 r--p 00077000 103:02 18613561                  /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
-79bc9c0e4000-79bc9c0e5000 rw-p 00085000 103:02 18613561                  /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
-79bc9c0e5000-79bc9c0e6000 rw-p 00000000 00:00 0 
-79bc9c0e6000-79bc9c0e7000 r--p 00000000 103:02 18625385                  /usr/lib/x86_64-linux-gnu/libXss.so.1.0.0
-79bc9c0e7000-79bc9c0e8000 r-xp 00001000 103:02 18625385                  /usr/lib/x86_64-linux-gnu/libXss.so.1.0.0
-79bc9c0e8000-79bc9c0e9000 r--p 00002000 103:02 18625385                  /usr/lib/x86_64-linux-gnu/libXss.so.1.0.0
-79bc9c0e9000-79bc9c0ea000 r--p 00002000 103:02 18625385                  /usr/lib/x86_64-linux-gnu/libXss.so.1.0.0
-79bc9c0ea000-79bc9c0eb000 rw-p 00003000 103:02 18625385                  /usr/lib/x86_64-linux-gnu/libXss.so.1.0.0
-79bc9c0eb000-79bc9c0ed000 r--p 00000000 103:02 18612873                  /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
-79bc9c0ed000-79bc9c0f4000 r-xp 00002000 103:02 18612873                  /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
-79bc9c0f4000-79bc9c0f6000 r--p 00009000 103:02 18612873                  /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
-79bc9c0f6000-79bc9c0f7000 r--p 0000a000 103:02 18612873                  /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
-79bc9c0f7000-79bc9c0f8000 rw-p 0000b000 103:02 18612873                  /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
-79bc9c0f8000-79bc9c0fb000 r--p 00000000 103:02 18613583                  /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
-79bc9c0fb000-79bc9c108000 r-xp 00003000 103:02 18613583                  /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
-79bc9c108000-79bc9c10a000 r--p 00010000 103:02 18613583                  /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
-79bc9c10a000-79bc9c10b000 r--p 00012000 103:02 18613583                  /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
-79bc9c10b000-79bc9c10c000 rw-p 00013000 103:02 18613583                  /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
-79bc9c10c000-79bc9c10e000 r--p 00000000 103:02 18614142                  /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
-79bc9c10e000-79bc9c111000 r-xp 00002000 103:02 18614142                  /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
-79bc9c111000-79bc9c112000 r--p 00005000 103:02 18614142                  /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
-79bc9c112000-79bc9c113000 r--p 00005000 103:02 18614142                  /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
-79bc9c113000-79bc9c114000 rw-p 00006000 103:02 18614142                  /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
-79bc9c114000-79bc9c116000 r--p 00000000 103:02 18612808                  /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
-79bc9c116000-79bc9c11d000 r-xp 00002000 103:02 18612808                  /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
-79bc9c11d000-79bc9c11e000 r--p 00009000 103:02 18612808                  /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
-79bc9c11e000-79bc9c11f000 r--p 00009000 103:02 18612808                  /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
-79bc9c11f000-79bc9c120000 rw-p 0000a000 103:02 18612808                  /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
-79bc9c120000-79bc9c122000 r--p 00000000 103:02 18626873                  /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
-79bc9c122000-79bc9c128000 r-xp 00002000 103:02 18626873                  /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
-79bc9c128000-79bc9c12a000 r--p 00008000 103:02 18626873                  /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
-79bc9c12a000-79bc9c12b000 r--p 00009000 103:02 18626873                  /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
-79bc9c12b000-79bc9c12c000 rw-p 0000a000 103:02 18626873                  /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
-79bc9c12c000-79bc9c130000 r--p 00000000 103:02 18612545                  /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
-79bc9c130000-79bc9c13b000 r-xp 00004000 103:02 18612545                  /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
-79bc9c13b000-79bc9c13e000 r--p 0000f000 103:02 18612545                  /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
-79bc9c13e000-79bc9c13f000 r--p 00011000 103:02 18612545                  /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
-79bc9c13f000-79bc9c140000 rw-p 00012000 103:02 18612545                  /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
-79bc9c140000-79bc9c147000 rw-p 00000000 00:00 0 
-79bc9c147000-79bc9c149000 r--p 00000000 103:02 18612431                  /usr/lib/x86_64-linux-gnu/libmd.so.0.1.0
-79bc9c149000-79bc9c152000 r-xp 00002000 103:02 18612431                  /usr/lib/x86_64-linux-gnu/libmd.so.0.1.0
-79bc9c152000-79bc9c154000 r--p 0000b000 103:02 18612431                  /usr/lib/x86_64-linux-gnu/libmd.so.0.1.0
-79bc9c154000-79bc9c155000 r--p 0000c000 103:02 18612431                  /usr/lib/x86_64-linux-gnu/libmd.so.0.1.0
-79bc9c155000-79bc9c156000 rw-p 0000d000 103:02 18612431                  /usr/lib/x86_64-linux-gnu/libmd.so.0.1.0
-79bc9c156000-79bc9c15a000 r--p 00000000 103:02 18612329                  /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.34.0
-79bc9c15a000-79bc9c170000 r-xp 00004000 103:02 18612329                  /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.34.0
-79bc9c170000-79bc9c179000 r--p 0001a000 103:02 18612329                  /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.34.0
-79bc9c179000-79bc9c17a000 r--p 00023000 103:02 18612329                  /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.34.0
-79bc9c17a000-79bc9c17b000 rw-p 00024000 103:02 18612329                  /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.34.0
-79bc9c17b000-79bc9c17f000 r--p 00000000 103:02 18612463                  /usr/lib/x86_64-linux-gnu/libbsd.so.0.12.1
-79bc9c17f000-79bc9c18b000 r-xp 00004000 103:02 18612463                  /usr/lib/x86_64-linux-gnu/libbsd.so.0.12.1
-79bc9c18b000-79bc9c18e000 r--p 00010000 103:02 18612463                  /usr/lib/x86_64-linux-gnu/libbsd.so.0.12.1
-79bc9c18e000-79bc9c18f000 r--p 00012000 103:02 18612463                  /usr/lib/x86_64-linux-gnu/libbsd.so.0.12.1
-79bc9c18f000-79bc9c190000 rw-p 00013000 103:02 18612463                  /usr/lib/x86_64-linux-gnu/libbsd.so.0.12.1
-79bc9c190000-79bc9c191000 rw-p 00000000 00:00 0 
-79bc9c191000-79bc9c195000 r--p 00000000 103:02 18612662                  /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.5
-79bc9c195000-79bc9c23c000 r-xp 00004000 103:02 18612662                  /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.5
-79bc9c23c000-79bc9c249000 r--p 000ab000 103:02 18612662                  /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.5
-79bc9c249000-79bc9c24a000 r--p 000b7000 103:02 18612662                  /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.5
-79bc9c24a000-79bc9c24b000 rw-p 000b8000 103:02 18612662                  /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.5
-79bc9c24b000-79bc9c24e000 r--p 00000000 103:02 18616069                  /usr/lib/x86_64-linux-gnu/liblzma.so.5.4.5
-79bc9c24e000-79bc9c270000 r-xp 00003000 103:02 18616069                  /usr/lib/x86_64-linux-gnu/liblzma.so.5.4.5
-79bc9c270000-79bc9c27b000 r--p 00025000 103:02 18616069                  /usr/lib/x86_64-linux-gnu/liblzma.so.5.4.5
-79bc9c27b000-79bc9c27c000 r--p 00030000 103:02 18616069                  /usr/lib/x86_64-linux-gnu/liblzma.so.5.4.5
-79bc9c27c000-79bc9c27d000 rw-p 00031000 103:02 18616069                  /usr/lib/x86_64-linux-gnu/liblzma.so.5.4.5
-79bc9c27d000-79bc9c280000 r--p 00000000 103:02 18615396                  /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.4
-79bc9c280000-79bc9c29b000 r-xp 00003000 103:02 18615396                  /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.4
-79bc9c29b000-79bc9c29d000 r--p 0001e000 103:02 18615396                  /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.4
-79bc9c29d000-79bc9c29e000 r--p 00020000 103:02 18615396                  /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.4
-79bc9c29e000-79bc9c29f000 rw-p 00021000 103:02 18615396                  /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.4
-79bc9c29f000-79bc9c2ae000 r--p 00000000 103:02 18612357                  /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.4.3
-79bc9c2ae000-79bc9c3a3000 r-xp 0000f000 103:02 18612357                  /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.4.3
-79bc9c3a3000-79bc9c3de000 r--p 00104000 103:02 18612357                  /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.4.3
-79bc9c3de000-79bc9c3e3000 r--p 0013f000 103:02 18612357                  /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.4.3
-79bc9c3e3000-79bc9c3e7000 rw-p 00144000 103:02 18612357                  /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.4.3
-79bc9c3e7000-79bc9c3e8000 rw-p 00000000 00:00 0 
-79bc9c3e8000-79bc9c3eb000 r--p 00000000 103:02 18615385                  /usr/lib/x86_64-linux-gnu/libcap.so.2.66
-79bc9c3eb000-79bc9c3f1000 r-xp 00003000 103:02 18615385                  /usr/lib/x86_64-linux-gnu/libcap.so.2.66
-79bc9c3f1000-79bc9c3f3000 r--p 00009000 103:02 18615385                  /usr/lib/x86_64-linux-gnu/libcap.so.2.66
-79bc9c3f3000-79bc9c3f4000 r--p 0000b000 103:02 18615385                  /usr/lib/x86_64-linux-gnu/libcap.so.2.66
-79bc9c3f4000-79bc9c3f5000 rw-p 0000c000 103:02 18615385                  /usr/lib/x86_64-linux-gnu/libcap.so.2.66
-79bc9c3f5000-79bc9c3f7000 r--p 00000000 103:02 18612495                  /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
-79bc9c3f7000-79bc9c3f9000 r-xp 00002000 103:02 18612495                  /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
-79bc9c3f9000-79bc9c3fb000 r--p 00004000 103:02 18612495                  /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
-79bc9c3fb000-79bc9c3fc000 r--p 00005000 103:02 18612495                  /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
-79bc9c3fc000-79bc9c3fd000 rw-p 00006000 103:02 18612495                  /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
-79bc9c3fd000-79bc9c3fe000 r--p 00000000 103:02 18612404                  /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
-79bc9c3fe000-79bc9c400000 r-xp 00001000 103:02 18612404                  /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
-79bc9c400000-79bc9c401000 r--p 00003000 103:02 18612404                  /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
-79bc9c401000-79bc9c402000 r--p 00003000 103:02 18612404                  /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
-79bc9c402000-79bc9c403000 rw-p 00004000 103:02 18612404                  /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
-79bc9c403000-79bc9c409000 r--p 00000000 103:02 18618409                  /usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0
-79bc9c409000-79bc9c43a000 r-xp 00006000 103:02 18618409                  /usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0
-79bc9c43a000-79bc9c44a000 r--p 00037000 103:02 18618409                  /usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0
-79bc9c44a000-79bc9c44b000 r--p 00047000 103:02 18618409                  /usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0
-79bc9c44b000-79bc9c44c000 rw-p 00048000 103:02 18618409                  /usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0
-79bc9c44c000-79bc9c479000 rw-p 00000000 00:00 0 
-79bc9c479000-79bc9c47e000 r--p 00000000 103:02 18613630                  /usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.2
-79bc9c47e000-79bc9c4b9000 r-xp 00005000 103:02 18613630                  /usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.2
-79bc9c4b9000-79bc9c4d3000 r--p 00040000 103:02 18613630                  /usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.2
-79bc9c4d3000-79bc9c4d4000 r--p 0005a000 103:02 18613630                  /usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.2
-79bc9c4d4000-79bc9c4d5000 rw-p 0005b000 103:02 18613630                  /usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.2
-79bc9c4d5000-79bc9c4d8000 r--p 00000000 103:02 18614439                  /usr/lib/x86_64-linux-gnu/libopus.so.0.9.0
-79bc9c4d8000-79bc9c522000 r-xp 00003000 103:02 18614439                  /usr/lib/x86_64-linux-gnu/libopus.so.0.9.0
-79bc9c522000-79bc9c532000 r--p 0004d000 103:02 18614439                  /usr/lib/x86_64-linux-gnu/libopus.so.0.9.0
-79bc9c532000-79bc9c533000 r--p 0005d000 103:02 18614439                  /usr/lib/x86_64-linux-gnu/libopus.so.0.9.0
-79bc9c533000-79bc9c534000 rw-p 0005e000 103:02 18614439                  /usr/lib/x86_64-linux-gnu/libopus.so.0.9.0
-79bc9c534000-79bc9c548000 r--p 00000000 103:02 18619182                  /usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12
-79bc9c548000-79bc9c54b000 r-xp 00014000 103:02 18619182                  /usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12
-79bc9c54b000-79bc9c5c2000 r--p 00017000 103:02 18619182                  /usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12
-79bc9c5c2000-79bc9c5de000 r--p 0008d000 103:02 18619182                  /usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12
-79bc9c5de000-79bc9c5df000 rw-p 000a9000 103:02 18619182                  /usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12
-79bc9c5df000-79bc9c5e2000 r--p 00000000 103:02 18619186                  /usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9
-79bc9c5e2000-79bc9c5fa000 r-xp 00003000 103:02 18619186                  /usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9
-79bc9c5fa000-79bc9c60b000 r--p 0001b000 103:02 18619186                  /usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9
-79bc9c60b000-79bc9c60c000 r--p 0002b000 103:02 18619186                  /usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9
-79bc9c60c000-79bc9c60d000 rw-p 0002c000 103:02 18619186                  /usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9
-79bc9c60d000-79bc9c615000 r--p 00000000 103:02 18619294                  /usr/lib/x86_64-linux-gnu/libFLAC.so.12.1.0
-79bc9c615000-79bc9c667000 r-xp 00008000 103:02 18619294                  /usr/lib/x86_64-linux-gnu/libFLAC.so.12.1.0
-79bc9c667000-79bc9c66f000 r--p 0005a000 103:02 18619294                  /usr/lib/x86_64-linux-gnu/libFLAC.so.12.1.0
-79bc9c66f000-79bc9c670000 r--p 00062000 103:02 18619294                  /usr/lib/x86_64-linux-gnu/libFLAC.so.12.1.0
-79bc9c670000-79bc9c671000 rw-p 00063000 103:02 18619294                  /usr/lib/x86_64-linux-gnu/libFLAC.so.12.1.0
-79bc9c671000-79bc9c674000 r--p 00000000 103:02 18626968                  /usr/lib/x86_64-linux-gnu/libapparmor.so.1.17.2
-79bc9c674000-79bc9c67e000 r-xp 00003000 103:02 18626968                  /usr/lib/x86_64-linux-gnu/libapparmor.so.1.17.2
-79bc9c67e000-79bc9c684000 r--p 0000d000 103:02 18626968                  /usr/lib/x86_64-linux-gnu/libapparmor.so.1.17.2
-79bc9c684000-79bc9c685000 r--p 00013000 103:02 18626968                  /usr/lib/x86_64-linux-gnu/libapparmor.so.1.17.2
-79bc9c685000-79bc9c686000 rw-p 00014000 103:02 18626968                  /usr/lib/x86_64-linux-gnu/libapparmor.so.1.17.2
-79bc9c686000-79bc9c69c000 r--p 00000000 103:02 18632505                  /usr/lib/x86_64-linux-gnu/libsystemd.so.0.38.0
-79bc9c69c000-79bc9c72b000 r-xp 00016000 103:02 18632505                  /usr/lib/x86_64-linux-gnu/libsystemd.so.0.38.0
-79bc9c72b000-79bc9c759000 r--p 000a5000 103:02 18632505                  /usr/lib/x86_64-linux-gnu/libsystemd.so.0.38.0
-79bc9c759000-79bc9c764000 r--p 000d2000 103:02 18632505                  /usr/lib/x86_64-linux-gnu/libsystemd.so.0.38.0
-79bc9c764000-79bc9c765000 rw-p 000dd000 103:02 18632505                  /usr/lib/x86_64-linux-gnu/libsystemd.so.0.38.0
-79bc9c765000-79bc9c766000 rw-p 00000000 00:00 0 
-79bc9c766000-79bc9c771000 r--p 00000000 103:02 18613642                  /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
-79bc9c771000-79bc9c784000 r-xp 0000b000 103:02 18613642                  /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
-79bc9c784000-79bc9c78d000 r--p 0001e000 103:02 18613642                  /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
-79bc9c78d000-79bc9c78e000 r--p 00026000 103:02 18613642                  /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
-79bc9c78e000-79bc9c78f000 rw-p 00027000 103:02 18613642                  /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
-79bc9c78f000-79bc9c7a8000 r--p 00000000 103:02 18620033                  /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
-79bc9c7a8000-79bc9c839000 r-xp 00019000 103:02 18620033                  /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
-79bc9c839000-79bc9c8c8000 r--p 000aa000 103:02 18620033                  /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
-79bc9c8c8000-79bc9c8c9000 r--p 00139000 103:02 18620033                  /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
-79bc9c8c9000-79bc9c8cd000 rw-p 0013a000 103:02 18620033                  /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
-79bc9c8cd000-79bc9c8d5000 r--p 00000000 103:02 18616122                  /usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37
-79bc9c8d5000-79bc9c937000 r-xp 00008000 103:02 18616122                  /usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37
-79bc9c937000-79bc9c950000 r--p 0006a000 103:02 18616122                  /usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37
-79bc9c950000-79bc9c953000 r--p 00082000 103:02 18616122                  /usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37
-79bc9c953000-79bc9c954000 rw-p 00085000 103:02 18616122                  /usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37
-79bc9c954000-79bc9c956000 rw-p 00000000 00:00 0 
-79bc9c956000-79bc9c958000 r--p 00000000 103:02 19802891                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libyaml-0.so.2
-79bc9c958000-79bc9c971000 r-xp 00002000 103:02 19802891                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libyaml-0.so.2
-79bc9c971000-79bc9c975000 r--p 0001b000 103:02 19802891                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libyaml-0.so.2
-79bc9c975000-79bc9c976000 r--p 0001e000 103:02 19802891                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libyaml-0.so.2
-79bc9c976000-79bc9c977000 rw-p 0001f000 103:02 19802891                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libyaml-0.so.2
-79bc9c977000-79bc9c979000 r--p 00000000 103:02 19802892                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libcrypt.so.1
-79bc9c979000-79bc9c98e000 r-xp 00002000 103:02 19802892                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libcrypt.so.1
-79bc9c98e000-79bc9c9a7000 r--p 00017000 103:02 19802892                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libcrypt.so.1
-79bc9c9a7000-79bc9c9a8000 r--p 0002f000 103:02 19802892                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libcrypt.so.1
-79bc9c9a8000-79bc9c9a9000 rw-p 00030000 103:02 19802892                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libcrypt.so.1
-79bc9c9a9000-79bc9c9b1000 rw-p 00000000 00:00 0 
-79bc9c9b1000-79bc9c9bd000 r--p 00000000 103:02 18616988                  /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.32.4
-79bc9c9bd000-79bc9c9ed000 r-xp 0000c000 103:02 18616988                  /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.32.4
-79bc9c9ed000-79bc9c9fe000 r--p 0003c000 103:02 18616988                  /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.32.4
-79bc9c9fe000-79bc9c9ff000 r--p 0004c000 103:02 18616988                  /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.32.4
-79bc9c9ff000-79bc9ca00000 rw-p 0004d000 103:02 18616988                  /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.32.4
-79bc9ca00000-79bc9ca28000 r--p 00000000 103:02 18619036                  /usr/lib/x86_64-linux-gnu/libc.so.6
-79bc9ca28000-79bc9cbb0000 r-xp 00028000 103:02 18619036                  /usr/lib/x86_64-linux-gnu/libc.so.6
-79bc9cbb0000-79bc9cbff000 r--p 001b0000 103:02 18619036                  /usr/lib/x86_64-linux-gnu/libc.so.6
-79bc9cbff000-79bc9cc03000 r--p 001fe000 103:02 18619036                  /usr/lib/x86_64-linux-gnu/libc.so.6
-79bc9cc03000-79bc9cc05000 rw-p 00202000 103:02 18619036                  /usr/lib/x86_64-linux-gnu/libc.so.6
-79bc9cc05000-79bc9cc14000 rw-p 00000000 00:00 0 
-79bc9cc14000-79bc9cc16000 r--p 00000000 103:02 18619106                  /usr/lib/x86_64-linux-gnu/libogg.so.0.8.5
-79bc9cc16000-79bc9cc19000 r-xp 00002000 103:02 18619106                  /usr/lib/x86_64-linux-gnu/libogg.so.0.8.5
-79bc9cc19000-79bc9cc1c000 r--p 00005000 103:02 18619106                  /usr/lib/x86_64-linux-gnu/libogg.so.0.8.5
-79bc9cc1c000-79bc9cc1d000 r--p 00007000 103:02 18619106                  /usr/lib/x86_64-linux-gnu/libogg.so.0.8.5
-79bc9cc1d000-79bc9cc1e000 rw-p 00008000 103:02 18619106                  /usr/lib/x86_64-linux-gnu/libogg.so.0.8.5
-79bc9cc1e000-79bc9cc24000 r--p 00000000 103:02 18625820                  /usr/lib/x86_64-linux-gnu/libmvec.so.1
-79bc9cc24000-79bc9cc46000 r-xp 00006000 103:02 18625820                  /usr/lib/x86_64-linux-gnu/libmvec.so.1
-79bc9cc46000-79bc9cd15000 r--p 00028000 103:02 18625820                  /usr/lib/x86_64-linux-gnu/libmvec.so.1
-79bc9cd15000-79bc9cd16000 r--p 000f7000 103:02 18625820                  /usr/lib/x86_64-linux-gnu/libmvec.so.1
-79bc9cd16000-79bc9cd17000 rw-p 000f8000 103:02 18625820                  /usr/lib/x86_64-linux-gnu/libmvec.so.1
-79bc9cd17000-79bc9cd27000 r--p 00000000 103:02 18625700                  /usr/lib/x86_64-linux-gnu/libm.so.6
-79bc9cd27000-79bc9cda6000 r-xp 00010000 103:02 18625700                  /usr/lib/x86_64-linux-gnu/libm.so.6
-79bc9cda6000-79bc9cdfe000 r--p 0008f000 103:02 18625700                  /usr/lib/x86_64-linux-gnu/libm.so.6
-79bc9cdfe000-79bc9cdff000 r--p 000e7000 103:02 18625700                  /usr/lib/x86_64-linux-gnu/libm.so.6
-79bc9cdff000-79bc9ce00000 rw-p 000e8000 103:02 18625700                  /usr/lib/x86_64-linux-gnu/libm.so.6
-79bc9ce00000-79bc9ce51000 r--p 00000000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
-79bc9ce51000-79bc9d22c000 r-xp 00051000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
-79bc9d22c000-79bc9d633000 r--p 0042c000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
-79bc9d633000-79bc9d64b000 r--p 00833000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
-79bc9d64b000-79bc9d650000 rw-p 0084b000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
-79bc9d650000-79bc9d668000 rw-p 00000000 00:00 0 
-79bc9d668000-79bc9d679000 rw-p 00850000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
-79bc9d679000-79bc9d67f000 rw-p 00000000 00:00 0 
-79bc9d67f000-79bc9d681000 r--p 00000000 103:02 18617867                  /usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1
-79bc9d681000-79bc9d684000 r-xp 00002000 103:02 18617867                  /usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1
-79bc9d684000-79bc9d685000 r--p 00005000 103:02 18617867                  /usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1
-79bc9d685000-79bc9d686000 r--p 00005000 103:02 18617867                  /usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1
-79bc9d686000-79bc9d687000 rw-p 00006000 103:02 18617867                  /usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1
-79bc9d687000-79bc9d688000 r--p 00000000 103:02 18614122                  /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
-79bc9d688000-79bc9d689000 r-xp 00001000 103:02 18614122                  /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
-79bc9d689000-79bc9d68a000 r--p 00002000 103:02 18614122                  /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
-79bc9d68a000-79bc9d68b000 r--p 00002000 103:02 18614122                  /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
-79bc9d68b000-79bc9d68c000 rw-p 00003000 103:02 18614122                  /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
-79bc9d68c000-79bc9d68e000 rw-p 00000000 00:00 0 
-79bc9d68e000-79bc9d690000 r--p 00000000 103:02 19802883                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libffi.so.8
-79bc9d690000-79bc9d697000 r-xp 00002000 103:02 19802883                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libffi.so.8
-79bc9d697000-79bc9d698000 r--p 00009000 103:02 19802883                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libffi.so.8
-79bc9d698000-79bc9d699000 r--p 0000a000 103:02 19802883                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libffi.so.8
-79bc9d699000-79bc9d69a000 rw-p 0000b000 103:02 19802883                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libffi.so.8
-79bc9d69a000-79bc9d69c000 r--p 00000000 103:02 18612585                  /usr/lib/x86_64-linux-gnu/libz.so.1.3
-79bc9d69c000-79bc9d6ae000 r-xp 00002000 103:02 18612585                  /usr/lib/x86_64-linux-gnu/libz.so.1.3
-79bc9d6ae000-79bc9d6b4000 r--p 00014000 103:02 18612585                  /usr/lib/x86_64-linux-gnu/libz.so.1.3
-79bc9d6b4000-79bc9d6b5000 r--p 0001a000 103:02 18612585                  /usr/lib/x86_64-linux-gnu/libz.so.1.3
-79bc9d6b5000-79bc9d6b6000 rw-p 0001b000 103:02 18612585                  /usr/lib/x86_64-linux-gnu/libz.so.1.3
-79bc9d6b6000-79bc9d6b8000 rw-p 00000000 00:00 0 
-79bc9d6b8000-79bc9d6ca000 r--p 00000000 103:02 19270634                  /usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-16.1.so
-79bc9d6ca000-79bc9d714000 r-xp 00012000 103:02 19270634                  /usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-16.1.so
-79bc9d714000-79bc9d733000 r--p 0005c000 103:02 19270634                  /usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-16.1.so
-79bc9d733000-79bc9d735000 r--p 0007a000 103:02 19270634                  /usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-16.1.so
-79bc9d735000-79bc9d736000 rw-p 0007c000 103:02 19270634                  /usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-16.1.so
-79bc9d736000-79bc9d738000 rw-p 00000000 00:00 0 
-79bc9d738000-79bc9d763000 r--p 00000000 103:02 18614327                  /usr/lib/x86_64-linux-gnu/libasound.so.2.0.0
-79bc9d763000-79bc9d803000 r-xp 0002b000 103:02 18614327                  /usr/lib/x86_64-linux-gnu/libasound.so.2.0.0
-79bc9d803000-79bc9d83b000 r--p 000cb000 103:02 18614327                  /usr/lib/x86_64-linux-gnu/libasound.so.2.0.0
-79bc9d83b000-79bc9d842000 r--p 00102000 103:02 18614327                  /usr/lib/x86_64-linux-gnu/libasound.so.2.0.0
-79bc9d842000-79bc9d843000 rw-p 00109000 103:02 18614327                  /usr/lib/x86_64-linux-gnu/libasound.so.2.0.0
-79bc9d843000-79bc9d84e000 r--p 00000000 103:02 19802893                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libgomp.so.1
-79bc9d84e000-79bc9d88a000 r-xp 0000b000 103:02 19802893                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libgomp.so.1
-79bc9d88a000-79bc9d897000 r--p 00047000 103:02 19802893                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libgomp.so.1
-79bc9d897000-79bc9d898000 r--p 00054000 103:02 19802893                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libgomp.so.1
-79bc9d898000-79bc9d899000 rw-p 00055000 103:02 19802893                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libgomp.so.1
-79bc9d899000-79bc9d8a5000 r--p 00000000 103:02 18620681                  /usr/lib/x86_64-linux-gnu/libpulse.so.0.24.2
-79bc9d8a5000-79bc9d8d6000 r-xp 0000c000 103:02 18620681                  /usr/lib/x86_64-linux-gnu/libpulse.so.0.24.2
-79bc9d8d6000-79bc9d8e7000 r--p 0003d000 103:02 18620681                  /usr/lib/x86_64-linux-gnu/libpulse.so.0.24.2
-79bc9d8e7000-79bc9d8e9000 r--p 0004d000 103:02 18620681                  /usr/lib/x86_64-linux-gnu/libpulse.so.0.24.2
-79bc9d8e9000-79bc9d8ea000 rw-p 0004f000 103:02 18620681                  /usr/lib/x86_64-linux-gnu/libpulse.so.0.24.2
-79bc9d8ea000-79bc9d8ec000 r--p 00000000 103:02 18617778                  /usr/lib/x86_64-linux-gnu/libpulse-simple.so.0.1.1
-79bc9d8ec000-79bc9d8ee000 r-xp 00002000 103:02 18617778                  /usr/lib/x86_64-linux-gnu/libpulse-simple.so.0.1.1
-79bc9d8ee000-79bc9d8ef000 r--p 00004000 103:02 18617778                  /usr/lib/x86_64-linux-gnu/libpulse-simple.so.0.1.1
-79bc9d8ef000-79bc9d8f0000 r--p 00004000 103:02 18617778                  /usr/lib/x86_64-linux-gnu/libpulse-simple.so.0.1.1
-79bc9d8f0000-79bc9d8f1000 rw-p 00005000 103:02 18617778                  /usr/lib/x86_64-linux-gnu/libpulse-simple.so.0.1.1
-79bc9d8f2000-79bc9d8f4000 rw-s 100211000 00:0f 69                        anon_inode:i915.gem
-79bc9d8f4000-79bc9d8f6000 rw-s 100395000 00:0f 69                        anon_inode:i915.gem
-79bc9d8f6000-79bc9d8f7000 rw-s 00000000 00:01 23563                      /memfd:xshmfence (deleted)
-79bc9d8f7000-79bc9d8f9000 rw-s 109299000 00:0f 69                        anon_inode:i915.gem
-79bc9d8f9000-79bc9d8fa000 rw-s 00000000 00:01 23564                      /memfd:xshmfence (deleted)
-79bc9d8fa000-79bc9d901000 r--s 00000000 103:02 19310467                  /usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache
-79bc9d901000-79bc9d902000 rw-s 108a4d000 00:0f 69                        anon_inode:i915.gem
-79bc9d902000-79bc9d903000 rw-s 10010c000 00:0f 69                        anon_inode:i915.gem
-79bc9d903000-79bc9d904000 rw-s 106bc2000 00:0f 69                        anon_inode:i915.gem
-79bc9d904000-79bc9d914000 rw-s 100363000 00:0f 69                        anon_inode:i915.gem
-79bc9d914000-79bc9d915000 rw-s 10503c000 00:0f 69                        anon_inode:i915.gem
-79bc9d915000-79bc9d917000 rw-p 00000000 00:00 0 
-79bc9d917000-79bc9d918000 r--p 00000000 103:02 18612700                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
-79bc9d918000-79bc9d943000 r-xp 00001000 103:02 18612700                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
-79bc9d943000-79bc9d94d000 r--p 0002c000 103:02 18612700                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
-79bc9d94d000-79bc9d94f000 r--p 00036000 103:02 18612700                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
-79bc9d94f000-79bc9d951000 rw-p 00038000 103:02 18612700                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
-7ffc98bac000-7ffc98bce000 rw-p 00000000 00:00 0                          [stack]
-7ffc98be6000-7ffc98bea000 r--p 00000000 00:00 0                          [vvar]
-7ffc98bea000-7ffc98bec000 r-xp 00000000 00:00 0                          [vdso]
+6512dd1fa000-6512dd2c9000 r--p 00000000 103:02 19835201                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/Pokemon Sunday (Linux)
+6512dd2c9000-6512ddd0c000 r-xp 000cf000 103:02 19835201                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/Pokemon Sunday (Linux)
+6512ddd0c000-6512de0d1000 r--p 00b12000 103:02 19835201                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/Pokemon Sunday (Linux)
+6512de0d1000-6512de157000 r--p 00ed6000 103:02 19835201                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/Pokemon Sunday (Linux)
+6512de157000-6512de233000 rw-p 00f5c000 103:02 19835201                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/Pokemon Sunday (Linux)
+6512de233000-6512de38a000 rw-p 00000000 00:00 0 
+6512f6add000-6512f801a000 rw-p 00000000 00:00 0                          [heap]
+7e4558000000-7e4558d11000 rw-p 00000000 00:00 0 
+7e4558d11000-7e455c000000 ---p 00000000 00:00 0 
+7e4560000000-7e4560021000 rw-p 00000000 00:00 0 
+7e4560021000-7e4564000000 ---p 00000000 00:00 0 
+7e4564000000-7e45640a3000 rw-p 00000000 00:00 0 
+7e45640a3000-7e4568000000 ---p 00000000 00:00 0 
+7e4568000000-7e456bffe000 rw-p 00000000 00:00 0 
+7e456bffe000-7e456c000000 ---p 00000000 00:00 0 
+7e4570000000-7e4573fff000 rw-p 00000000 00:00 0 
+7e4573fff000-7e4574000000 ---p 00000000 00:00 0 
+7e4574000000-7e4577fdb000 rw-p 00000000 00:00 0 
+7e4577fdb000-7e4578000000 ---p 00000000 00:00 0 
+7e4578000000-7e4578021000 rw-p 00000000 00:00 0 
+7e4578021000-7e457c000000 ---p 00000000 00:00 0 
+7e457c000000-7e457c021000 rw-p 00000000 00:00 0 
+7e457c021000-7e4580000000 ---p 00000000 00:00 0 
+7e4580000000-7e4580021000 rw-p 00000000 00:00 0 
+7e4580021000-7e4584000000 ---p 00000000 00:00 0 
+7e4588000000-7e4588021000 rw-p 00000000 00:00 0 
+7e4588021000-7e458c000000 ---p 00000000 00:00 0 
+7e458ea00000-7e458fc9c000 r--s 00000000 103:02 19835201                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/Pokemon Sunday (Linux)
+7e458fd60000-7e458ff60000 rw-s 10e1af000 00:0f 69                        anon_inode:i915.gem
+7e4590000000-7e4590021000 rw-p 00000000 00:00 0 
+7e4590021000-7e4594000000 ---p 00000000 00:00 0 
+7e4594211000-7e4594213000 rw-s 10a4d5000 00:0f 69                        anon_inode:i915.gem
+7e4594213000-7e4594215000 rw-s 10a4d3000 00:0f 69                        anon_inode:i915.gem
+7e4594215000-7e4594217000 rw-s 10a4d1000 00:0f 69                        anon_inode:i915.gem
+7e4594217000-7e4594219000 rw-s 10e8c9000 00:0f 69                        anon_inode:i915.gem
+7e4594219000-7e459421b000 rw-s 10e8c7000 00:0f 69                        anon_inode:i915.gem
+7e459421b000-7e459421d000 rw-s 10e8c5000 00:0f 69                        anon_inode:i915.gem
+7e459421d000-7e459421f000 rw-s 10e8c3000 00:0f 69                        anon_inode:i915.gem
+7e4594488000-7e45944a8000 rw-s 1049cd000 00:0f 69                        anon_inode:i915.gem
+7e45944c8000-7e45944e8000 rw-s 10499d000 00:0f 69                        anon_inode:i915.gem
+7e4594528000-7e4594548000 rw-s 10493d000 00:0f 69                        anon_inode:i915.gem
+7e4594558000-7e4594578000 rw-s 10b9da000 00:0f 69                        anon_inode:i915.gem
+7e4594598000-7e45945b8000 rw-s 10b9aa000 00:0f 69                        anon_inode:i915.gem
+7e45945c8000-7e45945e8000 rw-s 11287d000 00:0f 69                        anon_inode:i915.gem
+7e45945e8000-7e4594608000 rw-s 10b139000 00:0f 69                        anon_inode:i915.gem
+7e4594618000-7e4594638000 rw-s 10b119000 00:0f 69                        anon_inode:i915.gem
+7e45946c8000-7e45946e8000 rw-s 10811e000 00:0f 69                        anon_inode:i915.gem
+7e45946f8000-7e4594718000 rw-s 112baf000 00:0f 69                        anon_inode:i915.gem
+7e4594728000-7e4594748000 rw-s 10d57b000 00:0f 69                        anon_inode:i915.gem
+7e4594748000-7e4594758000 rw-s 10416d000 00:0f 69                        anon_inode:i915.gem
+7e4594758000-7e4594778000 rw-s 10d55b000 00:0f 69                        anon_inode:i915.gem
+7e4594788000-7e4594798000 rw-s 1092cb000 00:0f 69                        anon_inode:i915.gem
+7e4594798000-7e45947b8000 rw-s 10413d000 00:0f 69                        anon_inode:i915.gem
+7e45947c8000-7e45947e8000 rw-s 10a3ab000 00:0f 69                        anon_inode:i915.gem
+7e45947f6000-7e45947f8000 rw-s 10a0ce000 00:0f 69                        anon_inode:i915.gem
+7e45947f8000-7e4594818000 rw-s 10a38b000 00:0f 69                        anon_inode:i915.gem
+7e45948a8000-7e45948c8000 rw-s 105bc5000 00:0f 69                        anon_inode:i915.gem
+7e4594958000-7e4594978000 rw-s 10d6cb000 00:0f 69                        anon_inode:i915.gem
+7e4594978000-7e4594998000 rw-s 100677000 00:0f 69                        anon_inode:i915.gem
+7e45949a8000-7e45949b8000 rw-s 10e15f000 00:0f 69                        anon_inode:i915.gem
+7e45949b8000-7e45949d8000 rw-s 109ddb000 00:0f 69                        anon_inode:i915.gem
+7e45949d8000-7e45949f8000 rw-s 112ad3000 00:0f 69                        anon_inode:i915.gem
+7e4595058000-7e4595258000 rw-s 10b3a7000 00:0f 69                        anon_inode:i915.gem
+7e4596368000-7e4596378000 rw-s 102328000 00:0f 69                        anon_inode:i915.gem
+7e4596428000-7e4596448000 rw-s 110f16000 00:0f 69                        anon_inode:i915.gem
+7e4596448000-7e4596458000 rw-s 10497d000 00:0f 69                        anon_inode:i915.gem
+7e4596568000-7e45965e8000 rw-s 10b683000 00:0f 69                        anon_inode:i915.gem
+7e4596628000-7e4596638000 rw-s 10405d000 00:0f 69                        anon_inode:i915.gem
+7e45966b8000-7e45966c8000 rw-s 10e595000 00:0f 69                        anon_inode:i915.gem
+7e45967f8000-7e4596878000 rw-s 1047fd000 00:0f 69                        anon_inode:i915.gem
+7e45968b8000-7e4596ab8000 rw-s 10af19000 00:0f 69                        anon_inode:i915.gem
+7e4596de6000-7e4596de8000 rw-s 10503a000 00:0f 69                        anon_inode:i915.gem
+7e4596de8000-7e4596dea000 rw-s 105038000 00:0f 69                        anon_inode:i915.gem
+7e4596df8000-7e4596e08000 rw-s 1133bb000 00:0f 69                        anon_inode:i915.gem
+7e4596e34000-7e4596e36000 rw-s 10b5bb000 00:0f 69                        anon_inode:i915.gem
+7e4596e38000-7e4596e3a000 rw-s 100883000 00:0f 69                        anon_inode:i915.gem
+7e4596e3a000-7e4596e3c000 rw-s 106aae000 00:0f 69                        anon_inode:i915.gem
+7e4596e85000-7e4596e87000 rw-s 101acb000 00:0f 69                        anon_inode:i915.gem
+7e4596e87000-7e4596e89000 rw-s 101ac9000 00:0f 69                        anon_inode:i915.gem
+7e4596e89000-7e4596e8b000 rw-s 101ac7000 00:0f 69                        anon_inode:i915.gem
+7e4596e8b000-7e4596e8d000 rw-s 101ac5000 00:0f 69                        anon_inode:i915.gem
+7e4596e8d000-7e4596e8f000 rw-s 112bfc000 00:0f 69                        anon_inode:i915.gem
+7e4596e8f000-7e4596e91000 rw-s 1057bd000 00:0f 69                        anon_inode:i915.gem
+7e4596e91000-7e4596e93000 rw-s 10a709000 00:0f 69                        anon_inode:i915.gem
+7e4596e93000-7e4596e95000 rw-s 1006ab000 00:0f 69                        anon_inode:i915.gem
+7e4596e95000-7e4596e97000 rw-s 10169b000 00:0f 69                        anon_inode:i915.gem
+7e4596e97000-7e4596e99000 rw-s 10a3e9000 00:0f 69                        anon_inode:i915.gem
+7e4596e99000-7e4596e9b000 rw-s 10064f000 00:0f 69                        anon_inode:i915.gem
+7e4596e9d000-7e4596e9f000 rw-s 10b5b5000 00:0f 69                        anon_inode:i915.gem
+7e4596eef000-7e4596ef1000 rw-s 109299000 00:0f 69                        anon_inode:i915.gem
+7e4596ef1000-7e4596ef3000 rw-s 102127000 00:0f 69                        anon_inode:i915.gem
+7e4596ef3000-7e4596ef5000 rw-s 10403d000 00:0f 69                        anon_inode:i915.gem
+7e4596ef5000-7e4596ef7000 rw-s 100647000 00:0f 69                        anon_inode:i915.gem
+7e4596ef7000-7e4596ef9000 rw-s 106b0b000 00:0f 69                        anon_inode:i915.gem
+7e4596ef9000-7e4596efb000 rw-s 102f11000 00:0f 69                        anon_inode:i915.gem
+7e4596efb000-7e4596efd000 rw-s 100654000 00:0f 69                        anon_inode:i915.gem
+7e4596efd000-7e4596eff000 rw-s 10a109000 00:0f 69                        anon_inode:i915.gem
+7e459725f000-7e459726f000 rw-s 110819000 00:0f 69                        anon_inode:i915.gem
+7e459727f000-7e459728f000 rw-s 10b9ca000 00:0f 69                        anon_inode:i915.gem
+7e45972cf000-7e45972df000 rw-s 10e62f000 00:0f 69                        anon_inode:i915.gem
+7e45972df000-7e45972ef000 rw-s 100343000 00:0f 69                        anon_inode:i915.gem
+7e45972ef000-7e45972ff000 rw-s 105be5000 00:0f 69                        anon_inode:i915.gem
+7e45972ff000-7e4597300000 ---p 00000000 00:00 0 
+7e4597300000-7e4597b00000 rw-p 00000000 00:00 0 
+7e4597dae000-7e4597db0000 rw-s 1092f9000 00:0f 69                        anon_inode:i915.gem
+7e4597db0000-7e4597db2000 rw-s 108335000 00:0f 69                        anon_inode:i915.gem
+7e4597e52000-7e4597e72000 rw-s 108059000 00:0f 69                        anon_inode:i915.gem
+7e4597e72000-7e4597e82000 rw-s 108049000 00:0f 69                        anon_inode:i915.gem
+7e4597e92000-7e4597eb2000 rw-s 10bada000 00:0f 69                        anon_inode:i915.gem
+7e4597eb2000-7e4597ed2000 rw-s 10a4b1000 00:0f 69                        anon_inode:i915.gem
+7e4597f52000-7e4597f92000 rw-s 10e7ff000 00:0f 69                        anon_inode:i915.gem
+7e4597fd2000-7e4597fd3000 r--p 00000000 103:02 18645182                  /usr/lib/x86_64-linux-gnu/libnss_mdns4_minimal.so.2
+7e4597fd3000-7e4597fd5000 r-xp 00001000 103:02 18645182                  /usr/lib/x86_64-linux-gnu/libnss_mdns4_minimal.so.2
+7e4597fd5000-7e4597fd6000 r--p 00003000 103:02 18645182                  /usr/lib/x86_64-linux-gnu/libnss_mdns4_minimal.so.2
+7e4597fd6000-7e4597fd7000 r--p 00003000 103:02 18645182                  /usr/lib/x86_64-linux-gnu/libnss_mdns4_minimal.so.2
+7e4597fd7000-7e4597fd8000 rw-p 00004000 103:02 18645182                  /usr/lib/x86_64-linux-gnu/libnss_mdns4_minimal.so.2
+7e4597fd8000-7e4597fda000 rw-s 1128ed000 00:0f 69                        anon_inode:i915.gem
+7e4597fda000-7e4597fdc000 rw-s 1000d6000 00:0f 69                        anon_inode:i915.gem
+7e4598000000-7e4598021000 rw-p 00000000 00:00 0 
+7e4598021000-7e459c000000 ---p 00000000 00:00 0 
+7e459c001000-7e459c003000 rw-s 102f1f000 00:0f 69                        anon_inode:i915.gem
+7e459c017000-7e459c037000 rw-s 100353000 00:0f 69                        anon_inode:i915.gem
+7e459c037000-7e459c077000 rw-s 10a06b000 00:0f 69                        anon_inode:i915.gem
+7e459c077000-7e459c277000 rw-s 10a767000 00:0f 69                        anon_inode:i915.gem
+7e459c337000-7e459c357000 rw-s 110ef6000 00:0f 69                        anon_inode:i915.gem
+7e459c367000-7e459c387000 rw-s 110ed6000 00:0f 69                        anon_inode:i915.gem
+7e459c397000-7e459c3d7000 rw-s 110e96000 00:0f 69                        anon_inode:i915.gem
+7e459c3d7000-7e459c3f7000 rw-s 112831000 00:0f 69                        anon_inode:i915.gem
+7e459c447000-7e459c4c7000 rw-s 10e6bf000 00:0f 69                        anon_inode:i915.gem
+7e459c4cc000-7e459c4dc000 rw-s 109dfb000 00:0f 69                        anon_inode:i915.gem
+7e459c4f7000-7e459c6f7000 rw-s 10b1a7000 00:0f 69                        anon_inode:i915.gem
+7e459c8f7000-7e459c8f8000 ---p 00000000 00:00 0 
+7e459c8f8000-7e459d0f8000 rw-p 00000000 00:00 0 
+7e459d200000-7e459d407000 r--s 00000000 103:02 18619036                  /usr/lib/x86_64-linux-gnu/libc.so.6
+7e459d600000-7e459de61000 r--s 00000000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
+7e459dff0000-7e459ebc0000 rw-p 00000000 00:00 0 
+7e459ebc0000-7e459ebc1000 ---p 00000000 00:00 0 
+7e459ebc1000-7e459ec62000 rw-p 00000000 00:00 0 
+7e459ec62000-7e459ec63000 ---p 00000000 00:00 0 
+7e459ec63000-7e459ed04000 rw-p 00000000 00:00 0 
+7e459ed04000-7e459ed05000 ---p 00000000 00:00 0 
+7e459ed05000-7e459eda6000 rw-p 00000000 00:00 0 
+7e459eda6000-7e459eda7000 ---p 00000000 00:00 0 
+7e459eda7000-7e459ee48000 rw-p 00000000 00:00 0 
+7e459ee48000-7e459ee49000 ---p 00000000 00:00 0 
+7e459ee49000-7e459eeea000 rw-p 00000000 00:00 0 
+7e459eeea000-7e459eeeb000 ---p 00000000 00:00 0 
+7e459eeeb000-7e459ef8c000 rw-p 00000000 00:00 0 
+7e459ef8c000-7e459ef8d000 ---p 00000000 00:00 0 
+7e459ef8d000-7e459f02e000 rw-p 00000000 00:00 0 
+7e459f02e000-7e459f02f000 ---p 00000000 00:00 0 
+7e459f02f000-7e459f0d0000 rw-p 00000000 00:00 0 
+7e459f0d0000-7e459f0d1000 ---p 00000000 00:00 0 
+7e459f0d1000-7e459f172000 rw-p 00000000 00:00 0 
+7e459f172000-7e459f173000 ---p 00000000 00:00 0 
+7e459f173000-7e459f214000 rw-p 00000000 00:00 0 
+7e459f214000-7e459f215000 ---p 00000000 00:00 0 
+7e459f215000-7e459f2b6000 rw-p 00000000 00:00 0 
+7e459f2b6000-7e459f2b7000 ---p 00000000 00:00 0 
+7e459f2b7000-7e459f358000 rw-p 00000000 00:00 0 
+7e459f358000-7e459f359000 ---p 00000000 00:00 0 
+7e459f359000-7e459f3fa000 rw-p 00000000 00:00 0 
+7e459f3fa000-7e459f3fb000 ---p 00000000 00:00 0 
+7e459f3fb000-7e459f49c000 rw-p 00000000 00:00 0 
+7e459f49c000-7e459f49d000 ---p 00000000 00:00 0 
+7e459f49d000-7e459f53e000 rw-p 00000000 00:00 0 
+7e459f53e000-7e459f53f000 ---p 00000000 00:00 0 
+7e459f53f000-7e459f5e0000 rw-p 00000000 00:00 0 
+7e459f5e0000-7e459f5e1000 ---p 00000000 00:00 0 
+7e459f5e1000-7e459f682000 rw-p 00000000 00:00 0 
+7e459f682000-7e459f683000 ---p 00000000 00:00 0 
+7e459f683000-7e459f724000 rw-p 00000000 00:00 0 
+7e459f724000-7e459f725000 ---p 00000000 00:00 0 
+7e459f725000-7e459f7c6000 rw-p 00000000 00:00 0 
+7e459f7c6000-7e459f7c7000 ---p 00000000 00:00 0 
+7e459f7c7000-7e459f868000 rw-p 00000000 00:00 0 
+7e459f868000-7e459f869000 ---p 00000000 00:00 0 
+7e459f869000-7e459f90a000 rw-p 00000000 00:00 0 
+7e459f90a000-7e459f90b000 ---p 00000000 00:00 0 
+7e459f90b000-7e459f9ac000 rw-p 00000000 00:00 0 
+7e459f9ac000-7e459f9ad000 ---p 00000000 00:00 0 
+7e459f9ad000-7e459fa4e000 rw-p 00000000 00:00 0 
+7e459fa4e000-7e459fa4f000 ---p 00000000 00:00 0 
+7e459fa4f000-7e459faf0000 rw-p 00000000 00:00 0 
+7e459faf0000-7e459faf1000 ---p 00000000 00:00 0 
+7e459faf1000-7e459fb92000 rw-p 00000000 00:00 0 
+7e459fb92000-7e459fb93000 ---p 00000000 00:00 0 
+7e459fb93000-7e459fc34000 rw-p 00000000 00:00 0 
+7e459fc34000-7e459fc35000 ---p 00000000 00:00 0 
+7e459fc35000-7e459fcd6000 rw-p 00000000 00:00 0 
+7e459fcd6000-7e459fcd7000 ---p 00000000 00:00 0 
+7e459fcd7000-7e459fd78000 rw-p 00000000 00:00 0 
+7e459fd78000-7e459fd79000 ---p 00000000 00:00 0 
+7e459fd79000-7e459fe1a000 rw-p 00000000 00:00 0 
+7e459fe1a000-7e459fe1b000 ---p 00000000 00:00 0 
+7e459fe1b000-7e459febc000 rw-p 00000000 00:00 0 
+7e459febc000-7e459febd000 ---p 00000000 00:00 0 
+7e459febd000-7e459ff5e000 rw-p 00000000 00:00 0 
+7e459ff5e000-7e459ff5f000 ---p 00000000 00:00 0 
+7e459ff5f000-7e45a0000000 rw-p 00000000 00:00 0 
+7e45a0000000-7e45a0021000 rw-p 00000000 00:00 0 
+7e45a0021000-7e45a4000000 ---p 00000000 00:00 0 
+7e45a4004000-7e45a67f8000 rw-p 00000000 00:00 0 
+7e45a67fd000-7e45a67fe000 ---p 00000000 00:00 0 
+7e45a67fe000-7e45a6ffe000 rw-p 00000000 00:00 0 
+7e45a6ffe000-7e45a6fff000 ---p 00000000 00:00 0 
+7e45a6fff000-7e45a77ff000 rw-p 00000000 00:00 0 
+7e45a77ff000-7e45a7800000 ---p 00000000 00:00 0 
+7e45a7800000-7e45a8000000 rw-p 00000000 00:00 0 
+7e45a8000000-7e45a8027000 rw-p 00000000 00:00 0 
+7e45a8027000-7e45ac000000 ---p 00000000 00:00 0 
+7e45ac000000-7e45ac021000 rw-p 00000000 00:00 0 
+7e45ac021000-7e45b0000000 ---p 00000000 00:00 0 
+7e45b0004000-7e45b00c8000 rw-p 00000000 00:00 0 
+7e45b00c9000-7e45b00cb000 rw-s 108168000 00:0f 69                        anon_inode:i915.gem
+7e45b024c000-7e45b0428000 rw-p 00000000 00:00 0 
+7e45b0428000-7e45b0429000 ---p 00000000 00:00 0 
+7e45b0429000-7e45b0c29000 rw-p 00000000 00:00 0 
+7e45b0c29000-7e45b0c2a000 ---p 00000000 00:00 0 
+7e45b0c2a000-7e45b142a000 rw-p 00000000 00:00 0 
+7e45b142a000-7e45b142b000 ---p 00000000 00:00 0 
+7e45b142b000-7e45b1c2b000 rw-p 00000000 00:00 0 
+7e45b1c2b000-7e45b1c2c000 ---p 00000000 00:00 0 
+7e45b1c2c000-7e45b242c000 rw-p 00000000 00:00 0 
+7e45b242c000-7e45b27fd000 rw-p 00000000 00:00 0 
+7e45b27fd000-7e45b27fe000 ---p 00000000 00:00 0 
+7e45b27fe000-7e45b2ffe000 rw-p 00000000 00:00 0 
+7e45b2ffe000-7e45b2fff000 ---p 00000000 00:00 0 
+7e45b2fff000-7e45b37ff000 rw-p 00000000 00:00 0 
+7e45b37ff000-7e45b3800000 ---p 00000000 00:00 0 
+7e45b3800000-7e45b4000000 rw-p 00000000 00:00 0 
+7e45b4000000-7e45b8000000 rw-p 00000000 00:00 0 
+7e45b8000000-7e45bc000000 rw-s 00000000 00:01 2559221                    /memfd:pulseaudio (deleted)
+7e45bc000000-7e45bc021000 rw-p 00000000 00:00 0 
+7e45bc021000-7e45c0000000 ---p 00000000 00:00 0 
+7e45c0000000-7e45c4000000 rw-s 00000000 00:01 2554500                    /memfd:pulseaudio (deleted)
+7e45c4000000-7e45c4021000 rw-p 00000000 00:00 0 
+7e45c4021000-7e45c8000000 ---p 00000000 00:00 0 
+7e45c8000000-7e45c8021000 rw-p 00000000 00:00 0 
+7e45c8021000-7e45cc000000 ---p 00000000 00:00 0 
+7e45cc000000-7e45cc021000 rw-p 00000000 00:00 0 
+7e45cc021000-7e45d0000000 ---p 00000000 00:00 0 
+7e45d0004000-7e45d0184000 rw-p 00000000 00:00 0 
+7e45d0188000-7e45d028c000 rw-p 00000000 00:00 0 
+7e45d028d000-7e45d03ae000 rw-p 00000000 00:00 0 
+7e45d03b4000-7e45d045c000 rw-p 00000000 00:00 0 
+7e45d045e000-7e45d046e000 rw-s 1003c7000 00:0f 69                        anon_inode:i915.gem
+7e45d046e000-7e45d047e000 rw-s 102338000 00:0f 69                        anon_inode:i915.gem
+7e45d0484000-7e45d050c000 rw-p 00000000 00:00 0 
+7e45d0510000-7e45d058c000 rw-p 00000000 00:00 0 
+7e45d058e000-7e45d059e000 rw-s 104f0d000 00:0f 69                        anon_inode:i915.gem
+7e45d05a4000-7e45d05ac000 rw-p 00000000 00:00 0 
+7e45d05ae000-7e45d05af000 ---p 00000000 00:00 0 
+7e45d05af000-7e45d0daf000 rw-p 00000000 00:00 0 
+7e45d0daf000-7e45d0db0000 ---p 00000000 00:00 0 
+7e45d0db0000-7e45d15b0000 rw-p 00000000 00:00 0 
+7e45d15b0000-7e45d15d0000 rw-s 10a6e5000 00:0f 69                        anon_inode:i915.gem
+7e45d15d0000-7e45d15f0000 rw-s 112a9f000 00:0f 69                        anon_inode:i915.gem
+7e45d15f4000-7e45d1698000 rw-p 00000000 00:00 0 
+7e45d1699000-7e45d169b000 rw-s 1025f5000 00:0f 69                        anon_inode:i915.gem
+7e45d169b000-7e45d16ab000 rw-s 108039000 00:0f 69                        anon_inode:i915.gem
+7e45d16b0000-7e45d16b8000 rw-p 00000000 00:00 0 
+7e45d16bb000-7e45d16bc000 ---p 00000000 00:00 0 
+7e45d16bc000-7e45d1ebc000 rw-p 00000000 00:00 0 
+7e45d1ebc000-7e45d1ebd000 ---p 00000000 00:00 0 
+7e45d1ebd000-7e45d26bd000 rw-p 00000000 00:00 0 
+7e45d26bd000-7e45d26be000 ---p 00000000 00:00 0 
+7e45d26be000-7e45d2ebe000 rw-p 00000000 00:00 0 
+7e45d2ebe000-7e45d2ebf000 ---p 00000000 00:00 0 
+7e45d2ebf000-7e45d36bf000 rw-p 00000000 00:00 0 
+7e45d36bf000-7e45d3800000 rw-s 00000000 103:02 17695250                  /home/ryan.underwood/.cache/mesa_shader_cache/index
+7e45d3800000-7e45d3a00000 rw-s 1043fd000 00:0f 69                        anon_inode:i915.gem
+7e45d3a00000-7e45d3a01000 r--p 00000000 103:02 18618646                  /usr/lib/x86_64-linux-gnu/libicudata.so.74.2
+7e45d3a01000-7e45d3a02000 r-xp 00001000 103:02 18618646                  /usr/lib/x86_64-linux-gnu/libicudata.so.74.2
+7e45d3a02000-7e45d575e000 r--p 00002000 103:02 18618646                  /usr/lib/x86_64-linux-gnu/libicudata.so.74.2
+7e45d575e000-7e45d575f000 r--p 01d5d000 103:02 18618646                  /usr/lib/x86_64-linux-gnu/libicudata.so.74.2
+7e45d575f000-7e45d5760000 rw-p 01d5e000 103:02 18618646                  /usr/lib/x86_64-linux-gnu/libicudata.so.74.2
+7e45d5760000-7e45d5780000 rw-s 1008f7000 00:0f 69                        anon_inode:i915.gem
+7e45d5780000-7e45d5782000 rw-s 10937b000 00:0f 69                        anon_inode:i915.gem
+7e45d5782000-7e45d5784000 rw-s 100115000 00:0f 69                        anon_inode:i915.gem
+7e45d5784000-7e45d5800000 rw-p 00000000 00:00 0 
+7e45d5800000-7e45d5868000 r--p 00000000 103:02 18623201                  /usr/lib/x86_64-linux-gnu/libicuuc.so.74.2
+7e45d5868000-7e45d596d000 r-xp 00068000 103:02 18623201                  /usr/lib/x86_64-linux-gnu/libicuuc.so.74.2
+7e45d596d000-7e45d59f7000 r--p 0016d000 103:02 18623201                  /usr/lib/x86_64-linux-gnu/libicuuc.so.74.2
+7e45d59f7000-7e45d5a0a000 r--p 001f7000 103:02 18623201                  /usr/lib/x86_64-linux-gnu/libicuuc.so.74.2
+7e45d5a0a000-7e45d5a0b000 rw-p 0020a000 103:02 18623201                  /usr/lib/x86_64-linux-gnu/libicuuc.so.74.2
+7e45d5a0b000-7e45d5a0d000 rw-p 00000000 00:00 0 
+7e45d5a0e000-7e45d5a1e000 rw-s 10d50b000 00:0f 69                        anon_inode:i915.gem
+7e45d5a1e000-7e45d5a4d000 r--p 00000000 103:02 18623509                  /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.14
+7e45d5a4d000-7e45d5bb3000 r-xp 0002f000 103:02 18623509                  /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.14
+7e45d5bb3000-7e45d5bf5000 r--p 00195000 103:02 18623509                  /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.14
+7e45d5bf5000-7e45d5bfe000 r--p 001d6000 103:02 18623509                  /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.14
+7e45d5bfe000-7e45d5bff000 rw-p 001df000 103:02 18623509                  /usr/lib/x86_64-linux-gnu/libxml2.so.2.9.14
+7e45d5bff000-7e45d5c00000 rw-p 00000000 00:00 0 
+7e45d5c00000-7e45d5c9d000 r--p 00000000 103:02 18623550                  /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
+7e45d5c9d000-7e45d5de5000 r-xp 0009d000 103:02 18623550                  /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
+7e45d5de5000-7e45d5e6c000 r--p 001e5000 103:02 18623550                  /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
+7e45d5e6c000-7e45d5e77000 r--p 0026b000 103:02 18623550                  /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
+7e45d5e77000-7e45d5e7a000 rw-p 00276000 103:02 18623550                  /usr/lib/x86_64-linux-gnu/libstdc++.so.6.0.33
+7e45d5e7a000-7e45d5e7e000 rw-p 00000000 00:00 0 
+7e45d5e7e000-7e45d5e80000 rw-s 100113000 00:0f 69                        anon_inode:i915.gem
+7e45d5e82000-7e45d5e84000 rw-s 1040d1000 00:0f 69                        anon_inode:i915.gem
+7e45d5e84000-7e45d5e88000 rw-p 00000000 00:00 0 
+7e45d5e89000-7e45d5e99000 rw-s 10d51b000 00:0f 69                        anon_inode:i915.gem
+7e45d5e99000-7e45d5ea9000 rw-s 112a7f000 00:0f 69                        anon_inode:i915.gem
+7e45d5ea9000-7e45d5ec9000 rw-s 110829000 00:0f 69                        anon_inode:i915.gem
+7e45d5ec9000-7e45d5f09000 rw-s 10569d000 00:0f 69                        anon_inode:i915.gem
+7e45d5f09000-7e45d5f17000 r--p 00000000 103:02 18613215                  /usr/lib/x86_64-linux-gnu/libtinfo.so.6.4
+7e45d5f17000-7e45d5f2a000 r-xp 0000e000 103:02 18613215                  /usr/lib/x86_64-linux-gnu/libtinfo.so.6.4
+7e45d5f2a000-7e45d5f38000 r--p 00021000 103:02 18613215                  /usr/lib/x86_64-linux-gnu/libtinfo.so.6.4
+7e45d5f38000-7e45d5f3c000 r--p 0002e000 103:02 18613215                  /usr/lib/x86_64-linux-gnu/libtinfo.so.6.4
+7e45d5f3c000-7e45d5f3d000 rw-p 00032000 103:02 18613215                  /usr/lib/x86_64-linux-gnu/libtinfo.so.6.4
+7e45d5f3d000-7e45d5f3f000 r--p 00000000 103:02 18622779                  /usr/lib/x86_64-linux-gnu/libpciaccess.so.0.11.1
+7e45d5f3f000-7e45d5f44000 r-xp 00002000 103:02 18622779                  /usr/lib/x86_64-linux-gnu/libpciaccess.so.0.11.1
+7e45d5f44000-7e45d5f46000 r--p 00007000 103:02 18622779                  /usr/lib/x86_64-linux-gnu/libpciaccess.so.0.11.1
+7e45d5f46000-7e45d5f47000 r--p 00008000 103:02 18622779                  /usr/lib/x86_64-linux-gnu/libpciaccess.so.0.11.1
+7e45d5f47000-7e45d5f48000 rw-p 00009000 103:02 18622779                  /usr/lib/x86_64-linux-gnu/libpciaccess.so.0.11.1
+7e45d5f48000-7e45d5f50000 r--p 00000000 103:02 18612315                  /usr/lib/x86_64-linux-gnu/libedit.so.2.0.72
+7e45d5f50000-7e45d5f6f000 r-xp 00008000 103:02 18612315                  /usr/lib/x86_64-linux-gnu/libedit.so.2.0.72
+7e45d5f6f000-7e45d5f7b000 r--p 00027000 103:02 18612315                  /usr/lib/x86_64-linux-gnu/libedit.so.2.0.72
+7e45d5f7b000-7e45d5f7d000 r--p 00033000 103:02 18612315                  /usr/lib/x86_64-linux-gnu/libedit.so.2.0.72
+7e45d5f7d000-7e45d5f7e000 rw-p 00035000 103:02 18612315                  /usr/lib/x86_64-linux-gnu/libedit.so.2.0.72
+7e45d5f7e000-7e45d5f82000 rw-p 00000000 00:00 0 
+7e45d5f82000-7e45d5f86000 r--p 00000000 103:02 18613605                  /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7e45d5f86000-7e45d5faa000 r-xp 00004000 103:02 18613605                  /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7e45d5faa000-7e45d5fae000 r--p 00028000 103:02 18613605                  /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7e45d5fae000-7e45d5faf000 r--p 0002b000 103:02 18613605                  /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7e45d5faf000-7e45d5fb0000 rw-p 0002c000 103:02 18613605                  /usr/lib/x86_64-linux-gnu/libgcc_s.so.1
+7e45d5fb0000-7e45d5fb3000 r--p 00000000 103:02 18613610                  /usr/lib/x86_64-linux-gnu/libdrm_intel.so.1.125.0
+7e45d5fb3000-7e45d5fc9000 r-xp 00003000 103:02 18613610                  /usr/lib/x86_64-linux-gnu/libdrm_intel.so.1.125.0
+7e45d5fc9000-7e45d5fd2000 r--p 00019000 103:02 18613610                  /usr/lib/x86_64-linux-gnu/libdrm_intel.so.1.125.0
+7e45d5fd2000-7e45d5fd3000 r--p 00021000 103:02 18613610                  /usr/lib/x86_64-linux-gnu/libdrm_intel.so.1.125.0
+7e45d5fd3000-7e45d5fd4000 rw-p 00022000 103:02 18613610                  /usr/lib/x86_64-linux-gnu/libdrm_intel.so.1.125.0
+7e45d5fd4000-7e45d5fd7000 r--p 00000000 103:02 18614354                  /usr/lib/x86_64-linux-gnu/libelf-0.190.so
+7e45d5fd7000-7e45d5fed000 r-xp 00003000 103:02 18614354                  /usr/lib/x86_64-linux-gnu/libelf-0.190.so
+7e45d5fed000-7e45d5ff1000 r--p 00019000 103:02 18614354                  /usr/lib/x86_64-linux-gnu/libelf-0.190.so
+7e45d5ff1000-7e45d5ff2000 r--p 0001c000 103:02 18614354                  /usr/lib/x86_64-linux-gnu/libelf-0.190.so
+7e45d5ff2000-7e45d5ff3000 rw-p 0001d000 103:02 18614354                  /usr/lib/x86_64-linux-gnu/libelf-0.190.so
+7e45d5ff3000-7e45d5ff6000 r--p 00000000 103:02 18613587                  /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.125.0
+7e45d5ff6000-7e45d5ffc000 r-xp 00003000 103:02 18613587                  /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.125.0
+7e45d5ffc000-7e45d5ffe000 r--p 00009000 103:02 18613587                  /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.125.0
+7e45d5ffe000-7e45d5fff000 r--p 0000a000 103:02 18613587                  /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.125.0
+7e45d5fff000-7e45d6000000 rw-p 0000b000 103:02 18613587                  /usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1.125.0
+7e45d6000000-7e45de208000 r-xp 00000000 103:02 18626137                  /usr/lib/x86_64-linux-gnu/libLLVM.so.20.1
+7e45de208000-7e45de209000 ---p 08208000 103:02 18626137                  /usr/lib/x86_64-linux-gnu/libLLVM.so.20.1
+7e45de209000-7e45de89e000 r--p 08208000 103:02 18626137                  /usr/lib/x86_64-linux-gnu/libLLVM.so.20.1
+7e45de89e000-7e45de8e6000 rw-p 0889d000 103:02 18626137                  /usr/lib/x86_64-linux-gnu/libLLVM.so.20.1
+7e45de8e6000-7e45de98e000 rw-p 00000000 00:00 0 
+7e45de98e000-7e45de990000 rw-s 1025ba000 00:0f 69                        anon_inode:i915.gem
+7e45de994000-7e45de995000 r--p 00000000 103:02 18626130                  /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
+7e45de995000-7e45de996000 r-xp 00001000 103:02 18626130                  /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
+7e45de996000-7e45de997000 r--p 00002000 103:02 18626130                  /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
+7e45de997000-7e45de998000 r--p 00002000 103:02 18626130                  /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
+7e45de998000-7e45de999000 rw-p 00003000 103:02 18626130                  /usr/lib/x86_64-linux-gnu/libxshmfence.so.1.0.0
+7e45de999000-7e45de99c000 r--p 00000000 103:02 18625801                  /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
+7e45de99c000-7e45de99f000 r-xp 00003000 103:02 18625801                  /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
+7e45de99f000-7e45de9a0000 r--p 00006000 103:02 18625801                  /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
+7e45de9a0000-7e45de9a1000 r--p 00007000 103:02 18625801                  /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
+7e45de9a1000-7e45de9a2000 rw-p 00008000 103:02 18625801                  /usr/lib/x86_64-linux-gnu/libxcb-sync.so.1.0.0
+7e45de9a2000-7e45de9a9000 r--p 00000000 103:02 18625797                  /usr/lib/x86_64-linux-gnu/libxcb-randr.so.0.1.0
+7e45de9a9000-7e45de9ae000 r-xp 00007000 103:02 18625797                  /usr/lib/x86_64-linux-gnu/libxcb-randr.so.0.1.0
+7e45de9ae000-7e45de9b1000 r--p 0000c000 103:02 18625797                  /usr/lib/x86_64-linux-gnu/libxcb-randr.so.0.1.0
+7e45de9b1000-7e45de9b2000 r--p 0000f000 103:02 18625797                  /usr/lib/x86_64-linux-gnu/libxcb-randr.so.0.1.0
+7e45de9b2000-7e45de9b3000 rw-p 00010000 103:02 18625797                  /usr/lib/x86_64-linux-gnu/libxcb-randr.so.0.1.0
+7e45de9b3000-7e45de9b5000 r--p 00000000 103:02 18615383                  /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
+7e45de9b5000-7e45de9bc000 r-xp 00002000 103:02 18615383                  /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
+7e45de9bc000-7e45de9c0000 r--p 00009000 103:02 18615383                  /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
+7e45de9c0000-7e45de9c1000 r--p 0000d000 103:02 18615383                  /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
+7e45de9c1000-7e45de9c2000 rw-p 0000e000 103:02 18615383                  /usr/lib/x86_64-linux-gnu/libsensors.so.5.0.0
+7e45de9c2000-7e45de9c5000 r--p 00000000 103:02 18626031                  /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
+7e45de9c5000-7e45de9c8000 r-xp 00003000 103:02 18626031                  /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
+7e45de9c8000-7e45de9ca000 r--p 00006000 103:02 18626031                  /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
+7e45de9ca000-7e45de9cb000 r--p 00007000 103:02 18626031                  /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
+7e45de9cb000-7e45de9cc000 rw-p 00008000 103:02 18626031                  /usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0.0.0
+7e45de9cc000-7e45de9cd000 r--p 00000000 103:02 18621503                  /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
+7e45de9cd000-7e45de9ce000 r-xp 00001000 103:02 18621503                  /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
+7e45de9ce000-7e45de9cf000 r--p 00002000 103:02 18621503                  /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
+7e45de9cf000-7e45de9d0000 r--p 00002000 103:02 18621503                  /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
+7e45de9d0000-7e45de9d1000 rw-p 00003000 103:02 18621503                  /usr/lib/x86_64-linux-gnu/libxcb-present.so.0.0.0
+7e45de9d1000-7e45de9d5000 r--p 00000000 103:02 18616861                  /usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1
+7e45de9d5000-7e45de9f5000 r-xp 00004000 103:02 18616861                  /usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1
+7e45de9f5000-7e45de9fd000 r--p 00024000 103:02 18616861                  /usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1
+7e45de9fd000-7e45de9ff000 r--p 0002c000 103:02 18616861                  /usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1
+7e45de9ff000-7e45dea00000 rw-p 0002e000 103:02 18616861                  /usr/lib/x86_64-linux-gnu/libexpat.so.1.9.1
+7e45dea00000-7e45deacf000 r--p 00000000 103:02 18622789                  /usr/lib/x86_64-linux-gnu/libgallium-25.2.8-0ubuntu0.24.04.5.so
+7e45deacf000-7e45e0302000 r-xp 000cf000 103:02 18622789                  /usr/lib/x86_64-linux-gnu/libgallium-25.2.8-0ubuntu0.24.04.5.so
+7e45e0302000-7e45e1242000 r--p 01902000 103:02 18622789                  /usr/lib/x86_64-linux-gnu/libgallium-25.2.8-0ubuntu0.24.04.5.so
+7e45e1242000-7e45e1368000 r--p 02841000 103:02 18622789                  /usr/lib/x86_64-linux-gnu/libgallium-25.2.8-0ubuntu0.24.04.5.so
+7e45e1368000-7e45e138a000 rw-p 02967000 103:02 18622789                  /usr/lib/x86_64-linux-gnu/libgallium-25.2.8-0ubuntu0.24.04.5.so
+7e45e138a000-7e45e1555000 rw-p 00000000 00:00 0 
+7e45e1556000-7e45e1558000 r--p 00000000 103:02 18617209                  /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.1.0
+7e45e1558000-7e45e155a000 r-xp 00002000 103:02 18617209                  /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.1.0
+7e45e155a000-7e45e155b000 r--p 00004000 103:02 18617209                  /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.1.0
+7e45e155b000-7e45e155c000 r--p 00004000 103:02 18617209                  /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.1.0
+7e45e155c000-7e45e155d000 rw-p 00005000 103:02 18617209                  /usr/lib/x86_64-linux-gnu/libxcb-dri3.so.0.1.0
+7e45e155d000-7e45e155e000 r--p 00000000 103:02 18625325                  /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
+7e45e155e000-7e45e1561000 r-xp 00001000 103:02 18625325                  /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
+7e45e1561000-7e45e1562000 r--p 00004000 103:02 18625325                  /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
+7e45e1562000-7e45e1563000 r--p 00004000 103:02 18625325                  /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
+7e45e1563000-7e45e1564000 rw-p 00005000 103:02 18625325                  /usr/lib/x86_64-linux-gnu/libXxf86vm.so.1.0.0
+7e45e1564000-7e45e156f000 r--p 00000000 103:02 18626186                  /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
+7e45e156f000-7e45e1578000 r-xp 0000b000 103:02 18626186                  /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
+7e45e1578000-7e45e157d000 r--p 00014000 103:02 18626186                  /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
+7e45e157d000-7e45e157f000 r--p 00019000 103:02 18626186                  /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
+7e45e157f000-7e45e1580000 rw-p 0001b000 103:02 18626186                  /usr/lib/x86_64-linux-gnu/libxcb-glx.so.0.0.0
+7e45e1580000-7e45e158b000 r--p 00000000 103:02 18619764                  /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
+7e45e158b000-7e45e15b8000 r-xp 0000b000 103:02 18619764                  /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
+7e45e15b8000-7e45e15c7000 r--p 00038000 103:02 18619764                  /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
+7e45e15c7000-7e45e15ca000 r--p 00047000 103:02 18619764                  /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
+7e45e15ca000-7e45e15cb000 rw-p 0004a000 103:02 18619764                  /usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0.0.0
+7e45e15cb000-7e45e15cc000 rw-p 00000000 00:00 0 
+7e45e15cc000-7e45e15cf000 r--p 00000000 103:02 18617170                  /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+7e45e15cf000-7e45e15ea000 r-xp 00003000 103:02 18617170                  /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+7e45e15ea000-7e45e15ed000 r--p 0001e000 103:02 18617170                  /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+7e45e15ed000-7e45e15ee000 r--p 00020000 103:02 18617170                  /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+7e45e15ee000-7e45e15ef000 rw-p 00021000 103:02 18617170                  /usr/lib/x86_64-linux-gnu/libGLX.so.0.0.0
+7e45e15ef000-7e45e15ff000 rw-p 00000000 00:00 0 
+7e45e15ff000-7e45e1600000 ---p 00000000 00:00 0 
+7e45e1600000-7e45e1e00000 rw-p 00000000 00:00 0 
+7e45e1e00000-7e45e2375000 r--p 00000000 103:02 18614861                  /usr/lib/locale/locale-archive
+7e45e2375000-7e45e2376000 r--p 00000000 103:02 18613700                  /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
+7e45e2376000-7e45e2377000 r-xp 00001000 103:02 18613700                  /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
+7e45e2377000-7e45e2378000 r--p 00002000 103:02 18613700                  /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
+7e45e2378000-7e45e2379000 r--p 00002000 103:02 18613700                  /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
+7e45e2379000-7e45e237a000 rw-p 00003000 103:02 18613700                  /usr/lib/x86_64-linux-gnu/libxcb-shm.so.0.0.0
+7e45e237a000-7e45e237f000 r--p 00000000 103:02 18616349                  /usr/lib/x86_64-linux-gnu/libdrm.so.2.125.0
+7e45e237f000-7e45e238b000 r-xp 00005000 103:02 18616349                  /usr/lib/x86_64-linux-gnu/libdrm.so.2.125.0
+7e45e238b000-7e45e238f000 r--p 00011000 103:02 18616349                  /usr/lib/x86_64-linux-gnu/libdrm.so.2.125.0
+7e45e238f000-7e45e2390000 r--p 00015000 103:02 18616349                  /usr/lib/x86_64-linux-gnu/libdrm.so.2.125.0
+7e45e2390000-7e45e2391000 rw-p 00016000 103:02 18616349                  /usr/lib/x86_64-linux-gnu/libdrm.so.2.125.0
+7e45e2391000-7e45e23d2000 r--p 00000000 103:02 18617177                  /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+7e45e23d2000-7e45e2411000 r-xp 00041000 103:02 18617177                  /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+7e45e2411000-7e45e2424000 r--p 00080000 103:02 18617177                  /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+7e45e2424000-7e45e2440000 r--p 00093000 103:02 18617177                  /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+7e45e2440000-7e45e2441000 rw-p 000af000 103:02 18617177                  /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0.0.0
+7e45e2441000-7e45e2449000 rw-p 00000000 00:00 0 
+7e45e2449000-7e45e248c000 r--p 00000000 103:02 18613561                  /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+7e45e248c000-7e45e24ac000 r-xp 00043000 103:02 18613561                  /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+7e45e24ac000-7e45e24c0000 r--p 00063000 103:02 18613561                  /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+7e45e24c0000-7e45e24ce000 r--p 00077000 103:02 18613561                  /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+7e45e24ce000-7e45e24cf000 rw-p 00085000 103:02 18613561                  /usr/lib/x86_64-linux-gnu/libGL.so.1.7.0
+7e45e24cf000-7e45e24d0000 rw-p 00000000 00:00 0 
+7e45e24d0000-7e45e24d1000 r--p 00000000 103:02 18625385                  /usr/lib/x86_64-linux-gnu/libXss.so.1.0.0
+7e45e24d1000-7e45e24d2000 r-xp 00001000 103:02 18625385                  /usr/lib/x86_64-linux-gnu/libXss.so.1.0.0
+7e45e24d2000-7e45e24d3000 r--p 00002000 103:02 18625385                  /usr/lib/x86_64-linux-gnu/libXss.so.1.0.0
+7e45e24d3000-7e45e24d4000 r--p 00002000 103:02 18625385                  /usr/lib/x86_64-linux-gnu/libXss.so.1.0.0
+7e45e24d4000-7e45e24d5000 rw-p 00003000 103:02 18625385                  /usr/lib/x86_64-linux-gnu/libXss.so.1.0.0
+7e45e24d5000-7e45e24d7000 r--p 00000000 103:02 18612873                  /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7e45e24d7000-7e45e24de000 r-xp 00002000 103:02 18612873                  /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7e45e24de000-7e45e24e0000 r--p 00009000 103:02 18612873                  /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7e45e24e0000-7e45e24e1000 r--p 0000a000 103:02 18612873                  /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7e45e24e1000-7e45e24e2000 rw-p 0000b000 103:02 18612873                  /usr/lib/x86_64-linux-gnu/libXrandr.so.2.2.0
+7e45e24e2000-7e45e24e5000 r--p 00000000 103:02 18613583                  /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7e45e24e5000-7e45e24f2000 r-xp 00003000 103:02 18613583                  /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7e45e24f2000-7e45e24f4000 r--p 00010000 103:02 18613583                  /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7e45e24f4000-7e45e24f5000 r--p 00012000 103:02 18613583                  /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7e45e24f5000-7e45e24f6000 rw-p 00013000 103:02 18613583                  /usr/lib/x86_64-linux-gnu/libXi.so.6.1.0
+7e45e24f6000-7e45e24f8000 r--p 00000000 103:02 18614142                  /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7e45e24f8000-7e45e24fb000 r-xp 00002000 103:02 18614142                  /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7e45e24fb000-7e45e24fc000 r--p 00005000 103:02 18614142                  /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7e45e24fc000-7e45e24fd000 r--p 00005000 103:02 18614142                  /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7e45e24fd000-7e45e24fe000 rw-p 00006000 103:02 18614142                  /usr/lib/x86_64-linux-gnu/libXfixes.so.3.1.0
+7e45e24fe000-7e45e2500000 r--p 00000000 103:02 18612808                  /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7e45e2500000-7e45e2507000 r-xp 00002000 103:02 18612808                  /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7e45e2507000-7e45e2508000 r--p 00009000 103:02 18612808                  /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7e45e2508000-7e45e2509000 r--p 00009000 103:02 18612808                  /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7e45e2509000-7e45e250a000 rw-p 0000a000 103:02 18612808                  /usr/lib/x86_64-linux-gnu/libXrender.so.1.3.0
+7e45e250a000-7e45e250c000 r--p 00000000 103:02 18626873                  /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7e45e250c000-7e45e2512000 r-xp 00002000 103:02 18626873                  /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7e45e2512000-7e45e2514000 r--p 00008000 103:02 18626873                  /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7e45e2514000-7e45e2515000 r--p 00009000 103:02 18626873                  /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7e45e2515000-7e45e2516000 rw-p 0000a000 103:02 18626873                  /usr/lib/x86_64-linux-gnu/libXcursor.so.1.0.2
+7e45e2516000-7e45e251a000 r--p 00000000 103:02 18612545                  /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7e45e251a000-7e45e2525000 r-xp 00004000 103:02 18612545                  /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7e45e2525000-7e45e2528000 r--p 0000f000 103:02 18612545                  /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7e45e2528000-7e45e2529000 r--p 00011000 103:02 18612545                  /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7e45e2529000-7e45e252a000 rw-p 00012000 103:02 18612545                  /usr/lib/x86_64-linux-gnu/libXext.so.6.4.0
+7e45e252a000-7e45e2531000 rw-p 00000000 00:00 0 
+7e45e2531000-7e45e2533000 r--p 00000000 103:02 18612431                  /usr/lib/x86_64-linux-gnu/libmd.so.0.1.0
+7e45e2533000-7e45e253c000 r-xp 00002000 103:02 18612431                  /usr/lib/x86_64-linux-gnu/libmd.so.0.1.0
+7e45e253c000-7e45e253e000 r--p 0000b000 103:02 18612431                  /usr/lib/x86_64-linux-gnu/libmd.so.0.1.0
+7e45e253e000-7e45e253f000 r--p 0000c000 103:02 18612431                  /usr/lib/x86_64-linux-gnu/libmd.so.0.1.0
+7e45e253f000-7e45e2540000 rw-p 0000d000 103:02 18612431                  /usr/lib/x86_64-linux-gnu/libmd.so.0.1.0
+7e45e2540000-7e45e2544000 r--p 00000000 103:02 18612329                  /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.34.0
+7e45e2544000-7e45e255a000 r-xp 00004000 103:02 18612329                  /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.34.0
+7e45e255a000-7e45e2563000 r--p 0001a000 103:02 18612329                  /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.34.0
+7e45e2563000-7e45e2564000 r--p 00023000 103:02 18612329                  /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.34.0
+7e45e2564000-7e45e2565000 rw-p 00024000 103:02 18612329                  /usr/lib/x86_64-linux-gnu/libgpg-error.so.0.34.0
+7e45e2565000-7e45e2567000 rw-p 00000000 00:00 0 
+7e45e2567000-7e45e256b000 r--p 00000000 103:02 18612463                  /usr/lib/x86_64-linux-gnu/libbsd.so.0.12.1
+7e45e256b000-7e45e2577000 r-xp 00004000 103:02 18612463                  /usr/lib/x86_64-linux-gnu/libbsd.so.0.12.1
+7e45e2577000-7e45e257a000 r--p 00010000 103:02 18612463                  /usr/lib/x86_64-linux-gnu/libbsd.so.0.12.1
+7e45e257a000-7e45e257b000 r--p 00012000 103:02 18612463                  /usr/lib/x86_64-linux-gnu/libbsd.so.0.12.1
+7e45e257b000-7e45e257c000 rw-p 00013000 103:02 18612463                  /usr/lib/x86_64-linux-gnu/libbsd.so.0.12.1
+7e45e257c000-7e45e257d000 rw-p 00000000 00:00 0 
+7e45e257d000-7e45e2581000 r--p 00000000 103:02 18612662                  /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.5
+7e45e2581000-7e45e2628000 r-xp 00004000 103:02 18612662                  /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.5
+7e45e2628000-7e45e2635000 r--p 000ab000 103:02 18612662                  /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.5
+7e45e2635000-7e45e2636000 r--p 000b7000 103:02 18612662                  /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.5
+7e45e2636000-7e45e2637000 rw-p 000b8000 103:02 18612662                  /usr/lib/x86_64-linux-gnu/libzstd.so.1.5.5
+7e45e2637000-7e45e263a000 r--p 00000000 103:02 18616069                  /usr/lib/x86_64-linux-gnu/liblzma.so.5.4.5
+7e45e263a000-7e45e265c000 r-xp 00003000 103:02 18616069                  /usr/lib/x86_64-linux-gnu/liblzma.so.5.4.5
+7e45e265c000-7e45e2667000 r--p 00025000 103:02 18616069                  /usr/lib/x86_64-linux-gnu/liblzma.so.5.4.5
+7e45e2667000-7e45e2668000 r--p 00030000 103:02 18616069                  /usr/lib/x86_64-linux-gnu/liblzma.so.5.4.5
+7e45e2668000-7e45e2669000 rw-p 00031000 103:02 18616069                  /usr/lib/x86_64-linux-gnu/liblzma.so.5.4.5
+7e45e2669000-7e45e266c000 r--p 00000000 103:02 18615396                  /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.4
+7e45e266c000-7e45e2687000 r-xp 00003000 103:02 18615396                  /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.4
+7e45e2687000-7e45e2689000 r--p 0001e000 103:02 18615396                  /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.4
+7e45e2689000-7e45e268a000 r--p 00020000 103:02 18615396                  /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.4
+7e45e268a000-7e45e268b000 rw-p 00021000 103:02 18615396                  /usr/lib/x86_64-linux-gnu/liblz4.so.1.9.4
+7e45e268b000-7e45e269a000 r--p 00000000 103:02 18612357                  /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.4.3
+7e45e269a000-7e45e278f000 r-xp 0000f000 103:02 18612357                  /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.4.3
+7e45e278f000-7e45e27ca000 r--p 00104000 103:02 18612357                  /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.4.3
+7e45e27ca000-7e45e27cf000 r--p 0013f000 103:02 18612357                  /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.4.3
+7e45e27cf000-7e45e27d3000 rw-p 00144000 103:02 18612357                  /usr/lib/x86_64-linux-gnu/libgcrypt.so.20.4.3
+7e45e27d3000-7e45e27d6000 rw-p 00000000 00:00 0 
+7e45e27d6000-7e45e27d9000 r--p 00000000 103:02 18615385                  /usr/lib/x86_64-linux-gnu/libcap.so.2.66
+7e45e27d9000-7e45e27df000 r-xp 00003000 103:02 18615385                  /usr/lib/x86_64-linux-gnu/libcap.so.2.66
+7e45e27df000-7e45e27e1000 r--p 00009000 103:02 18615385                  /usr/lib/x86_64-linux-gnu/libcap.so.2.66
+7e45e27e1000-7e45e27e2000 r--p 0000b000 103:02 18615385                  /usr/lib/x86_64-linux-gnu/libcap.so.2.66
+7e45e27e2000-7e45e27e3000 rw-p 0000c000 103:02 18615385                  /usr/lib/x86_64-linux-gnu/libcap.so.2.66
+7e45e27e3000-7e45e27e5000 r--p 00000000 103:02 18612495                  /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7e45e27e5000-7e45e27e7000 r-xp 00002000 103:02 18612495                  /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7e45e27e7000-7e45e27e9000 r--p 00004000 103:02 18612495                  /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7e45e27e9000-7e45e27ea000 r--p 00005000 103:02 18612495                  /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7e45e27ea000-7e45e27eb000 rw-p 00006000 103:02 18612495                  /usr/lib/x86_64-linux-gnu/libXdmcp.so.6.0.0
+7e45e27eb000-7e45e27ec000 r--p 00000000 103:02 18612404                  /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7e45e27ec000-7e45e27ee000 r-xp 00001000 103:02 18612404                  /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7e45e27ee000-7e45e27ef000 r--p 00003000 103:02 18612404                  /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7e45e27ef000-7e45e27f0000 r--p 00003000 103:02 18612404                  /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7e45e27f0000-7e45e27f1000 rw-p 00004000 103:02 18612404                  /usr/lib/x86_64-linux-gnu/libXau.so.6.0.0
+7e45e27f1000-7e45e27f7000 r--p 00000000 103:02 18618409                  /usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0
+7e45e27f7000-7e45e2828000 r-xp 00006000 103:02 18618409                  /usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0
+7e45e2828000-7e45e2838000 r--p 00037000 103:02 18618409                  /usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0
+7e45e2838000-7e45e2839000 r--p 00047000 103:02 18618409                  /usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0
+7e45e2839000-7e45e283a000 rw-p 00048000 103:02 18618409                  /usr/lib/x86_64-linux-gnu/libmp3lame.so.0.0.0
+7e45e283a000-7e45e2867000 rw-p 00000000 00:00 0 
+7e45e2867000-7e45e286c000 r--p 00000000 103:02 18613630                  /usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.2
+7e45e286c000-7e45e28a7000 r-xp 00005000 103:02 18613630                  /usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.2
+7e45e28a7000-7e45e28c1000 r--p 00040000 103:02 18613630                  /usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.2
+7e45e28c1000-7e45e28c2000 r--p 0005a000 103:02 18613630                  /usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.2
+7e45e28c2000-7e45e28c3000 rw-p 0005b000 103:02 18613630                  /usr/lib/x86_64-linux-gnu/libmpg123.so.0.48.2
+7e45e28c3000-7e45e28c5000 r--p 00000000 103:02 18619106                  /usr/lib/x86_64-linux-gnu/libogg.so.0.8.5
+7e45e28c5000-7e45e28c8000 r-xp 00002000 103:02 18619106                  /usr/lib/x86_64-linux-gnu/libogg.so.0.8.5
+7e45e28c8000-7e45e28cb000 r--p 00005000 103:02 18619106                  /usr/lib/x86_64-linux-gnu/libogg.so.0.8.5
+7e45e28cb000-7e45e28cc000 r--p 00007000 103:02 18619106                  /usr/lib/x86_64-linux-gnu/libogg.so.0.8.5
+7e45e28cc000-7e45e28cd000 rw-p 00008000 103:02 18619106                  /usr/lib/x86_64-linux-gnu/libogg.so.0.8.5
+7e45e28cd000-7e45e28d0000 r--p 00000000 103:02 18614439                  /usr/lib/x86_64-linux-gnu/libopus.so.0.9.0
+7e45e28d0000-7e45e291a000 r-xp 00003000 103:02 18614439                  /usr/lib/x86_64-linux-gnu/libopus.so.0.9.0
+7e45e291a000-7e45e292a000 r--p 0004d000 103:02 18614439                  /usr/lib/x86_64-linux-gnu/libopus.so.0.9.0
+7e45e292a000-7e45e292b000 r--p 0005d000 103:02 18614439                  /usr/lib/x86_64-linux-gnu/libopus.so.0.9.0
+7e45e292b000-7e45e292c000 rw-p 0005e000 103:02 18614439                  /usr/lib/x86_64-linux-gnu/libopus.so.0.9.0
+7e45e292c000-7e45e2940000 r--p 00000000 103:02 18619182                  /usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12
+7e45e2940000-7e45e2943000 r-xp 00014000 103:02 18619182                  /usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12
+7e45e2943000-7e45e29ba000 r--p 00017000 103:02 18619182                  /usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12
+7e45e29ba000-7e45e29d6000 r--p 0008d000 103:02 18619182                  /usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12
+7e45e29d6000-7e45e29d7000 rw-p 000a9000 103:02 18619182                  /usr/lib/x86_64-linux-gnu/libvorbisenc.so.2.0.12
+7e45e29d7000-7e45e29da000 r--p 00000000 103:02 18619186                  /usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9
+7e45e29da000-7e45e29f2000 r-xp 00003000 103:02 18619186                  /usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9
+7e45e29f2000-7e45e2a03000 r--p 0001b000 103:02 18619186                  /usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9
+7e45e2a03000-7e45e2a04000 r--p 0002b000 103:02 18619186                  /usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9
+7e45e2a04000-7e45e2a05000 rw-p 0002c000 103:02 18619186                  /usr/lib/x86_64-linux-gnu/libvorbis.so.0.4.9
+7e45e2a05000-7e45e2a0d000 r--p 00000000 103:02 18619294                  /usr/lib/x86_64-linux-gnu/libFLAC.so.12.1.0
+7e45e2a0d000-7e45e2a5f000 r-xp 00008000 103:02 18619294                  /usr/lib/x86_64-linux-gnu/libFLAC.so.12.1.0
+7e45e2a5f000-7e45e2a67000 r--p 0005a000 103:02 18619294                  /usr/lib/x86_64-linux-gnu/libFLAC.so.12.1.0
+7e45e2a67000-7e45e2a68000 r--p 00062000 103:02 18619294                  /usr/lib/x86_64-linux-gnu/libFLAC.so.12.1.0
+7e45e2a68000-7e45e2a69000 rw-p 00063000 103:02 18619294                  /usr/lib/x86_64-linux-gnu/libFLAC.so.12.1.0
+7e45e2a69000-7e45e2a6c000 r--p 00000000 103:02 18626968                  /usr/lib/x86_64-linux-gnu/libapparmor.so.1.17.2
+7e45e2a6c000-7e45e2a76000 r-xp 00003000 103:02 18626968                  /usr/lib/x86_64-linux-gnu/libapparmor.so.1.17.2
+7e45e2a76000-7e45e2a7c000 r--p 0000d000 103:02 18626968                  /usr/lib/x86_64-linux-gnu/libapparmor.so.1.17.2
+7e45e2a7c000-7e45e2a7d000 r--p 00013000 103:02 18626968                  /usr/lib/x86_64-linux-gnu/libapparmor.so.1.17.2
+7e45e2a7d000-7e45e2a7e000 rw-p 00014000 103:02 18626968                  /usr/lib/x86_64-linux-gnu/libapparmor.so.1.17.2
+7e45e2a7e000-7e45e2a80000 r--p 00000000 103:02 18617867                  /usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1
+7e45e2a80000-7e45e2a83000 r-xp 00002000 103:02 18617867                  /usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1
+7e45e2a83000-7e45e2a84000 r--p 00005000 103:02 18617867                  /usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1
+7e45e2a84000-7e45e2a85000 r--p 00005000 103:02 18617867                  /usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1
+7e45e2a85000-7e45e2a86000 rw-p 00006000 103:02 18617867                  /usr/lib/x86_64-linux-gnu/libasyncns.so.0.3.1
+7e45e2a86000-7e45e2a9c000 r--p 00000000 103:02 18632505                  /usr/lib/x86_64-linux-gnu/libsystemd.so.0.38.0
+7e45e2a9c000-7e45e2b2b000 r-xp 00016000 103:02 18632505                  /usr/lib/x86_64-linux-gnu/libsystemd.so.0.38.0
+7e45e2b2b000-7e45e2b59000 r--p 000a5000 103:02 18632505                  /usr/lib/x86_64-linux-gnu/libsystemd.so.0.38.0
+7e45e2b59000-7e45e2b64000 r--p 000d2000 103:02 18632505                  /usr/lib/x86_64-linux-gnu/libsystemd.so.0.38.0
+7e45e2b64000-7e45e2b65000 rw-p 000dd000 103:02 18632505                  /usr/lib/x86_64-linux-gnu/libsystemd.so.0.38.0
+7e45e2b65000-7e45e2b66000 rw-p 00000000 00:00 0 
+7e45e2b66000-7e45e2b71000 r--p 00000000 103:02 18613642                  /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7e45e2b71000-7e45e2b84000 r-xp 0000b000 103:02 18613642                  /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7e45e2b84000-7e45e2b8d000 r--p 0001e000 103:02 18613642                  /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7e45e2b8d000-7e45e2b8e000 r--p 00026000 103:02 18613642                  /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7e45e2b8e000-7e45e2b8f000 rw-p 00027000 103:02 18613642                  /usr/lib/x86_64-linux-gnu/libxcb.so.1.1.0
+7e45e2b8f000-7e45e2ba8000 r--p 00000000 103:02 18620033                  /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
+7e45e2ba8000-7e45e2c39000 r-xp 00019000 103:02 18620033                  /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
+7e45e2c39000-7e45e2cc8000 r--p 000aa000 103:02 18620033                  /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
+7e45e2cc8000-7e45e2cc9000 r--p 00139000 103:02 18620033                  /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
+7e45e2cc9000-7e45e2ccd000 rw-p 0013a000 103:02 18620033                  /usr/lib/x86_64-linux-gnu/libX11.so.6.4.0
+7e45e2ccd000-7e45e2cd5000 r--p 00000000 103:02 18616122                  /usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37
+7e45e2cd5000-7e45e2d37000 r-xp 00008000 103:02 18616122                  /usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37
+7e45e2d37000-7e45e2d50000 r--p 0006a000 103:02 18616122                  /usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37
+7e45e2d50000-7e45e2d53000 r--p 00082000 103:02 18616122                  /usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37
+7e45e2d53000-7e45e2d54000 rw-p 00085000 103:02 18616122                  /usr/lib/x86_64-linux-gnu/libsndfile.so.1.0.37
+7e45e2d54000-7e45e2d56000 rw-p 00000000 00:00 0 
+7e45e2d56000-7e45e2d58000 r--p 00000000 103:02 19802891                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libyaml-0.so.2
+7e45e2d58000-7e45e2d71000 r-xp 00002000 103:02 19802891                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libyaml-0.so.2
+7e45e2d71000-7e45e2d75000 r--p 0001b000 103:02 19802891                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libyaml-0.so.2
+7e45e2d75000-7e45e2d76000 r--p 0001e000 103:02 19802891                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libyaml-0.so.2
+7e45e2d76000-7e45e2d77000 rw-p 0001f000 103:02 19802891                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libyaml-0.so.2
+7e45e2d77000-7e45e2d79000 r--p 00000000 103:02 19802892                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libcrypt.so.1
+7e45e2d79000-7e45e2d8e000 r-xp 00002000 103:02 19802892                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libcrypt.so.1
+7e45e2d8e000-7e45e2da7000 r--p 00017000 103:02 19802892                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libcrypt.so.1
+7e45e2da7000-7e45e2da8000 r--p 0002f000 103:02 19802892                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libcrypt.so.1
+7e45e2da8000-7e45e2da9000 rw-p 00030000 103:02 19802892                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libcrypt.so.1
+7e45e2da9000-7e45e2db1000 rw-p 00000000 00:00 0 
+7e45e2db1000-7e45e2dbd000 r--p 00000000 103:02 18616988                  /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.32.4
+7e45e2dbd000-7e45e2ded000 r-xp 0000c000 103:02 18616988                  /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.32.4
+7e45e2ded000-7e45e2dfe000 r--p 0003c000 103:02 18616988                  /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.32.4
+7e45e2dfe000-7e45e2dff000 r--p 0004c000 103:02 18616988                  /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.32.4
+7e45e2dff000-7e45e2e00000 rw-p 0004d000 103:02 18616988                  /usr/lib/x86_64-linux-gnu/libdbus-1.so.3.32.4
+7e45e2e00000-7e45e2e28000 r--p 00000000 103:02 18619036                  /usr/lib/x86_64-linux-gnu/libc.so.6
+7e45e2e28000-7e45e2fb0000 r-xp 00028000 103:02 18619036                  /usr/lib/x86_64-linux-gnu/libc.so.6
+7e45e2fb0000-7e45e2fff000 r--p 001b0000 103:02 18619036                  /usr/lib/x86_64-linux-gnu/libc.so.6
+7e45e2fff000-7e45e3003000 r--p 001fe000 103:02 18619036                  /usr/lib/x86_64-linux-gnu/libc.so.6
+7e45e3003000-7e45e3005000 rw-p 00202000 103:02 18619036                  /usr/lib/x86_64-linux-gnu/libc.so.6
+7e45e3005000-7e45e3012000 rw-p 00000000 00:00 0 
+7e45e3013000-7e45e3017000 rw-p 00000000 00:00 0 
+7e45e3017000-7e45e3018000 r--p 00000000 103:02 18614122                  /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
+7e45e3018000-7e45e3019000 r-xp 00001000 103:02 18614122                  /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
+7e45e3019000-7e45e301a000 r--p 00002000 103:02 18614122                  /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
+7e45e301a000-7e45e301b000 r--p 00002000 103:02 18614122                  /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
+7e45e301b000-7e45e301c000 rw-p 00003000 103:02 18614122                  /usr/lib/x86_64-linux-gnu/libX11-xcb.so.1.0.0
+7e45e301c000-7e45e301e000 rw-p 00000000 00:00 0 
+7e45e301e000-7e45e3024000 r--p 00000000 103:02 18625820                  /usr/lib/x86_64-linux-gnu/libmvec.so.1
+7e45e3024000-7e45e3046000 r-xp 00006000 103:02 18625820                  /usr/lib/x86_64-linux-gnu/libmvec.so.1
+7e45e3046000-7e45e3115000 r--p 00028000 103:02 18625820                  /usr/lib/x86_64-linux-gnu/libmvec.so.1
+7e45e3115000-7e45e3116000 r--p 000f7000 103:02 18625820                  /usr/lib/x86_64-linux-gnu/libmvec.so.1
+7e45e3116000-7e45e3117000 rw-p 000f8000 103:02 18625820                  /usr/lib/x86_64-linux-gnu/libmvec.so.1
+7e45e3117000-7e45e3127000 r--p 00000000 103:02 18625700                  /usr/lib/x86_64-linux-gnu/libm.so.6
+7e45e3127000-7e45e31a6000 r-xp 00010000 103:02 18625700                  /usr/lib/x86_64-linux-gnu/libm.so.6
+7e45e31a6000-7e45e31fe000 r--p 0008f000 103:02 18625700                  /usr/lib/x86_64-linux-gnu/libm.so.6
+7e45e31fe000-7e45e31ff000 r--p 000e7000 103:02 18625700                  /usr/lib/x86_64-linux-gnu/libm.so.6
+7e45e31ff000-7e45e3200000 rw-p 000e8000 103:02 18625700                  /usr/lib/x86_64-linux-gnu/libm.so.6
+7e45e3200000-7e45e3251000 r--p 00000000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
+7e45e3251000-7e45e362c000 r-xp 00051000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
+7e45e362c000-7e45e3a33000 r--p 0042c000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
+7e45e3a33000-7e45e3a4b000 r--p 00833000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
+7e45e3a4b000-7e45e3a50000 rw-p 0084b000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
+7e45e3a50000-7e45e3a68000 rw-p 00000000 00:00 0 
+7e45e3a68000-7e45e3a79000 rw-p 00850000 103:02 19802878                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libruby.so.3.1
+7e45e3a7a000-7e45e3a7c000 r--p 00000000 103:02 19802883                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libffi.so.8
+7e45e3a7c000-7e45e3a83000 r-xp 00002000 103:02 19802883                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libffi.so.8
+7e45e3a83000-7e45e3a84000 r--p 00009000 103:02 19802883                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libffi.so.8
+7e45e3a84000-7e45e3a85000 r--p 0000a000 103:02 19802883                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libffi.so.8
+7e45e3a85000-7e45e3a86000 rw-p 0000b000 103:02 19802883                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libffi.so.8
+7e45e3a86000-7e45e3a88000 r--p 00000000 103:02 18612585                  /usr/lib/x86_64-linux-gnu/libz.so.1.3
+7e45e3a88000-7e45e3a9a000 r-xp 00002000 103:02 18612585                  /usr/lib/x86_64-linux-gnu/libz.so.1.3
+7e45e3a9a000-7e45e3aa0000 r--p 00014000 103:02 18612585                  /usr/lib/x86_64-linux-gnu/libz.so.1.3
+7e45e3aa0000-7e45e3aa1000 r--p 0001a000 103:02 18612585                  /usr/lib/x86_64-linux-gnu/libz.so.1.3
+7e45e3aa1000-7e45e3aa2000 rw-p 0001b000 103:02 18612585                  /usr/lib/x86_64-linux-gnu/libz.so.1.3
+7e45e3aa2000-7e45e3aa4000 rw-p 00000000 00:00 0 
+7e45e3aa4000-7e45e3ab6000 r--p 00000000 103:02 19270634                  /usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-16.1.so
+7e45e3ab6000-7e45e3b00000 r-xp 00012000 103:02 19270634                  /usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-16.1.so
+7e45e3b00000-7e45e3b1f000 r--p 0005c000 103:02 19270634                  /usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-16.1.so
+7e45e3b1f000-7e45e3b21000 r--p 0007a000 103:02 19270634                  /usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-16.1.so
+7e45e3b21000-7e45e3b22000 rw-p 0007c000 103:02 19270634                  /usr/lib/x86_64-linux-gnu/pulseaudio/libpulsecommon-16.1.so
+7e45e3b22000-7e45e3b24000 rw-p 00000000 00:00 0 
+7e45e3b24000-7e45e3b4f000 r--p 00000000 103:02 18614327                  /usr/lib/x86_64-linux-gnu/libasound.so.2.0.0
+7e45e3b4f000-7e45e3bef000 r-xp 0002b000 103:02 18614327                  /usr/lib/x86_64-linux-gnu/libasound.so.2.0.0
+7e45e3bef000-7e45e3c27000 r--p 000cb000 103:02 18614327                  /usr/lib/x86_64-linux-gnu/libasound.so.2.0.0
+7e45e3c27000-7e45e3c2e000 r--p 00102000 103:02 18614327                  /usr/lib/x86_64-linux-gnu/libasound.so.2.0.0
+7e45e3c2e000-7e45e3c2f000 rw-p 00109000 103:02 18614327                  /usr/lib/x86_64-linux-gnu/libasound.so.2.0.0
+7e45e3c2f000-7e45e3c3a000 r--p 00000000 103:02 19802893                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libgomp.so.1
+7e45e3c3a000-7e45e3c76000 r-xp 0000b000 103:02 19802893                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libgomp.so.1
+7e45e3c76000-7e45e3c83000 r--p 00047000 103:02 19802893                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libgomp.so.1
+7e45e3c83000-7e45e3c84000 r--p 00054000 103:02 19802893                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libgomp.so.1
+7e45e3c84000-7e45e3c85000 rw-p 00055000 103:02 19802893                  /home/ryan.underwood/aDocuments/CodingProjects/Pokemon-Sunday-3/lib/libgomp.so.1
+7e45e3c85000-7e45e3c91000 r--p 00000000 103:02 18620681                  /usr/lib/x86_64-linux-gnu/libpulse.so.0.24.2
+7e45e3c91000-7e45e3cc2000 r-xp 0000c000 103:02 18620681                  /usr/lib/x86_64-linux-gnu/libpulse.so.0.24.2
+7e45e3cc2000-7e45e3cd3000 r--p 0003d000 103:02 18620681                  /usr/lib/x86_64-linux-gnu/libpulse.so.0.24.2
+7e45e3cd3000-7e45e3cd5000 r--p 0004d000 103:02 18620681                  /usr/lib/x86_64-linux-gnu/libpulse.so.0.24.2
+7e45e3cd5000-7e45e3cd6000 rw-p 0004f000 103:02 18620681                  /usr/lib/x86_64-linux-gnu/libpulse.so.0.24.2
+7e45e3cd6000-7e45e3cd8000 r--p 00000000 103:02 18617778                  /usr/lib/x86_64-linux-gnu/libpulse-simple.so.0.1.1
+7e45e3cd8000-7e45e3cda000 r-xp 00002000 103:02 18617778                  /usr/lib/x86_64-linux-gnu/libpulse-simple.so.0.1.1
+7e45e3cda000-7e45e3cdb000 r--p 00004000 103:02 18617778                  /usr/lib/x86_64-linux-gnu/libpulse-simple.so.0.1.1
+7e45e3cdb000-7e45e3cdc000 r--p 00004000 103:02 18617778                  /usr/lib/x86_64-linux-gnu/libpulse-simple.so.0.1.1
+7e45e3cdc000-7e45e3cdd000 rw-p 00005000 103:02 18617778                  /usr/lib/x86_64-linux-gnu/libpulse-simple.so.0.1.1
+7e45e3ce0000-7e45e3ce2000 rw-s 110e59000 00:0f 69                        anon_inode:i915.gem
+7e45e3ce2000-7e45e3ce3000 rw-s 00000000 00:01 2558501                    /memfd:xshmfence (deleted)
+7e45e3ce3000-7e45e3ce5000 rw-s 106cf1000 00:0f 69                        anon_inode:i915.gem
+7e45e3ce5000-7e45e3ce6000 rw-s 00000000 00:01 2558502                    /memfd:xshmfence (deleted)
+7e45e3ce6000-7e45e3ced000 r--s 00000000 103:02 19310467                  /usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache
+7e45e3ced000-7e45e3cee000 rw-s 10796c000 00:0f 69                        anon_inode:i915.gem
+7e45e3cee000-7e45e3cef000 rw-s 10010c000 00:0f 69                        anon_inode:i915.gem
+7e45e3cef000-7e45e3cf0000 rw-s 1000d8000 00:0f 69                        anon_inode:i915.gem
+7e45e3cf0000-7e45e3d00000 rw-s 10488d000 00:0f 69                        anon_inode:i915.gem
+7e45e3d00000-7e45e3d01000 rw-s 106d7c000 00:0f 69                        anon_inode:i915.gem
+7e45e3d01000-7e45e3d03000 rw-p 00000000 00:00 0 
+7e45e3d03000-7e45e3d04000 r--p 00000000 103:02 18612700                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7e45e3d04000-7e45e3d2f000 r-xp 00001000 103:02 18612700                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7e45e3d2f000-7e45e3d39000 r--p 0002c000 103:02 18612700                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7e45e3d39000-7e45e3d3b000 r--p 00036000 103:02 18612700                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7e45e3d3b000-7e45e3d3d000 rw-p 00038000 103:02 18612700                  /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+7ffddb015000-7ffddb037000 rw-p 00000000 00:00 0                          [stack]
+7ffddb0a1000-7ffddb0a5000 r--p 00000000 00:00 0                          [vvar]
+7ffddb0a5000-7ffddb0a7000 r-xp 00000000 00:00 0                          [vdso]
 ffffffffff600000-ffffffffff601000 --xp 00000000 00:00 0                  [vsyscall]
 
 
