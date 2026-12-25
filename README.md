@@ -1,4 +1,4 @@
-# Pokémon Sunday 3.1.30
+# Pokémon Sunday 3.1.31
 
 A fan game built on Pokémon Essentials v21.1, with Elite Battle: DX and
 Following Pokémon EX. Kiraki is its own region: sixteen routes, eight gyms,
@@ -60,9 +60,9 @@ character's own name and the time it was written, and **Load Game** on the
 title screen lists them by character. Starting a new game over an old one does
 not destroy it any more.
 
-There is an optional **Autosave** in Options, off by default. It saves after
-battles, which does mean a battle can overwrite the file you were relying on —
-the state it replaces is kept as that character's autosave slot.
+**Autosave** saves after battles. It is on by default, and off by default on
+Android (JoiPlay); Options changes it. It writes a slot of its own under
+**Load Game** and never touches the save you made yourself.
 
 ## Reporting a problem
 
