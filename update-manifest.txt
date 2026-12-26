@@ -3124,7 +3124,7 @@ b82fa38ac3467ce149069b28f0cd56989f99b6a8 8215 - Data/Map223.rxdata
 1da3e120aba5271dc2d6a800a35de88a1fdb1004 10496 - Data/MapInfos.rxdata
 fa3ac42be6bf492dfd308d552c40d6014263aecb 14239117 - Data/PkmnAnimations.rxdata
 082415f29ab9ef2e8f7d95d134866282d15bb3b5 1010089 - Data/PkmnAnimations.rxdata.v21stock.bak
-1440f333cb4567a897dd788d9b02e14a4810af8d 869167 - Data/PluginScripts.rxdata
+a23d8fc27b7224d754fb374f26ec0c17a22bd201 869471 - Data/PluginScripts.rxdata
 e7667b04cc37bb48702e31032ee0e4f2393cdbb0 1069426 - Data/Scripts.rxdata
 61cba7ea20a63c0e9690c50c61f05185b5871497 377 - Data/Skills.rxdata
 0f9b4ae5dca6dbd971f4126b18ef9e490255f2a1 431 - Data/States.rxdata
@@ -24288,7 +24288,7 @@ f8650b942f6c2c560dd8d0911fc92749a45be571 1875 - Pokemon Sunday (macOS).app/Conte
 316b58628dc5eab73e84b0b326aad99d1a8d3637 37487 - Pokemon Sunday (macOS).app/Contents/Resources/icon.icns
 e8d38294d96b403843cd80b0f063a9dfe3f3e6c6 53332 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-101300.nib
 7df312295378f2b1d5b79c926ad89c13c3338f59 53357 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-110000.nib
-66f03f514dc70929d905d50d1e5095741d280e75 2896 - README.md
+fbc0a4a9995161d11cbad85afa0c0b6c9caaec9a 2896 - README.md
 f7a93d01ffdd225021c053e176216c09009d8935 758272 - RGSS104E.dll
 a9a37069ec10c91015a40c8bac89f52c6c9e98e8 5050 - credits.txt
 f09a21a1a743b13f017dae3ab4924090bb003cb9 2737 - install-linux-launcher.sh
