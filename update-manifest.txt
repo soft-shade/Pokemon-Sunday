@@ -3125,7 +3125,7 @@ c5604705f47d00c8e7c42f0db982f23fcc6dbfe0 3670 - Data/Map224.rxdata
 9f1646e294fa3181f5a4644514db956ac56af5fc 10540 - Data/MapInfos.rxdata
 fa3ac42be6bf492dfd308d552c40d6014263aecb 14239117 - Data/PkmnAnimations.rxdata
 082415f29ab9ef2e8f7d95d134866282d15bb3b5 1010089 - Data/PkmnAnimations.rxdata.v21stock.bak
-946434fae91f2952928552fc45be2a05198ecb8c 873364 - Data/PluginScripts.rxdata
+7b522abfbd8be6f5d01bdea4bd6053546e21e6ff 873365 - Data/PluginScripts.rxdata
 e7667b04cc37bb48702e31032ee0e4f2393cdbb0 1069426 - Data/Scripts.rxdata
 61cba7ea20a63c0e9690c50c61f05185b5871497 377 - Data/Skills.rxdata
 0f9b4ae5dca6dbd971f4126b18ef9e490255f2a1 431 - Data/States.rxdata
@@ -3144,26 +3144,26 @@ a8cda0b1579a879d3327d40fa0f8efc3e9ed97a3 706 - Data/dungeon_parameters.dat
 ce838d522a4f4f2af3fb0a0b185666c9d884b6c4 2871 - Data/map_connections.dat
 211711d8d28db314d50a916b657f2690564292f2 27439 - Data/map_metadata.dat
 0c472844c89b61176c1845ef562681d66a69bb6c 4533 - Data/maps.ebdx
-ba1ad4a2584331a4183dddfde8319c6e6f99eebf 224061 - Data/messages_chinese_core.dat
-92c574df4400ca96500786d041222d8803aac211 1527114 - Data/messages_chinese_game.dat
+6da4b86b6590b468492cecee355dabb892366f6a 223824 - Data/messages_chinese_core.dat
+9f7a6ead072c5aaefed8953e19316a3cca0cc3d0 1527088 - Data/messages_chinese_game.dat
 96f3169a81153d3afe7e7aebeb1fef6ca1c94922 963560 - Data/messages_core.dat
-34bf9261832d0a4b7efc03cefa178e6227ce5a1f 241191 - Data/messages_french_core.dat
-c22f0487cef02f72c064dd57fbd721585f199160 1634369 - Data/messages_french_game.dat
+993bc375683c6221d30ffbc24378bbc9b5b3874e 240908 - Data/messages_french_core.dat
+5ca352cc6c2ea58d6c861f906ea710509b4b4d85 1634343 - Data/messages_french_game.dat
 068cfa004dcd00042a905f172c4600de49ab3232 994459 - Data/messages_game.dat
-3c99681ede0ce671ec5d79b1d61395ee35d5b30a 234869 - Data/messages_german_core.dat
-a0117cca99c2fb88f5f8f7a98600f5de021e266c 1621358 - Data/messages_german_game.dat
-657def2033f92bc6d7d5fa54e5430190772a2f99 236095 - Data/messages_italian_core.dat
-ed67748ed4d8b462258c9341499759535487115f 1571514 - Data/messages_italian_game.dat
-a1aaac805c903821c5f0c00c936960183eea3036 263010 - Data/messages_japanese_core.dat
-8d63286fc014ef5e7046140b401318500e9ef613 1839996 - Data/messages_japanese_game.dat
-d82c6d5e1728fc0ca614332dc6a85c937cf149c1 254650 - Data/messages_korean_core.dat
-3004042422ce953c36f0f2f0e10e8398e0c10716 1648868 - Data/messages_korean_game.dat
-fa79a6dbfba5f02e6a5e210c49165aa2d4f6706e 233247 - Data/messages_portuguese_core.dat
-9b390592728294037101832126dca7ff42da2d06 1572131 - Data/messages_portuguese_game.dat
-599811310c9464f50e0e768bf87cf1007a0adf74 227095 - Data/messages_serbian_core.dat
-31ad975f876ba487a6adfd3e8612b00190b378e8 1513419 - Data/messages_serbian_game.dat
-3e53c1c2c2d431af8582b4537e115574e54f0a77 237649 - Data/messages_spanish_core.dat
-403cf374ae26569c9e0bc233fbf8812b27f8e9a5 1569948 - Data/messages_spanish_game.dat
+5f1c2ba092e66f65d3cda38f1b2384cb1e54bfbb 234632 - Data/messages_german_core.dat
+3588130bd6146a0683e21735ab9221563992b858 1621336 - Data/messages_german_game.dat
+29dc71b8c24bee28ea03755bcfdc7bd2cd465ec1 235735 - Data/messages_italian_core.dat
+a56d7c436aab9cd07965cd32961e582fa54405b4 1571488 - Data/messages_italian_game.dat
+b01c4e17c339cdde1d13cf8b86c73a7c5e614fb8 258996 - Data/messages_japanese_core.dat
+b2d29eace25b0da7aa7700c20ac5ee5d57b74334 1726008 - Data/messages_japanese_game.dat
+5b89e8ab9e3380b0a449b1117fec8961a12afed2 253258 - Data/messages_korean_core.dat
+f231da2011307c2b195e7ac0b56e653759ea2da1 1641227 - Data/messages_korean_game.dat
+17cb23cb9dd46d23bde4b7baf2e69ddc2128fb36 232977 - Data/messages_portuguese_core.dat
+eadb81d799fd3db87e43bdad0000bcf80021f728 1572105 - Data/messages_portuguese_game.dat
+166afc3b15396ffd98561e4111999366c12a6b14 226853 - Data/messages_serbian_core.dat
+d57268f1f4e9904c5e6f230894a556b7b1585d5f 1513393 - Data/messages_serbian_game.dat
+d15dd28cacf3375d380f4965bc9f0de90776da7e 238243 - Data/messages_spanish_core.dat
+6071e4b0a91848ea6b728dbbaade041d62dcbd90 1550383 - Data/messages_spanish_game.dat
 348b24987f72aec77dade86df0a153d4def87c82 402 - Data/metadata.dat
 81bad5f54c3ffc71ff2e274bc07e3d26b7d44d2e 653 - Data/metrics.ebdx
 101e1394df2d32f32bc86c7a76720c4c56727da9 15031 - Data/move2anim.dat
@@ -3256,7 +3256,7 @@ fcc6665720f7a3f44e0d2d50440bd75cb9f11ec9 3377 - Data/v21bkup/MapInfos.rxdata
 f83e6da673a79cebd72b1e61109012225aec93a7 4395 - Fonts/Jersey10-Regular.LICENSE.txt
 6870bfd222d1fa0c32a20c1d348320bb9a04b9ed 77732 - Fonts/Jersey10-Regular.ttf
 656df6ec67b3e3b10c01f32d10627bb0854d1af5 5715 - Fonts/NotoSansCJKjp-Regular.LICENSE.txt
-9a53e5cae11d88baf53df2c8575f01655f0d4eee 1227400 - Fonts/NotoSansCJKjp-Regular.ttf
+8fd462625bd6bb9bf39f1899199442d2190e17f3 2237160 - Fonts/NotoSansCJKjp-Regular.ttf
 64270e300e2046c2c6c7f4c2f8785c6c6cce4719 5783 - Fonts/NotoSansCJKkr-Regular.LICENSE.txt
 31ec8f9214835e9d6c0bceeaf1c6ea0761e81c19 2236176 - Fonts/NotoSansCJKkr-Regular.ttf
 b11c2af9303bb03a899e4883c437f341c94876f6 5887 - Fonts/NotoSansCJKsc-Regular.LICENSE.txt
@@ -24289,7 +24289,7 @@ f8650b942f6c2c560dd8d0911fc92749a45be571 1875 - Pokemon Sunday (macOS).app/Conte
 316b58628dc5eab73e84b0b326aad99d1a8d3637 37487 - Pokemon Sunday (macOS).app/Contents/Resources/icon.icns
 e8d38294d96b403843cd80b0f063a9dfe3f3e6c6 53332 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-101300.nib
 7df312295378f2b1d5b79c926ad89c13c3338f59 53357 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-110000.nib
-2faa5bede9639593aa17559db5f5521df50236fb 2896 - README.md
+89b2d954dbd65caefc8941c51004fad3543d748c 2896 - README.md
 f7a93d01ffdd225021c053e176216c09009d8935 758272 - RGSS104E.dll
 a9a37069ec10c91015a40c8bac89f52c6c9e98e8 5050 - credits.txt
 f09a21a1a743b13f017dae3ab4924090bb003cb9 2737 - install-linux-launcher.sh
