@@ -3124,7 +3124,7 @@ b82fa38ac3467ce149069b28f0cd56989f99b6a8 8215 - Data/Map223.rxdata
 1da3e120aba5271dc2d6a800a35de88a1fdb1004 10496 - Data/MapInfos.rxdata
 fa3ac42be6bf492dfd308d552c40d6014263aecb 14239117 - Data/PkmnAnimations.rxdata
 082415f29ab9ef2e8f7d95d134866282d15bb3b5 1010089 - Data/PkmnAnimations.rxdata.v21stock.bak
-1bc0f2813f13a5e929c582d07b1a2e28f7d0fc9a 870794 - Data/PluginScripts.rxdata
+4102c2bcb17ec24ff655df00f4553916c97e39d0 871456 - Data/PluginScripts.rxdata
 e7667b04cc37bb48702e31032ee0e4f2393cdbb0 1069426 - Data/Scripts.rxdata
 61cba7ea20a63c0e9690c50c61f05185b5871497 377 - Data/Skills.rxdata
 0f9b4ae5dca6dbd971f4126b18ef9e490255f2a1 431 - Data/States.rxdata
@@ -3169,7 +3169,7 @@ f325e1b4e1456ed94585e60ff985feeed55c782a 1513745 - Data/messages_serbian_game.da
 517bd24514c1e4dbed198ba2760c523b9fa2e6e0 218218 - Data/moves.dat
 1de4ab7ffb992d43d7ae515eb21d2496573e090a 3354 - Data/phone.dat
 a077c2261f18b09e3699255e1fb0f47b93020003 575 - Data/player_metadata.dat
-d98c0546faada52bd752f7bfa32b5b8a907ee720 95550 - Data/pokemon.ebdx
+7ef0b04174cbdbbb9df75ca393b837aa00bda09b 95550 - Data/pokemon.ebdx
 2c961ff6c9f6cee828c7330f965eccd7219b5476 10523 - Data/regional_dexes.dat
 890ef9680f9bb059722977c87f3338dda20884ea 9434 - Data/ribbons.dat
 2678d1db4d99875786b2b63dae3c9946a556913a 231 - Data/rules.ebdx
