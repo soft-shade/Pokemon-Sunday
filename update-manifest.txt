@@ -2912,7 +2912,7 @@ d96ef8c2ef2d817890028ce666c968a4840ee21e 31055 - Data/Map010.rxdata
 4a87b89c90af9fd3f16507a350a1ae10a7da0a00 74046 - Data/Map011.rxdata
 adfebfa8384a1684a3a67adfece649d4b6b7aa25 11642 - Data/Map012.rxdata
 d54ba124708ab2627b3edf18e8bc6b5e44671c53 29357 - Data/Map013.rxdata
-21a53b4f0743b9f3a2454085ef21bece4b2f68bd 28933 - Data/Map014.rxdata
+71b8700643efb52471fc6e2333cc3b0c936a0ead 29934 - Data/Map014.rxdata
 251bf374549559fa759493c7075f21fa0220115e 93418 - Data/Map015.rxdata
 45a029d2cb56e3a4ab04ce0cfc38059df65848dc 95873 - Data/Map016.rxdata
 dbfb0e3543d37135392bd624539f442605fe2994 86595 - Data/Map017.rxdata
@@ -2940,7 +2940,7 @@ bb0a89b3e99ecf4527043ba68755ab7c1c514605 8280 - Data/Map037.rxdata
 c4f8be35aca4c310cc0029625aa12cd47769de8d 27773 - Data/Map039.rxdata
 6fbe12cd1494c8b4663955a6a14d48a4787751ea 24473 - Data/Map040.rxdata
 0ecc90a55cf7762d7d4671d35203553f498851df 13170 - Data/Map041.rxdata
-330bccbb5e1da751da1ffdec82dee81cc819b76d 33120 - Data/Map042.rxdata
+c5e56c13aff5d5e69b8b1273a0fdd5ea932bb187 32934 - Data/Map042.rxdata
 71888cdebd62cf7eef1492a7d1a7d834379a70c7 115779 - Data/Map043.rxdata
 409000a85c6453ff761dabbd43b71df6886236d3 10336 - Data/Map044.rxdata
 6dbe15c0027beda9d3d4e724b73443c7b52b5bab 52891 - Data/Map045.rxdata
@@ -2954,7 +2954,7 @@ d12df4d448934a72c99637c4754ae0cd088f92e1 34054 - Data/Map047.rxdata
 d36815baa26c4c6e4e96ce9769b857b021d70eae 37738 - Data/Map053.rxdata
 f22137572029d57985eb3364da2b5048b9e86e36 17514 - Data/Map054.rxdata
 aeac76d2fdb1f63b3b2a3e88906441a3380e0499 7736 - Data/Map055.rxdata
-1f8b2cec1dd826579dbf2cdb73d20016785dbf65 42114 - Data/Map056.rxdata
+f15adb0b1d8633ae9f606f8b076afcb516e738ea 40082 - Data/Map056.rxdata
 668ed7c7b1606306ff30100b56fbd6e48020bedc 8870 - Data/Map057.rxdata
 db5646b670fa6a09ef6673dc083a9e560dd96aa8 5783 - Data/Map058.rxdata
 d69a23af5279de7be462da9aaf07077b859c26d4 3842 - Data/Map059.rxdata
@@ -2979,7 +2979,7 @@ d082c6d349073819a50bde5960429ac046d3707d 5531 - Data/Map069.rxdata
 33fff734184287ef3a7c23ef19dba5e6bab59390 55558 - Data/Map078.rxdata
 9df1ac8af7d928c9eef1350a2ec32bbf933d74d0 99577 - Data/Map079.rxdata
 c79c72623c2c2ed05203798ea5f1e088dce44c23 2045 - Data/Map080.rxdata
-5c681508d4940e8525425857f418ae73c7094544 6357 - Data/Map081.rxdata
+87fbba5536243bc0b57677616af50ce0623e1998 6204 - Data/Map081.rxdata
 42d5f761e5c6cedfcc9d89a1377903e310e4b4ab 24871 - Data/Map082.rxdata
 fd6a9be076a2cbe9fe5f17da21beeee30fa284d8 23217 - Data/Map083.rxdata
 2d887385006b3ed33343f4bc7419d67287692a7c 37404 - Data/Map084.rxdata
@@ -3061,15 +3061,15 @@ dd5bb231b7dff749682aca97d36f5bd11037c34d 14596 - Data/Map157.rxdata
 aa9ab2ccfbf2e81759e10c0d79fc461da9207ca7 14596 - Data/Map160.rxdata
 e3f79b7c806d30304f270e1b876e9b972b3558d3 39286 - Data/Map161.rxdata
 d1bed307de4b827eb1ecc24cc0a1a20071e92d87 31266 - Data/Map162.rxdata
-1533deae5be5a1fbdf51ab9845f10fa944998ee0 17536 - Data/Map163.rxdata
+dd7a5036ddc386a916236b1f7b6fb9861856a2e2 17291 - Data/Map163.rxdata
 ddeb7721a8fcf9d56d2bfad70e040dca00420f35 30370 - Data/Map164.rxdata
 f2aed492799d1524c9e065d003bd5b80c2d29f19 30279 - Data/Map165.rxdata
 4a6a7e97c2615295be20f85ed2f0c85ffb37b847 30458 - Data/Map166.rxdata
 15d419f7d5e47275e271541df195f2f74242d2e6 30389 - Data/Map167.rxdata
 bfe8ab3aa8bc8517a96eb3374bf37755a57bc6c1 14396 - Data/Map168.rxdata
-54c983c740e67181cf229cd6ca458c82201d8cea 41327 - Data/Map169.rxdata
+896bcf5de652d8e8cdb3debc1391c849a67faa80 39291 - Data/Map169.rxdata
 824a425d4177208f333e3f611c5d509d7403172d 19095 - Data/Map170.rxdata
-bbf395027a1e21d6fefed604f11387e6c49f8078 60256 - Data/Map171.rxdata
+7ce5a7d7ea2e324a047f6dc421e6f1554156000e 60326 - Data/Map171.rxdata
 ee1733da9c3b2b76219a209ac90aa1cb88b72c48 8255 - Data/Map172.rxdata
 94b342557149d72fc955b03f4fe7296cea8fbdc4 11188 - Data/Map173.rxdata
 ca230f3ccad2c08d22e7271bd185f078874029ff 26414 - Data/Map174.rxdata
@@ -3121,15 +3121,16 @@ f59608212097f2f5f476111da90e133d7e14a53e 8166 - Data/Map220.rxdata
 d3cbca55839ae6a30156f3d9e49016573c2e8ea7 8222 - Data/Map221.rxdata
 f7b841b74729bd5dd854628164de4551e197ac2e 8157 - Data/Map222.rxdata
 b82fa38ac3467ce149069b28f0cd56989f99b6a8 8215 - Data/Map223.rxdata
-1da3e120aba5271dc2d6a800a35de88a1fdb1004 10496 - Data/MapInfos.rxdata
+c5604705f47d00c8e7c42f0db982f23fcc6dbfe0 3670 - Data/Map224.rxdata
+9f1646e294fa3181f5a4644514db956ac56af5fc 10540 - Data/MapInfos.rxdata
 fa3ac42be6bf492dfd308d552c40d6014263aecb 14239117 - Data/PkmnAnimations.rxdata
 082415f29ab9ef2e8f7d95d134866282d15bb3b5 1010089 - Data/PkmnAnimations.rxdata.v21stock.bak
-988109415114b011349da674467d585d31ed6e5d 870381 - Data/PluginScripts.rxdata
+946434fae91f2952928552fc45be2a05198ecb8c 873364 - Data/PluginScripts.rxdata
 e7667b04cc37bb48702e31032ee0e4f2393cdbb0 1069426 - Data/Scripts.rxdata
 61cba7ea20a63c0e9690c50c61f05185b5871497 377 - Data/Skills.rxdata
 0f9b4ae5dca6dbd971f4126b18ef9e490255f2a1 431 - Data/States.rxdata
-148930b15079edf8fe90458cb748f4bf50d093df 10576 - Data/System.rxdata
-b7469d51ec5dbd5a4f134c947d41a8777f7870b9 446732 - Data/Tilesets.rxdata
+ad238890064e9f81d24ea346dbd440626e1d94a3 10576 - Data/System.rxdata
+d12c486fd5f21cf220e2d5584c1d65960b126b4e 446732 - Data/Tilesets.rxdata
 94c39352b0edb225fa90de0ca64fe19c8a5fdae3 345 - Data/Troops.rxdata
 d9bd3526099d335d192e97c503f107f02c8aa2ea 245 - Data/Weapons.rxdata
 5aad8dc7dd514b47374d6722f05e00e7a8267ff4 33275 - Data/abilities.dat
@@ -3144,25 +3145,25 @@ ce838d522a4f4f2af3fb0a0b185666c9d884b6c4 2871 - Data/map_connections.dat
 211711d8d28db314d50a916b657f2690564292f2 27439 - Data/map_metadata.dat
 0c472844c89b61176c1845ef562681d66a69bb6c 4533 - Data/maps.ebdx
 ba1ad4a2584331a4183dddfde8319c6e6f99eebf 224061 - Data/messages_chinese_core.dat
-2ad01e43e219cd317230546b4bebf51184b63910 1527398 - Data/messages_chinese_game.dat
+92c574df4400ca96500786d041222d8803aac211 1527114 - Data/messages_chinese_game.dat
 96f3169a81153d3afe7e7aebeb1fef6ca1c94922 963560 - Data/messages_core.dat
 34bf9261832d0a4b7efc03cefa178e6227ce5a1f 241191 - Data/messages_french_core.dat
-6b3c84fcadeccaf6c6b869c621dea9d378249dbd 1634697 - Data/messages_french_game.dat
+c22f0487cef02f72c064dd57fbd721585f199160 1634369 - Data/messages_french_game.dat
 068cfa004dcd00042a905f172c4600de49ab3232 994459 - Data/messages_game.dat
 c0ebc46a21e1d1769b74771b31ddb477dabefe4b 234868 - Data/messages_german_core.dat
-0d7bbd5bb1934b99b415d77c94c3d6c7dad4d302 1621679 - Data/messages_german_game.dat
+a0117cca99c2fb88f5f8f7a98600f5de021e266c 1621358 - Data/messages_german_game.dat
 7146454de2ed341c9cf71685364f352d75e299c5 236096 - Data/messages_italian_core.dat
-009fcd4f2e381b3fcb55c82cd211fe4d947c4bc4 1571855 - Data/messages_italian_game.dat
-684e759b7cdd718581ef83b47c96b588b4deb08d 262927 - Data/messages_japanese_core.dat
-94959ead72dbc75da13c1c72fed7e3e1bee16c48 1832390 - Data/messages_japanese_game.dat
+0f277784973fe80c7d8dbee8d86d9e0f864e07d2 1571513 - Data/messages_italian_game.dat
+85c9e9900eb670d42551e5c63a1c153c4eebc373 262976 - Data/messages_japanese_core.dat
+2e3be9ee57b09381c7b0cc97265a519ac608a31a 1837527 - Data/messages_japanese_game.dat
 d82c6d5e1728fc0ca614332dc6a85c937cf149c1 254650 - Data/messages_korean_core.dat
-7c3b29799416847dceeb0ec955b8d7cab6f05a91 1649221 - Data/messages_korean_game.dat
+3004042422ce953c36f0f2f0e10e8398e0c10716 1648868 - Data/messages_korean_game.dat
 fa79a6dbfba5f02e6a5e210c49165aa2d4f6706e 233247 - Data/messages_portuguese_core.dat
-e0b8b5f49bf807537e859a3baeb251b3b5a17cab 1572415 - Data/messages_portuguese_game.dat
+9b390592728294037101832126dca7ff42da2d06 1572131 - Data/messages_portuguese_game.dat
 599811310c9464f50e0e768bf87cf1007a0adf74 227095 - Data/messages_serbian_core.dat
-f325e1b4e1456ed94585e60ff985feeed55c782a 1513745 - Data/messages_serbian_game.dat
+31ad975f876ba487a6adfd3e8612b00190b378e8 1513419 - Data/messages_serbian_game.dat
 5a9451b0e0f99965f8527634e314216b67be1fed 237562 - Data/messages_spanish_core.dat
-94ecdd7f28601c4b43309f6752b3651dbe822f16 1570252 - Data/messages_spanish_game.dat
+496f2dc6a0049e730d0d2fa810bf621a75210678 1569945 - Data/messages_spanish_game.dat
 348b24987f72aec77dade86df0a153d4def87c82 402 - Data/metadata.dat
 81bad5f54c3ffc71ff2e274bc07e3d26b7d44d2e 653 - Data/metrics.ebdx
 101e1394df2d32f32bc86c7a76720c4c56727da9 15031 - Data/move2anim.dat
@@ -12683,7 +12684,7 @@ bdafab9abe98e78d6be4f0e5a337e8e67b694242 360 - Graphics/Pictures/Serperior.png
 3d7776c558dfb59112334f75a659e8eda77b22a4 305 - Graphics/Pictures/Sink Stamp.png
 c3d1a4727e35fd325c02a8b8974b4c4001232f47 2725 - Graphics/Pictures/Trainers.png
 2a644465e29d4ac4ba0c16a712171a70b71046da 369 - Graphics/Pictures/Vibrava.png
-d4f8cf01a017dcb90667fd0e20564323cbcab9d1 3097 - Graphics/Pictures/badges.png
+1174f5b01c8e5b68508bed283a16ed59911b77fb 3166 - Graphics/Pictures/badges.png
 49318445cc84b953504e0d3d4239885ed47856dd 100007 - Graphics/Pictures/battle_tower_competition.png
 2edfa95cfa3b83278d92f9ac4e8edfd3823f4090 735 - Graphics/Pictures/helpadventurebg.png
 0ce7cf3a141133acbe6d08d02912ac8f0223d7ee 2002 - Graphics/Pictures/introBoy.png
@@ -22342,13 +22343,13 @@ d2685c77b5ba170846b21081d1a4ceaa6bf52630 12836 - Graphics/Tilesets/E4 Room Water
 4b31cfccda12f883a6053cf0c3dacce81d4e28a8 9234 - Graphics/Tilesets/Factory interior.png
 4829617f6941974b5e614ba8bf4065962b517e9a 9657 - Graphics/Tilesets/Game Corner interior.png
 e178c4e09bd017a5c17417d598480b00e9652eaf 6327 - Graphics/Tilesets/Graveyard tower interior.png
-5d8a973be5db4076d7076f378c9becdd329a1dd0 174212 - Graphics/Tilesets/Gyms interior.png
+cd0ce32ec1925c803e6823d7dc3cb8623e71e47a 174842 - Graphics/Tilesets/Gyms interior.png
 5f2a2da81dd61980da3b9dd188ad826800a91a66 174337 - Graphics/Tilesets/Gyms.png
 076ae7e7337e586f4dbdd74a87287ee4d90fcc70 6934 - Graphics/Tilesets/Harbour interior.png
 9e4ee7b173141c00ed2a6702e6da2d6e1a1ec895 146060 - Graphics/Tilesets/Inside.png
 9e4ee7b173141c00ed2a6702e6da2d6e1a1ec895 146060 - Graphics/Tilesets/Interior general.png
 ac63c4d6cfb5e40a745f67764f1b44a5e61ae41f 8813 - Graphics/Tilesets/Mansion interior.png
-3611cd081df0336b7a24ecf0b6858bdc9e1e9770 7209 - Graphics/Tilesets/Mart interior.png
+324a7756ace55b85bd702d7f9c025364ab18d1ec 7971 - Graphics/Tilesets/Mart interior.png
 d57fc3b7cc08be7a0b098dacffa4844e7674dd5a 13795 - Graphics/Tilesets/Multiplayer rooms.png
 10da5ad3950124f9bd61bb9ca2a6f5fb2985687d 8169 - Graphics/Tilesets/Museum interior.png
 96be5d570cdddafc652ad34c9b25d2b61f829e7d 776758 - Graphics/Tilesets/Outside.png
@@ -22659,7 +22660,7 @@ f96a1effc390609646e254cf529973abc78a184c 13307 - Graphics/Transitions/getBadge2.
 137f13599b88956bb023eb13f47766f694964bd0 11963 - Graphics/Transitions/getBadge3.png
 fc93a9b767cd9599e59e9611efb31a2f7e6a6e60 16462 - Graphics/Transitions/getBadge4.png
 55f0ecaae9e1e50be824afcfe2b7ac70e0633609 21676 - Graphics/Transitions/getBadge5.png
-ab220644048e4fd74c62b7027b2f1ff1d9fb775e 54398 - Graphics/Transitions/getBadge6.png
+e13e163dd51ee69ccc0850a1f10bbee20c705e23 19452 - Graphics/Transitions/getBadge6.png
 9703353a358f6b613d1727d7ecdee3056a7daa4b 18317 - Graphics/Transitions/getBadge7.png
 54eb916ce71daecc49870df1dde28836c665d78c 668 - Graphics/Transitions/hgss_vs1.png
 b3a638c3f5b3d063c063113aaec69b386023d569 606 - Graphics/Transitions/hgss_vs2.png
@@ -23077,7 +23078,7 @@ d73deac9b87c296c7d81380044d9a9b0892f4d1a 430 - Graphics/UI/Town Map/player_POKEM
 b9938404d5bcd3d5700c4de8023d5da226aa532a 74 - Graphics/UI/Trainer Card/bg_f.png
 7e49a875bf0589980b64b005e0d50764f57e8e74 3334 - Graphics/UI/Trainer Card/card.png
 e967f412128da5e9dd090a961e08f4e045933a96 3334 - Graphics/UI/Trainer Card/card_f.png
-d4f8cf01a017dcb90667fd0e20564323cbcab9d1 3097 - Graphics/UI/Trainer Card/icon_badges.png
+1174f5b01c8e5b68508bed283a16ed59911b77fb 3166 - Graphics/UI/Trainer Card/icon_badges.png
 15cfae8086db00a79ab9e60420a9c615b78711a6 1800 - Graphics/UI/Triple Triad/bg.png
 a0ba6359f05e52d595ab6c509b2782904d4951bc 292 - Graphics/UI/Triple Triad/card_opponent.png
 60300c06dbdbdc784169c3808d56bc82cfc39408 292 - Graphics/UI/Triple Triad/card_player.png
