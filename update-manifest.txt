@@ -3139,7 +3139,7 @@ d650ef1da70aaa5d104a35318a74ce873bee300b 85486 - Data/battle_tower_pools.dat
 a8cda0b1579a879d3327d40fa0f8efc3e9ed97a3 706 - Data/dungeon_parameters.dat
 16e57a4f81d561a425c775015769c2198836ed8f 787 - Data/dungeon_tilesets.dat
 1f6200e07c121ccb1cf4f70d6326c6f1ea7196f6 22676 - Data/encounters.dat
-56d7742c10826adabd88dfa7d22c7f2e5632f46f 254621 - Data/items.dat
+4d8bf7919b6381c04899036c9ac5a43cbe445533 254627 - Data/items.dat
 ce838d522a4f4f2af3fb0a0b185666c9d884b6c4 2871 - Data/map_connections.dat
 211711d8d28db314d50a916b657f2690564292f2 27439 - Data/map_metadata.dat
 0c472844c89b61176c1845ef562681d66a69bb6c 4533 - Data/maps.ebdx
