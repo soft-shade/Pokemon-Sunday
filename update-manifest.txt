@@ -3050,8 +3050,8 @@ a107f42cb9cb42b60b9c31a3a9ec85cc48039ff2 7009 - Data/Map148.rxdata
 1c20829d0301722b63fea9c8d055ebe167494be5 6991 - Data/Map149.rxdata
 ce2c650da67d6838964f8dc595e21873d4188d0e 6996 - Data/Map150.rxdata
 91790cab4c163599b0cdd2ebe8d7c6dc61382e25 18104 - Data/Map151.rxdata
-94a6ccbb1e31445fdc6b84b991b66952932b5266 98545 - Data/Map152.rxdata
-b09706d200f72d71d3fa0ac9981681a22a711fc9 38222 - Data/Map153.rxdata
+55141ca1d6f6d6a98f92ff2f0fc91d20bff827f8 98930 - Data/Map152.rxdata
+93ba7f04d93c7850aa19a9083f5fa48af1fa3ad8 38269 - Data/Map153.rxdata
 126f0c27e196899e4e870633d383ffdf5f2b1856 75574 - Data/Map154.rxdata
 5969e949bc7023c52219fa79f1b09079a595c9b4 14598 - Data/Map155.rxdata
 634376859a7c6b573b0a6f853d44833f4a50ac33 14596 - Data/Map156.rxdata
@@ -3125,11 +3125,11 @@ c5604705f47d00c8e7c42f0db982f23fcc6dbfe0 3670 - Data/Map224.rxdata
 9f1646e294fa3181f5a4644514db956ac56af5fc 10540 - Data/MapInfos.rxdata
 fa3ac42be6bf492dfd308d552c40d6014263aecb 14239117 - Data/PkmnAnimations.rxdata
 082415f29ab9ef2e8f7d95d134866282d15bb3b5 1010089 - Data/PkmnAnimations.rxdata.v21stock.bak
-c9420964d6e6cbcd93e5b6f63dc803d24cd89f8a 878152 - Data/PluginScripts.rxdata
+daa61d91d3e00ecbcd14764e1b654369d380e290 879242 - Data/PluginScripts.rxdata
 e7667b04cc37bb48702e31032ee0e4f2393cdbb0 1069426 - Data/Scripts.rxdata
 61cba7ea20a63c0e9690c50c61f05185b5871497 377 - Data/Skills.rxdata
 0f9b4ae5dca6dbd971f4126b18ef9e490255f2a1 431 - Data/States.rxdata
-7af58c58194be9eb9daf6bc77f256b57b787beb1 10576 - Data/System.rxdata
+851f88dc9038450d87bb5bcfdeaa1c714485b9b0 10576 - Data/System.rxdata
 d12c486fd5f21cf220e2d5584c1d65960b126b4e 446732 - Data/Tilesets.rxdata
 94c39352b0edb225fa90de0ca64fe19c8a5fdae3 345 - Data/Troops.rxdata
 d9bd3526099d335d192e97c503f107f02c8aa2ea 245 - Data/Weapons.rxdata
@@ -3140,30 +3140,30 @@ d650ef1da70aaa5d104a35318a74ce873bee300b 85486 - Data/battle_tower_pools.dat
 a8cda0b1579a879d3327d40fa0f8efc3e9ed97a3 706 - Data/dungeon_parameters.dat
 16e57a4f81d561a425c775015769c2198836ed8f 787 - Data/dungeon_tilesets.dat
 1f6200e07c121ccb1cf4f70d6326c6f1ea7196f6 22676 - Data/encounters.dat
-ca0caa2ae59778db18ba17faab13eb5192256d6e 254633 - Data/items.dat
+94ffc783916966c31be06e933b9f75ef112a6b26 254849 - Data/items.dat
 ce838d522a4f4f2af3fb0a0b185666c9d884b6c4 2871 - Data/map_connections.dat
 211711d8d28db314d50a916b657f2690564292f2 27439 - Data/map_metadata.dat
 0c472844c89b61176c1845ef562681d66a69bb6c 4533 - Data/maps.ebdx
 5d78a275b6a0e3a5a30a6d408a938f080d0e2e4b 222030 - Data/messages_chinese_core.dat
-7bbae5e272f9070146c0d653671320596e80c24f 1555402 - Data/messages_chinese_game.dat
+9bf8b8d8af7bda2be2c1ce9ebe6e53e2d056821b 1556075 - Data/messages_chinese_game.dat
 96f3169a81153d3afe7e7aebeb1fef6ca1c94922 963560 - Data/messages_core.dat
 8704e464d49893018f52aa125d1e36c26b964521 240069 - Data/messages_french_core.dat
-9982e4cc8963b1d413d85a86d4d1602f64f53e6c 1650808 - Data/messages_french_game.dat
+d034ea5b169f938505a964ba026f8495487784b3 1651523 - Data/messages_french_game.dat
 068cfa004dcd00042a905f172c4600de49ab3232 994459 - Data/messages_game.dat
 9fc546854ca3746a88c985afec500fe3c9f772c0 235811 - Data/messages_german_core.dat
-a30068034dfd6bbda87b02d8f6ba360f8563ba32 1648351 - Data/messages_german_game.dat
+cd075a070969ade1f6d152dcd47f57a05b5a6c64 1649039 - Data/messages_german_game.dat
 c36645705177960083c84db3f4d98528818c3dc5 232433 - Data/messages_italian_core.dat
-7ef71d860f7f42b75ffb423774c5281c994368fb 1578319 - Data/messages_italian_game.dat
+48d0b3f17ac7613a7f81c8105355d28a694c7e20 1579002 - Data/messages_italian_game.dat
 b01c4e17c339cdde1d13cf8b86c73a7c5e614fb8 258996 - Data/messages_japanese_core.dat
-f5574d8b586a7f4de9f0c73fbcf38381da25fea5 1757775 - Data/messages_japanese_game.dat
+441c24f4521d66c1f091bc171ccf77d52b3c0325 1758599 - Data/messages_japanese_game.dat
 49a930a281d6e4b13b14ab19bead1320e850e5c4 253271 - Data/messages_korean_core.dat
-5d4927d7cdd20a197d452ad134b3bcb5d7aa2b48 1679578 - Data/messages_korean_game.dat
+316844e49628aaebbfae0e3e26f149c61ecb4c51 1680277 - Data/messages_korean_game.dat
 242264708bbbe4490a3d96e9b48d69b36bd8c12a 229895 - Data/messages_portuguese_core.dat
-e913661258b3cd4cc3089babd96896b856f905b7 1575882 - Data/messages_portuguese_game.dat
+5017ecb8b4756ed90e62c7b10ef046a7e0c319f2 1576582 - Data/messages_portuguese_game.dat
 0d114b7932b059f6825c34cf167adfdc2a8f7593 224541 - Data/messages_serbian_core.dat
-c7721476c12a2b30000188389e60d7ef44191204 1473915 - Data/messages_serbian_game.dat
+2a8e8018ca07a2e489b3e3a4c7d1c7b8d6ee86d3 1474585 - Data/messages_serbian_game.dat
 d15dd28cacf3375d380f4965bc9f0de90776da7e 238243 - Data/messages_spanish_core.dat
-790531399c36a44d46c6e657ef457f3f413d3385 1579280 - Data/messages_spanish_game.dat
+21eb97b2484a8b5d174bdf76ede8cdc047965618 1579964 - Data/messages_spanish_game.dat
 348b24987f72aec77dade86df0a153d4def87c82 402 - Data/metadata.dat
 81bad5f54c3ffc71ff2e274bc07e3d26b7d44d2e 653 - Data/metrics.ebdx
 101e1394df2d32f32bc86c7a76720c4c56727da9 15031 - Data/move2anim.dat
@@ -3182,7 +3182,7 @@ f831879065a47fd070650b36d0437efd8bfac279 12380 - Data/trainer_types.dat
 265343ff54eb414aafc0f3be817993b9b73b54f5 107471 - Data/trainers.dat
 07a5604a5ee0232bcd7eba01eba6b48c435f20ef 958 - Data/trainers.ebdx
 f9db8bef05a1a64457f92089bb7c8108ce23a028 1583 - Data/types.dat
-6cf2b0efbfbb1482d565b52becb51f10d3fa7f43 1012 - Data/ui.ebdx
+987e7ed25e002ff0e91574d00dfd97161813e600 1012 - Data/ui.ebdx
 fb87449498fd0df6a383e0cac1611bfa47e20c66 9717 - Data/v21bkup/Map001.rxdata
 ad504e19f1417514f7b3e4ee1f106acc5dc6a76f 12777 - Data/v21bkup/Map002.rxdata
 ea40ea2b3f617089e363a33016974a1a93e1a894 32043 - Data/v21bkup/Map003.rxdata
@@ -12049,6 +12049,7 @@ f3cee57e7b33389fa6fcb85f9fce3d19ca7e4405 827 - Graphics/Items/POKEMONBOXLINK.png
 cea50dbdba58e3ba4f7026fbf75590403bd43fde 327 - Graphics/Items/POKETOY.png
 c48a05ff29d8ca40611633283c8b1cc02d15ab34 430 - Graphics/Items/POMEGBERRY.png
 b84593bde7066ef95effdd519870fb2673ff96ce 1459 - Graphics/Items/PONDPATCH.png
+77b84a025af826c796adb0d3bc9016c1893ac5b1 444 - Graphics/Items/PORTABLEPC.png
 3f0a27c8f1400421b2b0eba0b77a35b5684bf807 572 - Graphics/Items/POTION.png
 36cee224f9832d346475016738b442279c6f725a 589 - Graphics/Items/POWERANKLET.png
 43d6b5a4fa70461f56276ff798dfb55b42861df1 594 - Graphics/Items/POWERBAND.png
@@ -22921,6 +22922,7 @@ e878ab6d611b7001a78f66b32dc5d8628a5d1701 729 - Graphics/UI/Pokegear/icon_button_
 ae72620b7f7e6d466c5e054e9f2b20f2e636729b 212 - Graphics/UI/Pokegear/icon_jukebox.png
 ebef9e5dde482be438ca1c291b866c6e49776476 266 - Graphics/UI/Pokegear/icon_map.png
 cfb4d2c00d82a9ae9a007e41f2b70b7db973846f 192 - Graphics/UI/Pokegear/icon_phone.png
+2102cdd271f3880566ff6ba1f46fbcf6f1c3ea0a 200 - Graphics/UI/Pokegear/icon_portable_pc.png
 bcd4c546e2dc3040b174c9383c3791c1ea5782d4 518 - Graphics/UI/Ready Menu/icon_itembutton.png
 7d9d4d14db33740a7ce319e020c8551ab5f54f97 529 - Graphics/UI/Ready Menu/icon_movebutton.png
 52f95b93bb702f7e2507336cfc33bb09a0d3a533 187 - Graphics/UI/Slot Machine/ReelOverlay.png
@@ -24289,7 +24291,7 @@ f8650b942f6c2c560dd8d0911fc92749a45be571 1875 - Pokemon Sunday (macOS).app/Conte
 316b58628dc5eab73e84b0b326aad99d1a8d3637 37487 - Pokemon Sunday (macOS).app/Contents/Resources/icon.icns
 e8d38294d96b403843cd80b0f063a9dfe3f3e6c6 53332 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-101300.nib
 7df312295378f2b1d5b79c926ad89c13c3338f59 53357 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-110000.nib
-a8a8acca8bd2bd57f5342ca150c9552d270792b0 2896 - README.md
+1e5604072003f7ed7cbe124839d463befe7d5dc5 2896 - README.md
 f7a93d01ffdd225021c053e176216c09009d8935 758272 - RGSS104E.dll
 a9a37069ec10c91015a40c8bac89f52c6c9e98e8 5050 - credits.txt
 f09a21a1a743b13f017dae3ab4924090bb003cb9 2737 - install-linux-launcher.sh
