@@ -106,7 +106,6 @@ df77a02b8fe84505cc54b3d3f9a0addb56fe46b7 1051325 - Audio/BGM/lowhpbattle.ogg
 b37068215195f6927f6bf2d1a13ef29fa97687f8 1888550 - Audio/BGM/title_hgss.ogg
 99a9853f93002fc1dc7b6c910929a50a81958f1f 1521158 - Audio/BGM/title_origin.ogg
 23fc70e89e082bb5166c94559d78263d3b8bb2aa 2480214 - Audio/BGM/title_rse.ogg
-7a7246dc830fa8a87d555365c61de758e55646b8 47336 - Audio/BGM/title_sm.ogg
 6516703686b3aee527a4358c0584cf457d75ad53 1484959 - Audio/BGM/title_xy.ogg
 afe374c5391e30c8467de568d6eabebc0b677709 63824 - Audio/BGS/SFX - Ferry Horn 001.ogg
 3f9fd0b9fafcec88403a55cb6dff26571527bcdc 113552 - Audio/BGS/Swan Lake Oboe Solo.ogg
@@ -2936,7 +2935,7 @@ b30020100c93d67fd151f0876f35915c3c324993 48891 - Data/Map033.rxdata
 2fdf04b4179959cbcd829abe3b38a81b2967aa26 56752 - Data/Map035.rxdata
 a1dc2e19ffde1dd85d53177e287fc5cbfa20fce7 37908 - Data/Map036.rxdata
 bb0a89b3e99ecf4527043ba68755ab7c1c514605 8280 - Data/Map037.rxdata
-08efd5e723a0ddf494fe63bc4761739ddc670c82 11214 - Data/Map038.rxdata
+b4f7c890403b2860e5b9e93b36bdc05d6f0a3a4f 11280 - Data/Map038.rxdata
 c4f8be35aca4c310cc0029625aa12cd47769de8d 27773 - Data/Map039.rxdata
 3834878a31add86443f7641eb16059f8046812ca 24474 - Data/Map040.rxdata
 0ecc90a55cf7762d7d4671d35203553f498851df 13170 - Data/Map041.rxdata
@@ -3071,19 +3070,19 @@ a6552fb799ce1ee012fcd0ddd88c004a99b90fac 30487 - Data/Map167.rxdata
 824a425d4177208f333e3f611c5d509d7403172d 19095 - Data/Map170.rxdata
 04cab717ccbdf2211ae031eab904a902c35fdc0a 60413 - Data/Map171.rxdata
 ee1733da9c3b2b76219a209ac90aa1cb88b72c48 8255 - Data/Map172.rxdata
-94b342557149d72fc955b03f4fe7296cea8fbdc4 11188 - Data/Map173.rxdata
+5df8b6f795e4d2014a92da413f9ae387cac67630 11254 - Data/Map173.rxdata
 ca230f3ccad2c08d22e7271bd185f078874029ff 26414 - Data/Map174.rxdata
 d0cb28e59c687626dd1ac350e7be274ad54f9938 8156 - Data/Map175.rxdata
-bb2e0982cf733d68e112e6fc672a42ad74a00c92 11232 - Data/Map176.rxdata
+ec1963449757aaeee40ddd0fc8c2046e284b151c 11298 - Data/Map176.rxdata
 ca61d2f17e15ad58e12790cb1f833dbdf050e3d1 8162 - Data/Map177.rxdata
-f54cacaa4844829973a9a2aeb047c288d3da6168 11125 - Data/Map178.rxdata
+68d5146c9cba670989a6005dc312b7719a93ca06 11191 - Data/Map178.rxdata
 56a4d803dc850a5c8e5a3ffeed14aef8004f1160 24210 - Data/Map179.rxdata
 eed266700bf437011ea3b41f6053b9ffe38c8a3e 8209 - Data/Map180.rxdata
 bac700080649a7064922229cdecbcfb2e63089d6 8209 - Data/Map181.rxdata
 41437a1035b08186518d224d94ecc90d2840af7e 8213 - Data/Map182.rxdata
-bd5cbb6ac69544f363a07105b1654e7bfc962d2c 13699 - Data/Map183.rxdata
+a1b9e632e3093d105f13476bb64efdcc9ffd9416 13765 - Data/Map183.rxdata
 ee504e5ba96befa5cc363ac6bdf5c6a9d9a88130 8159 - Data/Map184.rxdata
-b2c99a4ae4d739cb2f734b7f7da392412c6a9566 11174 - Data/Map185.rxdata
+333bfee9940a8e001e91cb7e41e914267f6ddd55 11240 - Data/Map185.rxdata
 a1dfe35322e12e50a5a58931942898108b25cd3e 45016 - Data/Map186.rxdata
 4fc360f3a077608a952190a771d65a3fcf45164b 3562 - Data/Map187.rxdata
 82387cbfc4946ec0fd5210f240a7eb636de488c7 9608 - Data/Map188.rxdata
@@ -3125,11 +3124,11 @@ c5604705f47d00c8e7c42f0db982f23fcc6dbfe0 3670 - Data/Map224.rxdata
 9f1646e294fa3181f5a4644514db956ac56af5fc 10540 - Data/MapInfos.rxdata
 fa3ac42be6bf492dfd308d552c40d6014263aecb 14239117 - Data/PkmnAnimations.rxdata
 082415f29ab9ef2e8f7d95d134866282d15bb3b5 1010089 - Data/PkmnAnimations.rxdata.v21stock.bak
-001b65e92655693b25210c60dcdf558b9acca04f 884391 - Data/PluginScripts.rxdata
+14cd36f4d6a935e3e9b82694008c36a2e3f9e578 884643 - Data/PluginScripts.rxdata
 e7667b04cc37bb48702e31032ee0e4f2393cdbb0 1069426 - Data/Scripts.rxdata
 61cba7ea20a63c0e9690c50c61f05185b5871497 377 - Data/Skills.rxdata
 0f9b4ae5dca6dbd971f4126b18ef9e490255f2a1 431 - Data/States.rxdata
-88ce850310fe4c48c0d83cedb5454da3342734fe 10576 - Data/System.rxdata
+b3f553c30cc7a0bc1fe210a1c2f04abea0e31f43 10576 - Data/System.rxdata
 d12c486fd5f21cf220e2d5584c1d65960b126b4e 446732 - Data/Tilesets.rxdata
 94c39352b0edb225fa90de0ca64fe19c8a5fdae3 345 - Data/Troops.rxdata
 d9bd3526099d335d192e97c503f107f02c8aa2ea 245 - Data/Weapons.rxdata
@@ -3145,25 +3144,25 @@ ce838d522a4f4f2af3fb0a0b185666c9d884b6c4 2871 - Data/map_connections.dat
 211711d8d28db314d50a916b657f2690564292f2 27439 - Data/map_metadata.dat
 0c472844c89b61176c1845ef562681d66a69bb6c 4533 - Data/maps.ebdx
 5d78a275b6a0e3a5a30a6d408a938f080d0e2e4b 222030 - Data/messages_chinese_core.dat
-b19c864151a6ca98239864982c8bd7c263c68f07 1558970 - Data/messages_chinese_game.dat
+62f3ad040c41b8e6eb66d726a14f68b6c960f37e 1559080 - Data/messages_chinese_game.dat
 96f3169a81153d3afe7e7aebeb1fef6ca1c94922 963560 - Data/messages_core.dat
 8704e464d49893018f52aa125d1e36c26b964521 240069 - Data/messages_french_core.dat
-c9daf6e3ceb8599b0863287bb988928af0313b54 1654530 - Data/messages_french_game.dat
+2184c3e8339a1c0a8e25917a043991970aed3a62 1654660 - Data/messages_french_game.dat
 8d7f31c730024ec6a94defce91f89881af8cbfb6 1022378 - Data/messages_game.dat
 9fc546854ca3746a88c985afec500fe3c9f772c0 235811 - Data/messages_german_core.dat
-1eb7bb225de04c194d7abeae0b12ce4fe1088eb6 1651939 - Data/messages_german_game.dat
+a84ea32e1a0a9bd1c96126460f0fe44bdeb959ee 1652039 - Data/messages_german_game.dat
 c36645705177960083c84db3f4d98528818c3dc5 232433 - Data/messages_italian_core.dat
-6096cf64264d044b00ee42d3c4b736b68b24148d 1581871 - Data/messages_italian_game.dat
+18db5024f6bc5241f42ec9b357bd06ca0c0b746a 1582000 - Data/messages_italian_game.dat
 b01c4e17c339cdde1d13cf8b86c73a7c5e614fb8 258996 - Data/messages_japanese_core.dat
-b73b0a2828cce1470e5142c14ba4a2d74a195a94 1762186 - Data/messages_japanese_game.dat
+f71a17bda659cc116117e1cb6ca8409d3104d108 1762375 - Data/messages_japanese_game.dat
 49a930a281d6e4b13b14ab19bead1320e850e5c4 253271 - Data/messages_korean_core.dat
-6e83db1f8823042641f2bc407c96c6939f309714 1683405 - Data/messages_korean_game.dat
+25392e2450755e2a2bd80419ec1e599abbe4eeec 1683533 - Data/messages_korean_game.dat
 242264708bbbe4490a3d96e9b48d69b36bd8c12a 229895 - Data/messages_portuguese_core.dat
-4ab29380833832e6c68390caa391e229d33a0eed 1579440 - Data/messages_portuguese_game.dat
+82a1c8f95c846c69423218150b725b0824cdca10 1579569 - Data/messages_portuguese_game.dat
 0d114b7932b059f6825c34cf167adfdc2a8f7593 224541 - Data/messages_serbian_core.dat
-c8c26404f3c5dd0071978b93e3510103e265f33d 1477357 - Data/messages_serbian_game.dat
+96b5ca6420fd5d8527bdd891cd95b8ba403deacf 1477485 - Data/messages_serbian_game.dat
 d15dd28cacf3375d380f4965bc9f0de90776da7e 238243 - Data/messages_spanish_core.dat
-566972d2070a2995664d92863a970a486981a655 1582862 - Data/messages_spanish_game.dat
+9ffbe3642e4c4c0830758ab104ed26d00e4aefaf 1583014 - Data/messages_spanish_game.dat
 348b24987f72aec77dade86df0a153d4def87c82 402 - Data/metadata.dat
 81bad5f54c3ffc71ff2e274bc07e3d26b7d44d2e 653 - Data/metrics.ebdx
 101e1394df2d32f32bc86c7a76720c4c56727da9 15031 - Data/move2anim.dat
@@ -24291,7 +24290,7 @@ f8650b942f6c2c560dd8d0911fc92749a45be571 1875 - Pokemon Sunday (macOS).app/Conte
 316b58628dc5eab73e84b0b326aad99d1a8d3637 37487 - Pokemon Sunday (macOS).app/Contents/Resources/icon.icns
 e8d38294d96b403843cd80b0f063a9dfe3f3e6c6 53332 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-101300.nib
 7df312295378f2b1d5b79c926ad89c13c3338f59 53357 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-110000.nib
-b01dd3ae798e696710b59d1f251471961f443c1d 2896 - README.md
+363e56be80b0e6052aed986cfff183aa4d86a248 2896 - README.md
 f7a93d01ffdd225021c053e176216c09009d8935 758272 - RGSS104E.dll
 a9a37069ec10c91015a40c8bac89f52c6c9e98e8 5050 - credits.txt
 f09a21a1a743b13f017dae3ab4924090bb003cb9 2737 - install-linux-launcher.sh
