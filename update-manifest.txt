@@ -3125,7 +3125,7 @@ c5604705f47d00c8e7c42f0db982f23fcc6dbfe0 3670 - Data/Map224.rxdata
 9f1646e294fa3181f5a4644514db956ac56af5fc 10540 - Data/MapInfos.rxdata
 fa3ac42be6bf492dfd308d552c40d6014263aecb 14239117 - Data/PkmnAnimations.rxdata
 082415f29ab9ef2e8f7d95d134866282d15bb3b5 1010089 - Data/PkmnAnimations.rxdata.v21stock.bak
-e7b9ad9d2350503767931cef61cb7c2387de6672 883828 - Data/PluginScripts.rxdata
+c0f11e06436852be424aff7edcbeef83a79720b4 883909 - Data/PluginScripts.rxdata
 e7667b04cc37bb48702e31032ee0e4f2393cdbb0 1069426 - Data/Scripts.rxdata
 61cba7ea20a63c0e9690c50c61f05185b5871497 377 - Data/Skills.rxdata
 0f9b4ae5dca6dbd971f4126b18ef9e490255f2a1 431 - Data/States.rxdata
