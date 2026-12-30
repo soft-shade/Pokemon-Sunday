@@ -3125,7 +3125,7 @@ c5604705f47d00c8e7c42f0db982f23fcc6dbfe0 3670 - Data/Map224.rxdata
 9f1646e294fa3181f5a4644514db956ac56af5fc 10540 - Data/MapInfos.rxdata
 fa3ac42be6bf492dfd308d552c40d6014263aecb 14239117 - Data/PkmnAnimations.rxdata
 082415f29ab9ef2e8f7d95d134866282d15bb3b5 1010089 - Data/PkmnAnimations.rxdata.v21stock.bak
-c0f11e06436852be424aff7edcbeef83a79720b4 883909 - Data/PluginScripts.rxdata
+001b65e92655693b25210c60dcdf558b9acca04f 884391 - Data/PluginScripts.rxdata
 e7667b04cc37bb48702e31032ee0e4f2393cdbb0 1069426 - Data/Scripts.rxdata
 61cba7ea20a63c0e9690c50c61f05185b5871497 377 - Data/Skills.rxdata
 0f9b4ae5dca6dbd971f4126b18ef9e490255f2a1 431 - Data/States.rxdata
@@ -3140,7 +3140,7 @@ d650ef1da70aaa5d104a35318a74ce873bee300b 85486 - Data/battle_tower_pools.dat
 a8cda0b1579a879d3327d40fa0f8efc3e9ed97a3 706 - Data/dungeon_parameters.dat
 16e57a4f81d561a425c775015769c2198836ed8f 787 - Data/dungeon_tilesets.dat
 1f6200e07c121ccb1cf4f70d6326c6f1ea7196f6 22676 - Data/encounters.dat
-b0abd6d3aafa7fd9336fa8f02141981482aaaddd 254842 - Data/items.dat
+00600c3b7af198c78290d5456f37de137ffcf1fb 254837 - Data/items.dat
 ce838d522a4f4f2af3fb0a0b185666c9d884b6c4 2871 - Data/map_connections.dat
 211711d8d28db314d50a916b657f2690564292f2 27439 - Data/map_metadata.dat
 0c472844c89b61176c1845ef562681d66a69bb6c 4533 - Data/maps.ebdx
@@ -3149,7 +3149,7 @@ b19c864151a6ca98239864982c8bd7c263c68f07 1558970 - Data/messages_chinese_game.da
 96f3169a81153d3afe7e7aebeb1fef6ca1c94922 963560 - Data/messages_core.dat
 8704e464d49893018f52aa125d1e36c26b964521 240069 - Data/messages_french_core.dat
 c9daf6e3ceb8599b0863287bb988928af0313b54 1654530 - Data/messages_french_game.dat
-068cfa004dcd00042a905f172c4600de49ab3232 994459 - Data/messages_game.dat
+8d7f31c730024ec6a94defce91f89881af8cbfb6 1022378 - Data/messages_game.dat
 9fc546854ca3746a88c985afec500fe3c9f772c0 235811 - Data/messages_german_core.dat
 1eb7bb225de04c194d7abeae0b12ce4fe1088eb6 1651939 - Data/messages_german_game.dat
 c36645705177960083c84db3f4d98528818c3dc5 232433 - Data/messages_italian_core.dat
@@ -3174,7 +3174,7 @@ a077c2261f18b09e3699255e1fb0f47b93020003 575 - Data/player_metadata.dat
 2c961ff6c9f6cee828c7330f965eccd7219b5476 10523 - Data/regional_dexes.dat
 890ef9680f9bb059722977c87f3338dda20884ea 9434 - Data/ribbons.dat
 2678d1db4d99875786b2b63dae3c9946a556913a 231 - Data/rules.ebdx
-54ce7b1346fb629182cf66b10081f9dabbdf385b 1264726 - Data/species.dat
+f70026b2348623fd7e894ea17e27cea4a41dd512 1264557 - Data/species.dat
 0db026a717e16ce29861875f709ab5dd16dafe4f 69701 - Data/species_metrics.dat
 c7233cfc998679c899b3e8233885b8ea51161ee3 6422 - Data/town_map.dat
 8c2dfec31465a5dfccf861d815776105c14fae67 354108 - Data/trainer_lists.dat
@@ -24291,7 +24291,7 @@ f8650b942f6c2c560dd8d0911fc92749a45be571 1875 - Pokemon Sunday (macOS).app/Conte
 316b58628dc5eab73e84b0b326aad99d1a8d3637 37487 - Pokemon Sunday (macOS).app/Contents/Resources/icon.icns
 e8d38294d96b403843cd80b0f063a9dfe3f3e6c6 53332 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-101300.nib
 7df312295378f2b1d5b79c926ad89c13c3338f59 53357 - Pokemon Sunday (macOS).app/Contents/Resources/settingsmenu.nib/keyedobjects-110000.nib
-b95fb6998713eec8927d334f4aace221109ab461 2896 - README.md
+b01dd3ae798e696710b59d1f251471961f443c1d 2896 - README.md
 f7a93d01ffdd225021c053e176216c09009d8935 758272 - RGSS104E.dll
 a9a37069ec10c91015a40c8bac89f52c6c9e98e8 5050 - credits.txt
 f09a21a1a743b13f017dae3ab4924090bb003cb9 2737 - install-linux-launcher.sh
